@@ -36,6 +36,10 @@
     padding: 24px 20px;
     border-radius: 40px;
     background-color: var(--white);
+    &Content {
+      padding-left: 12px;
+      padding-right: 12px;
+    }
   }
 
   &CardMedia {

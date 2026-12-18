@@ -174,11 +174,23 @@
   }
 
   .reviewsRatingStars {
+    --rating: 5;
+    --reviewsStarFill: #F6A623;
+    --reviewsStarEmpty: var(--light10);
+
     font-size: 14px;
     line-height: 1;
     letter-spacing: 2px;
-    color: #F6A623;
     white-space: nowrap;
+    color: transparent;
+    background: linear-gradient(
+      90deg,
+      var(--reviewsStarFill) calc(var(--rating) / 5 * 100%),
+      var(--reviewsStarEmpty) 0
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
 
     @media (max-width: 991px) {
       font-size: 11px;

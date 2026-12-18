@@ -9,7 +9,9 @@
 		"build": "gulp build --build",
 		"zip": "gulp deployZIP --build",
 		"deploy": "gulp deployFTP --build",
-		"svgSprive": "gulp svgSpriteTask"
+		"svgSprive": "gulp svgSpriteTask",
+		"vscodeExt": "code --install-extension rusnasonov.vscode-typograf",
+		"postinstall": "node -e \"try{require('child_process').execSync('code --install-extension rusnasonov.vscode-typograf',{stdio:'inherit'})}catch(e){console.warn('VS Code CLI not found - skip vscode-typograf install')}\""
 	},
 	"author": "FLS",
 	"license": "ISC",
