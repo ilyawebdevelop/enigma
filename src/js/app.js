@@ -1,0 +1,203 @@
+import * as flsFunctions from "./modules/functions.js";
+import "./modules/header.js";
+import "./modules/jquery-3.7.1.min.js";
+import { Fancybox } from "./modules/fancybox.esm.js";
+import "./modules/bootstrap.bundle.min.js";
+
+flsFunctions.isWebp();
+
+Fancybox.bind("[data-fancybox]", {
+	closeButton: false,
+});
+
+// Import swiper
+import Swiper, { Navigation, Pagination, Autoplay, Mousewheel, EffectFade, Thumbs, Scrollbar } from 'swiper';
+Swiper.use([Navigation, Pagination, Autoplay, Mousewheel, EffectFade, Thumbs, Scrollbar]);
+
+// Слайдер новостей
+const newsSliders = document.querySelectorAll('.newsSlider');
+
+newsSliders.forEach((slider) => {
+	const wrap = slider.closest('.swiperW');
+
+	new Swiper(slider, {
+		slidesPerView: 3,
+		spaceBetween: 20,
+		watchOverflow: false,
+		navigation: {
+			prevEl: wrap.querySelector('.slideNavPrev'),
+			nextEl: wrap.querySelector('.slideNavNext'),
+		},
+		breakpoints: {
+			320: {
+				slidesPerView: 'auto',
+				spaceBetween: 16,
+			},
+			992: {
+				slidesPerView: 3,
+				spaceBetween: 20,
+			},
+		},
+	});
+});
+
+// Слайдер акций
+const stocksSliders = document.querySelectorAll('.stocksSlider');
+
+stocksSliders.forEach((slider) => {
+	const wrap = slider.closest('.swiperW');
+
+	new Swiper(slider, {
+		slidesPerView: 4,
+		spaceBetween: 20,
+		watchOverflow: false,
+		navigation: {
+			prevEl: wrap.querySelector('.slideNavPrev'),
+			nextEl: wrap.querySelector('.slideNavNext'),
+		},
+		breakpoints: {
+			0: {
+				slidesPerView: 'auto',
+				spaceBetween: 20,
+			},
+			992: {
+				slidesPerView: 4,
+				spaceBetween: 20,
+			},
+		},
+	});
+});
+
+// Слайдер оборудования
+const equipSliders = document.querySelectorAll('.equipSlider');
+
+equipSliders.forEach((slider) => {
+	const wrap = slider.closest('.swiperW');
+
+	new Swiper(slider, {
+		slidesPerView: 3,
+		spaceBetween: 20,
+		watchOverflow: false,
+		navigation: {
+			prevEl: wrap.querySelector('.slideNavPrev'),
+			nextEl: wrap.querySelector('.slideNavNext'),
+		},
+		breakpoints: {
+			0: {
+				slidesPerView: 'auto',
+				spaceBetween: 16,
+			},
+			768: {
+				slidesPerView: 2,
+			},
+			1200: {
+				slidesPerView: 3,
+				spaceBetween: 20,
+			},
+		},
+	});
+});
+
+
+
+
+
+
+// Слайдер отзывов
+const reviewsSliders = document.querySelectorAll('.reviewsSlider');
+
+reviewsSliders.forEach((slider) => {
+	const wrap = slider.closest('.swiperW');
+
+	new Swiper(slider, {
+		slidesPerView: 'auto',
+		spaceBetween: 20,
+		watchOverflow: false,
+		navigation: {
+			prevEl: wrap.querySelector('.slideNavPrev'),
+			nextEl: wrap.querySelector('.slideNavNext'),
+		},
+		breakpoints: {
+			0: {
+				slidesPerView: 'auto',
+				spaceBetween: 16,
+			},
+			992: {
+				slidesPerView: 3,
+				spaceBetween: 20,
+			},
+		},
+	});
+});
+
+// Слайдер специалистов
+const doctorsSliders = document.querySelectorAll('.doctorsSlider');
+
+doctorsSliders.forEach((slider) => {
+	const doctors = slider.closest('.doctors');
+
+	const swiper = new Swiper(slider, {
+		slidesPerView: 'auto',
+		spaceBetween: 20,
+		watchOverflow: false,
+		breakpoints: {
+			0: {
+				slidesPerView: 'auto',
+				spaceBetween: 16,
+			},
+			768: {
+				slidesPerView: 2,
+			},
+			1200: {
+				enabled: false,
+				spaceBetween: 20,
+			},
+		},
+	});
+
+	if (!doctors) return;
+
+	const moreBtn = doctors.querySelector('.doctorsMore');
+
+	if (!moreBtn) return;
+
+	// Загрузить ещё специалистов
+	moreBtn.addEventListener('click', () => {
+		const hiddenSlides = slider.querySelectorAll('.swiper-slide.doctorsSlideHidden');
+
+		Array.from(hiddenSlides).slice(0, 4).forEach((slide) => {
+			slide.classList.remove('doctorsSlideHidden');
+		});
+
+		swiper.update();
+
+		if (!slider.querySelector('.swiper-slide.doctorsSlideHidden')) {
+			doctors.querySelector('.doctorsMoreWrap').remove();
+		}
+	});
+});
+
+// Сворачиваемый текст (универсально для подобных блоков)
+const actionTextWraps = document.querySelectorAll('.actionTextWrap');
+
+actionTextWraps.forEach((wrap) => {
+	const text = wrap.querySelector('.actionText');
+	const btn = wrap.querySelector('.loadMoreText');
+
+	if (!text || !btn) return;
+
+	const label = btn.querySelector('.button__label');
+	const textClosed = label ? label.textContent : '';
+	const textOpened = btn.dataset.textOpen || 'Скрыть';
+
+	btn.addEventListener('click', () => {
+		const isOpen = wrap.classList.toggle('isOpen');
+
+		btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+
+		if (label) {
+			label.textContent = isOpen ? textOpened : textClosed;
+		}
+	});
+});
+

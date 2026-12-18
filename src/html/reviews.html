@@ -1,0 +1,109 @@
+<section class="reviews sect pt-0">
+  <div class="container">
+    <div class="reviewsWrap">
+      <div class="sectHead reviewsHead">
+        <h2 class="sectTitle">Клиенты,<br>которые <span class="reviewsTitleAccent">нас ценят</span></h2>
+
+        <div class="reviewsHeadSide">
+          <a class="button button--primary reviewsBtn" href="#">
+            <span class="button__icon">
+              <svg class="icon icon--20" width="20" height="20" aria-hidden="true">
+                <use xlink:href="img/icons/icons.svg#message-rect"></use>
+              </svg>
+            </span>
+            <span class="button__label">Оставить отзыв</span>
+          </a>
+
+          <div class="reviewsRatings">
+            <div class="reviewsRating">
+              <div class="reviewsRatingHead">
+                <span class="reviewsRatingLabel">Оценка в Яндекс</span>
+                <a class="reviewsRatingLink" href="#">Оставить отзыв</a>
+              </div>
+              <div class="reviewsRatingBody">
+                <img class="reviewsRatingIcon" src="img/admin/reviews/yandex.svg" width="16" height="16" alt="">
+                <span class="reviewsRatingScore">5,0</span>
+                <span class="reviewsRatingStars" aria-hidden="true">★★★★★</span>
+              </div>
+            </div>
+
+            <div class="reviewsRating">
+              <div class="reviewsRatingHead">
+                <span class="reviewsRatingLabel">Оценка в 2ГИС</span>
+                <a class="reviewsRatingLink" href="#">Оставить отзыв</a>
+              </div>
+              <div class="reviewsRatingBody">
+                <img class="reviewsRatingIcon" src="img/admin/reviews/2gis.svg" width="16" height="16" alt="">
+                <span class="reviewsRatingScore">5,0</span>
+                <span class="reviewsRatingStars" aria-hidden="true">★★★★★</span>
+              </div>
+            </div>
+
+            <div class="reviewsRating">
+              <div class="reviewsRatingHead">
+                <span class="reviewsRatingLabel">Оценка в Продокторов</span>
+                <a class="reviewsRatingLink" href="#">Оставить отзыв</a>
+              </div>
+              <div class="reviewsRatingBody">
+                <img class="reviewsRatingIcon" src="img/admin/reviews/prodoctor.svg" width="16" height="16" alt="">
+                <span class="reviewsRatingScore">5,0</span>
+                <span class="reviewsRatingStars" aria-hidden="true">★★★★★</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="swiperW reviewsSliderW">
+        <div class="swiper reviewsSlider">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              @@include('reviews/card-1.html',{})
+            </div>
+
+            <div class="swiper-slide">
+              @@include('reviews/card-2.html',{})
+            </div>
+
+            <div class="swiper-slide">
+              @@include('reviews/card-1.html',{})
+            </div>
+            <div class="swiper-slide">
+              @@include('reviews/card-1.html',{})
+            </div>
+
+            <div class="swiper-slide">
+              @@include('reviews/card-2.html',{})
+            </div>
+
+            <div class="swiper-slide">
+              @@include('reviews/card-1.html',{})
+            </div>
+            <div class="swiper-slide stocksSlide sliderAllSlide">
+              <a href="#" class="sliderAllCard">
+                <span class="sliderAllLabel">Все отзывы клиентов</span>
+                <span class="sliderAllRound">
+                  <svg class="icon icon--15" style="stroke-width: 1.5px;">
+                    <use href="@img/icons/icons.svg#btn-round-arrow"></use>
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <button class="button button--round slideNavPrev slideNav" type="button" aria-label="Предыдущий отзыв">
+          <svg class="icon icon--15 stroke-green" style="stroke-width: 1.5px; transform: rotate(180deg);">
+            <use href="@img/icons/icons.svg#btn-round-arrow"></use>
+          </svg>
+        </button>
+        <button class="button button--round slideNavNext slideNav" type="button" aria-label="Следующий отзыв">
+          <svg class="icon icon--15 stroke-green" style="stroke-width: 1.5px;">
+            <use href="@img/icons/icons.svg#btn-round-arrow"></use>
+          </svg>
+        </button>
+
+      </div>
+    </div>
+  </div>
+</section>

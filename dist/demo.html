@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="icon" type="image/png" href="img/favicon.png">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600;700&display=swap&_v=20261218072639" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css?_v=20261218072639">
+
+	<link rel="stylesheet" href="css/style.min.css?_v=20261218072639">
+
+	<title>Демо компонентов</title>
+</head>
+
+<body>
+
+	<div class="wrapper">
+		<!-- Header -->
+<header class="header" id="header">
+	<div class="container">
+
+		<!-- Верхняя строка -->
+		<div class="header__top">
+			<div class="header__top-item">
+				<span class="header__icon">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#place"></use></svg>
+				</span>
+				<span>г. Иркутск, ул. Александра Невского, 15/2</span>
+			</div>
+			<div class="header__top-item">
+				<span class="header__icon">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#time"></use></svg>
+				</span>
+				<span>Режим работы: ежедневно, с 8:00 до 20:00</span>
+			</div>
+			<div class="header__top-item">
+				<span class="header__icon">
+					<svg class="icon icon--15"><use href="img/icons/icons.svg#star"></use></svg>
+				</span>
+				<a class="header__top-link" href="#">Лицензия № ЛО-38-01-003792</a>
+			</div>
+			<button class="button button--round button--sm button--grey" type="button" aria-label="Версия для слабовидящих">
+				<svg class="icon icon--20"><use href="img/icons/icons.svg#eye"></use></svg>
+			</button>
+			<div class="header__socials">
+				<a class="button button--round button--sm button--grey" href="#" aria-label="ВКонтакте">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#vk"></use></svg>
+				</a>
+				<a class="button button--round button--sm button--grey" href="#" aria-label="MAX">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#max"></use></svg>
+				</a>
+				<a class="button button--round button--sm button--grey" href="#" aria-label="Telegram">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#tg"></use></svg>
+				</a>
+			</div>
+		</div>
+
+		<!-- Основная строка -->
+		<div class="header__main">
+			<a class="header__logo" href="#">
+				<img src="img/header/logo.svg" alt="Клиника Энигма">
+			</a>
+			<form class="header__search formWrap" action="#" role="search">
+				<input class="formInput formInput--search" type="text" name="s" placeholder="Поиск по сайту">
+				<svg class="icon icon--24 formInputIcon"><use href="img/icons/icons.svg#search"></use></svg>
+			</form>
+			<div class="header__contacts">
+				<a class="header__phone" href="tel:+73952438169">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#phone"></use></svg>
+					<span>+7 (3952) 43-81-69</span>
+				</a>
+				<button class="button button--white header__callback" type="button">
+					<svg class="icon icon--20 button__icon"><use href="img/icons/icons.svg#message"></use></svg>
+					<span>Написать нам</span>
+				</button>
+			</div>
+		</div>
+
+		<!-- Навигация -->
+		<nav class="header__nav" aria-label="Основная навигация">
+			<a class="button button--dropdown button--white header__nav-btn" href="#">
+				<span>Направления</span>
+				<i class="fa-solid fa-chevron-down button__icon"></i>
+			</a>
+			<a class="button button--white header__nav-btn" href="#">
+				<span>Цены</span>
+			</a>
+			<a class="button button--white header__nav-btn" href="#">
+				<span>Специалисты</span>
+			</a>
+			<a class="button button--dropdown button--white header__nav-btn" href="#">
+				<span>О клинике</span>
+				<i class="fa-solid fa-chevron-down button__icon"></i>
+			</a>
+			<a class="button button--white header__nav-btn" href="#">
+				<span>Отзывы</span>
+			</a>
+			<a class="button button--white header__nav-btn" href="#">
+				<span>Акции</span>
+			</a>
+			<a class="button button--primary header__nav-btn headerBtnOrder" href="#">
+				<svg class="icon icon--20 button__icon button__icon--white"><use href="img/icons/icons.svg#calendar"></use></svg>
+				<span>Записаться</span>
+			</a>
+		</nav>
+
+		<!-- Мобильная шапка -->
+		<div class="header__mobile">
+			<a class="header__logo" href="#">
+				<img src="img/header/logo.svg" alt="Клиника Энигма">
+			</a>
+			<div class="header__mobile-actions">
+				<button class="button button--round button--sm button--grey header__mobile-btn--search" type="button" aria-label="Поиск">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#search"></use></svg>
+				</button>
+				<button class="button button--round button--sm button--primary header__mobile-btn--burger" type="button" aria-label="Меню" aria-controls="mobileMenu" aria-expanded="false">
+					<i class="fa-solid fa-bars"></i>
+				</button>
+			</div>
+		</div>
+		<form class="header__mobile-search formWrap" action="#" role="search">
+			<input class="formInput formInput--search" type="text" name="s" placeholder="Поиск по сайту">
+			<svg class="icon icon--24 formInputIcon"><use href="img/icons/icons.svg#search"></use></svg>
+		</form>
+
+	</div>
+
+	<!-- Мобильное меню -->
+<div class="mobileMenu" id="mobileMenu">
+	<div class="mobileMenu__in">
+
+		<div class="mobileMenu__head">
+			<a class="button button--ghost mobileMenu__a11y" href="#">
+				<span class="header__icon">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#eye"></use></svg>
+				</span>
+				<span>Версия для слабовидящих</span>
+			</a>
+			<a class="button button--round button--sm button--flat mobileMenu__close" href="#mobileMenu" aria-label="Закрыть меню">
+				<i class="fa-solid fa-xmark"></i>
+			</a>
+		</div>
+
+		<nav class="mobileMenu__nav" aria-label="Мобильная навигация">
+			<div class="mobileMenu__item">
+				<a class="button button--white mobileMenu__btn mobileMenu__btn--toggle" href="#mobileMenu" aria-expanded="false" data-menu-toggle>
+					<span>Направления</span>
+					<i class="fa-solid fa-chevron-right button__icon"></i>
+				</a>
+				<div class="mobileMenu__sub">
+					<div class="mobileMenu__sub-in">
+						<div class="mobileMenu__sub-panel">
+							<a class="mobileMenu__link" href="#">Аппаратная косметология</a>
+							<a class="mobileMenu__link" href="#">Инъекционная косметология</a>
+							<a class="mobileMenu__link" href="#">Трихология (Лечение волос)</a>
+							<a class="mobileMenu__link" href="#">Эстетическая косметология</a>
+							<a class="mobileMenu__link" href="#">Коррекция фигуры и массаж</a>
+							<a class="mobileMenu__link" href="#">Лазерная эпиляция и депиляция</a>
+							<a class="mobileMenu__link" href="#">Консультации и диагностика</a>
+							<a class="mobileMenu__link" href="#">Дополнительные услуги</a>
+						</div>
+					</div>
+				</div>
+			</div>
+			<a class="button button--white mobileMenu__btn" href="#">Цены</a>
+			<a class="button button--white mobileMenu__btn" href="#">Специалисты</a>
+			<div class="mobileMenu__item">
+				<a class="button button--white mobileMenu__btn mobileMenu__btn--toggle" href="#mobileMenu" aria-expanded="false" data-menu-toggle>
+					<span>О клинике</span>
+					<i class="fa-solid fa-chevron-right button__icon"></i>
+				</a>
+				<div class="mobileMenu__sub">
+					<div class="mobileMenu__sub-in">
+						<div class="mobileMenu__sub-panel">
+							<a class="mobileMenu__link" href="#">О клинике</a>
+						</div>
+					</div>
+				</div>
+			</div>
+			<a class="button button--white mobileMenu__btn" href="#">Отзывы</a>
+			<a class="button button--white mobileMenu__btn" href="#">Акции</a>
+		</nav>
+
+		<div class="mobileMenu__contacts">
+			<a class="mobileMenu__contact mobileMenu__contact--phone" href="tel:+73952438169">
+				<span class="header__icon">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#phone"></use></svg>
+				</span>
+				<span>+7 (3952) 43-81-69</span>
+			</a>
+			<a class="mobileMenu__contact" href="#">
+				<span class="header__icon">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#place"></use></svg>
+				</span>
+				<span>г. Иркутск, ул. Александра Невского, 15/2</span>
+			</a>
+			<div class="mobileMenu__contact">
+				<span class="header__icon">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#time"></use></svg>
+				</span>
+				<span>Режим работы: ежедневно, с 8:00 до 20:00</span>
+			</div>
+			<div class="mobileMenu__contact">
+				<span class="header__icon">
+					<svg class="icon icon--15"><use href="img/icons/icons.svg#star"></use></svg>
+				</span>
+				<a class="mobileMenu__license" href="#">Лицензия № ЛО-38-01-003792</a>
+			</div>
+			<div class="mobileMenu__socials">
+				<a class="button button--round button--sm button--grey" href="#" aria-label="ВКонтакте">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#vk"></use></svg>
+				</a>
+				<a class="button button--round button--sm button--grey" href="#" aria-label="MAX">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#max"></use></svg>
+				</a>
+				<a class="button button--round button--sm button--grey" href="#" aria-label="Telegram">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#tg"></use></svg>
+				</a>
+			</div>
+		</div>
+
+		<a class="button button--primary mobileMenu__order" href="#">
+			<svg class="icon icon--20 button__icon button__icon--white"><use href="img/icons/icons.svg#calendar"></use></svg>
+			<span>Записаться</span>
+		</a>
+
+	</div>
+</div>
+
+</header>
+
+		<main class="main">
+
+			<!-- Компоненты: Текст -->
+			<section class="pb-0">
+				<div class="container">
+					<h2 class="h2 mb-4">Текст</h2>
+					<div class="row g-4">
+						<div class="col-lg-6">
+							<h1 class="h1">H1. Заголовок</h1>
+							<h2 class="h2">H2. Заголовок</h2>
+							<h3 class="h3">H3. Заголовок</h3>
+							<h4 class="h4">H4. Заголовок</h4>
+							<h5 class="h5">H5. Заголовок</h5>
+							<h6 class="h6">H6. Заголовок</h6>
+						</div>
+						<div class="col-lg-6">
+							<p class="text-lg mb-3">Large</p>
+							<p class="mb-3">Paragraph</p>
+							<p class="text-sm mb-3">Small</p>
+							<p class="text-xs mb-3">Extra Small</p>
+							<p class="text-btn mb-3">Button text</p>
+							<p class="text-editable">Editable text</p>
+						</div>
+					</div>
+					<ol class="breadcrumbs mt-4">
+						<li class="breadcrumbs__item">
+							<a class="breadcrumbs__link" href="#">Главная</a>
+						</li>
+						<li class="breadcrumbs__item">
+							<a class="breadcrumbs__link" href="#">Раздел</a>
+						</li>
+						<li class="breadcrumbs__item">
+							<a class="breadcrumbs__link" href="#">Раздел</a>
+						</li>
+						<li class="breadcrumbs__item">Подраздел</li>
+					</ol>
+				</div>
+			</section>
+
+			<!-- Компоненты: Кнопки -->
+			<section>
+				<div class="container">
+					<h2 class="h2 mb-4">Кнопки</h2>
+
+					<!-- Primary -->
+					<div class="d-flex flex-wrap align-items-center gap-3 mb-4">
+						<button type="button" class="button button--primary">
+							<i class="fa-solid fa-circle-info button__icon"></i>
+							<span>Lable</span>
+						</button>
+						<button type="button" class="button button--primary button--hover">
+							<i class="fa-solid fa-circle-info button__icon"></i>
+							<span>Lable</span>
+						</button>
+						<button type="button" class="button button--primary button--pressed">
+							<i class="fa-solid fa-circle-info button__icon"></i>
+							<span>Lable</span>
+						</button>
+					</div>
+
+					<!-- Ghost -->
+					<div class="d-flex flex-wrap align-items-center gap-3 mb-4">
+						<button type="button" class="button button--ghost">
+							<i class="fa-solid fa-circle-info button__icon"></i>
+							<span>Lable</span>
+						</button>
+						<button type="button" class="button button--ghost button--hover">
+							<i class="fa-solid fa-circle-info button__icon"></i>
+							<span>Lable</span>
+						</button>
+					</div>
+
+					<!-- Secondary -->
+					<div class="d-flex flex-wrap align-items-center gap-3 mb-4">
+						<button type="button" class="button button--secondary">
+							<i class="fa-solid fa-phone button__icon"></i>
+							<span>+7 (3952) 43-81-69</span>
+						</button>
+						<button type="button" class="button button--secondary button--hover">
+							<i class="fa-solid fa-phone button__icon"></i>
+							<span>+7 (3952) 43-81-69</span>
+						</button>
+					</div>
+
+					<!-- White -->
+					<div class="d-flex flex-wrap align-items-center gap-3 mb-4 p-3 rounded-4" style="background-color: var(--light10); width: fit-content;">
+						<button type="button" class="button button--white">
+							<span>Загрузить ещё</span>
+						</button>
+						<button type="button" class="button button--white button--hover">
+							<span>Загрузить ещё</span>
+						</button>
+					</div>
+
+					<!-- Link -->
+					<div class="d-flex flex-wrap align-items-center gap-4 mb-4">
+						<button type="button" class="button button--link">
+							<span class="button__label">Link</span>
+							<span class="button__round">
+								<i class="fa-solid fa-arrow-right"></i>
+							</span>
+						</button>
+						<button type="button" class="button button--link button--hover">
+							<span class="button__label">Link</span>
+							<span class="button__round">
+								<i class="fa-solid fa-arrow-right"></i>
+							</span>
+						</button>
+						<button type="button" class="button button--link button--pressed">
+							<span class="button__label">Link</span>
+							<span class="button__round">
+								<i class="fa-solid fa-arrow-right"></i>
+							</span>
+						</button>
+					</div>
+
+					<!-- Круглые 40px (стрелки) -->
+					<div class="d-flex flex-wrap align-items-center gap-3 mb-4">
+						<button type="button" class="button button--round" aria-label="Назад">
+							<i class="fa-solid fa-arrow-left"></i>
+						</button>
+						<button type="button" class="button button--round" aria-label="Вперёд">
+							<i class="fa-solid fa-arrow-right"></i>
+						</button>
+						<button type="button" class="button button--round button--hover" aria-label="Вперёд">
+							<i class="fa-solid fa-arrow-right"></i>
+						</button>
+						<button type="button" class="button button--round button--pressed" aria-label="Вперёд">
+							<i class="fa-solid fa-arrow-right"></i>
+						</button>
+					</div>
+
+					<!-- Круглые 36px (light) -->
+					<div class="d-flex flex-wrap align-items-center gap-3 mb-4">
+						<button type="button" class="button button--round button--light button--sm" aria-label="Добавить">
+							<i class="fa-solid fa-plus"></i>
+						</button>
+						<button type="button" class="button button--round button--light button--sm button--hover" aria-label="Добавить">
+							<i class="fa-solid fa-plus"></i>
+						</button>
+						<button type="button" class="button button--round button--light button--sm button--pressed" aria-label="Добавить">
+							<i class="fa-solid fa-plus"></i>
+						</button>
+						<button type="button" class="button button--round button--light button--sm" aria-label="Убрать">
+							<i class="fa-solid fa-minus"></i>
+						</button>
+						<button type="button" class="button button--round button--light button--sm" aria-label="Показать">
+							<i class="fa-solid fa-eye"></i>
+						</button>
+					</div>
+
+					<!-- Dropdown (Menu Item) -->
+					<div class="d-flex flex-wrap align-items-center gap-3 mb-4 p-3 rounded-4" style="background-color: var(--light10); width: fit-content;">
+						<button type="button" class="button button--dropdown">
+							<span>Menu Item</span>
+							<i class="fa-solid fa-chevron-down button__icon"></i>
+						</button>
+						<button type="button" class="button button--dropdown button--hover">
+							<span>Menu Item</span>
+							<i class="fa-solid fa-chevron-down button__icon"></i>
+						</button>
+						<button type="button" class="button button--dropdown button--pressed">
+							<span>Menu Item</span>
+							<i class="fa-solid fa-chevron-down button__icon"></i>
+						</button>
+					</div>
+
+					<!-- Читать полностью / Свернуть -->
+					<div class="d-flex flex-wrap align-items-center gap-4 p-3 rounded-4" style="background-color: var(--light5); width: fit-content;">
+						<button type="button" class="button button--link">
+							<span class="button__label">Читать полностью</span>
+							<span class="button__round">
+								<i class="fa-solid fa-chevron-down"></i>
+							</span>
+						</button>
+						<button type="button" class="button button--link">
+							<span class="button__label">Свернуть</span>
+							<span class="button__round">
+								<i class="fa-solid fa-chevron-up"></i>
+							</span>
+						</button>
+					</div>
+				</div>
+			</section>
+
+			<!-- Компоненты: Поля форм -->
+			<section>
+				<div class="container">
+					<h2 class="h2 mb-4">Поля форм</h2>
+					<div class="row row-cols-1 row-cols-lg-2 g-4">
+						<!-- Поиск -->
+						<div class="col">
+							<div class="d-flex flex-column gap-4">
+								<div class="formWrap">
+									<input type="text" class="formInput formInput--search" placeholder="Поиск по сайту">
+									<i class="fa-solid fa-magnifying-glass formInputIcon"></i>
+								</div>
+								<div class="formWrap">
+									<input type="text" class="formInput formInput--search formInput--hover" placeholder="Поиск по сайту">
+									<i class="fa-solid fa-magnifying-glass formInputIcon"></i>
+								</div>
+								<div class="formWrap">
+									<input type="text" class="formInput formInput--search formInput--focus" value="Text">
+									<i class="fa-solid fa-magnifying-glass formInputIcon"></i>
+								</div>
+								<div class="formWrap">
+									<input type="text" class="formInput formInput--search formInput--filled" value="Text">
+									<i class="fa-solid fa-magnifying-glass formInputIcon"></i>
+								</div>
+							</div>
+						</div>
+						<!-- С лейблом -->
+						<div class="col">
+							<div class="d-flex flex-column gap-4">
+								<div class="formGroup">
+									<label class="formLabel">Lable</label>
+									<input type="text" class="formInput" placeholder="Placeholder">
+								</div>
+								<div class="formGroup">
+									<label class="formLabel">Lable</label>
+									<input type="text" class="formInput formInput--hover" placeholder="Placeholder">
+								</div>
+								<div class="formGroup">
+									<label class="formLabel">Lable</label>
+									<input type="text" class="formInput formInput--focus" value="Text">
+								</div>
+								<div class="formGroup">
+									<label class="formLabel">Lable</label>
+									<input type="text" class="formInput" value="Text">
+								</div>
+								<div class="formGroup">
+									<label class="formLabel">Lable</label>
+									<input type="text" class="formInput formInput--error" value="Text">
+									<div class="formError">Error</div>
+								</div>
+								<div class="formGroup">
+									<label class="formLabel">Lable</label>
+									<input type="text" class="formInput formInput--disabled" value="Text" disabled>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+		</main>
+		<!-- Footer -->
+<footer class="footer" id="footer">
+  <div class="container">
+
+    <!-- Верхняя часть -->
+    <div class="footer__top">
+      <div class="row">
+
+        <!-- Меню -->
+        <div class="col-12 col-lg-3">
+          <nav class="footer__nav" aria-label="Навигация в подвале">
+            <a class="footer__nav-link" href="#">Направления</a>
+            <a class="footer__nav-link" href="#">Цены</a>
+            <a class="footer__nav-link" href="#">Специалисты</a>
+            <a class="footer__nav-link" href="#">О клинике</a>
+            <a class="footer__nav-link" href="#">Отзывы</a>
+            <a class="footer__nav-link" href="#">Акции</a>
+            <a class="footer__nav-link" href="#">Новости и публикации</a>
+          </nav>
+        </div>
+
+        <!-- Контакты -->
+        <div class="col-12 col-lg-4">
+          <div class="footer__contacts">
+            <div class="footer__title">Свяжитесь с нами:</div>
+            <div class="footer__contacts-list">
+              <a class="footer__contact footer__contact--phone" href="tel:+73952438169">
+                <span class="footer__contact-icon">
+                  <svg class="icon icon--15">
+                    <use href="img/icons/icons.svg#phone"></use>
+                  </svg>
+                </span>
+                <span>+7 (3952) 43-81-69</span>
+              </a>
+              <a class="footer__contact footer__contact--link" href="mailto:info@enigmaclinic.ru">
+                <span class="footer__contact-icon">
+                  <i class="fa-solid fa-envelope"></i>
+                </span>
+                <span>info@enigmaclinic.ru</span>
+              </a>
+              <div class="footer__contact">
+                <span class="footer__contact-icon">
+                  <svg class="icon icon--20">
+                    <use href="img/icons/icons.svg#place"></use>
+                  </svg>
+                </span>
+                <span>г. Иркутск, ул. Александра Невского, 15/2</span>
+              </div>
+              <div class="footer__contact">
+                <span class="footer__contact-icon">
+                  <svg class="icon icon--20">
+                    <use href="img/icons/icons.svg#time"></use>
+                  </svg>
+                </span>
+                <span>Режим работы: ежедневно, с 8:00 до 20:00</span>
+              </div>
+            </div>
+            <div class="footer__actions">
+              <button class="button button--primary footer__callback" type="button">
+                <svg class="icon icon--20 button__icon">
+                  <use href="img/icons/icons.svg#message"></use>
+                </svg>
+                <span>Написать нам</span>
+              </button>
+              <!-- Соцсети (мобильная версия) -->
+              <div class="footer__socials footer__socials--mobile d-flex d-lg-none">
+                <a class="button button--round button--sm button--grey" href="#" aria-label="ВКонтакте">
+                  <svg class="icon icon--20">
+                    <use href="img/icons/icons.svg#vk"></use>
+                  </svg>
+                </a>
+                <a class="button button--round button--sm button--grey" href="#" aria-label="MAX">
+                  <svg class="icon icon--20">
+                    <use href="img/icons/icons.svg#max"></use>
+                  </svg>
+                </a>
+                <a class="button button--round button--sm button--grey" href="#" aria-label="Telegram">
+                  <svg class="icon icon--20">
+                    <use href="img/icons/icons.svg#tg"></use>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Соцсети и юридическая информация -->
+        <div class="col-12 col-lg-5">
+          <div class="footer__info">
+            <div class="footer__socials gap-2 footer__socials--desktop d-none d-lg-flex">
+              <a class="button button--round button--sm button--grey" href="#" aria-label="ВКонтакте">
+                <svg class="icon icon--20">
+                  <use href="img/icons/icons.svg#vk"></use>
+                </svg>
+              </a>
+              <a class="button button--round button--sm button--grey" href="#" aria-label="MAX">
+                <svg class="icon icon--20">
+                  <use href="img/icons/icons.svg#max"></use>
+                </svg>
+              </a>
+              <a class="button button--round button--sm button--grey" href="#" aria-label="Telegram">
+                <svg class="icon icon--20">
+                  <use href="img/icons/icons.svg#tg"></use>
+                </svg>
+              </a>
+            </div>
+            <p class="footer__legal">
+              Вся информация на сайте enigmaclinic.ru носит справочный характер и не является публичной офертой.
+              Уточняйте подробности по каждой конкретной косметологической услуге у сотрудников клиники. ООО "Энигма"
+              ИНН:3811463090 / ОГРН:1193850018339
+            </p>
+            <a class="footer__license" href="#">Лицензия № ЛО-38-01-003792</a>
+            <p class="footer__note">
+              *Корпорация Meta (владеющая Facebook, Instagram и WhatsApp) признана в России экстремистской организацией.
+              Её деятельность официально запрещена на территории страны.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Нижняя строка -->
+    <div class="footer__bottom">
+      <div class="footer__copyright">© ООО "Энигма", 2026 г.</div>
+      <div class="footer__docs">
+        <a class="footer__doc" href="#">Соглашение на обработку персональных данных</a>
+        <a class="footer__doc" href="#">Политика обработки персональных данных</a>
+      </div>
+      <div class="footer__dev">
+        <i class="fa-solid fa-gears footer__dev-icon"></i>
+        <span>Разработка сайта - <a href="#">Вангер.рф</a></span>
+      </div>
+    </div>
+
+  </div>
+</footer>
+		<!-- modal -->
+<!-- order -->
+<div class="modal" id="modalOrder">
+
+  <div class="modalHead">
+    <h2 class="h2">Оставьте заявку</h2>
+    <button data-fancybox-close class="f-button is-close-btn" title="Close"><svg xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24" tabindex="-1">
+        <path d="M20 20L4 4m16 0L4 20"></path>
+      </svg>
+    </button>
+  </div>
+
+  <div class="modalContent">
+    <p class="modalDescr">
+      Оставьте заявку на бесплатную консультацию и наши специалисты ответят на все Ваши вопросы
+    </p>
+    <div class="modalForm">
+      <div class="inputW">
+        <input type="text" class="formInput" placeholder="Как вас зовут?">
+      </div>
+      <div class="inputW">
+        <input type="tel" class="formInput" placeholder="+7 (___) ___-__-__" inputmode="text">
+      </div>
+      <button class="button button--blue formBtn">
+        Отправить заявку
+      </button>
+      <div class="agreement">
+        <p>
+          Нажимая кнопку выше, вы даёте согласие на обработку своих персональных данных.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+	</div>
+
+	<script src="js/app.min.js?_v=20261218072639"></script>
+
+</body>
+
+</html>

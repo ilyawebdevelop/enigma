@@ -1,0 +1,142 @@
+// News
+.news {
+  &Inner {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    column-gap: 24px;
+    row-gap: 60px;
+  }
+
+  &TitleAccent {
+    color: var(--aquamarine);
+  }
+
+  &More {
+    justify-self: end;
+  }
+
+  &SliderWrap {
+    position: relative;
+    grid-column: 1 / -1;
+  }
+
+  &Slider {
+    width: 100%;
+
+    .swiper-slide {
+      height: auto;
+    }
+  }
+
+  &Card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 24px 20px;
+    border-radius: 40px;
+    background-color: var(--white);
+  }
+
+  &CardMedia {
+    flex-shrink: 0;
+    height: 200px;
+    border-radius: 24px;
+    overflow: hidden;
+    &:hover {
+      opacity: .85;
+    }
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &CardDate {
+    margin-top: 20px;
+    color: var(--grey);
+  }
+
+  &CardTitle {
+    margin-top: 8px;
+    font-size: 20px;
+    line-height: 140%;
+    font-weight: $medium;
+  }
+
+  &CardLink {
+    transition: color .2s linear;
+
+    &:hover {
+      color: var(--aquamarine);
+    }
+  }
+
+  &CardMore {
+    display: none;
+  }
+
+  @media (max-width: 991px) {
+    overflow: hidden;
+
+    &Inner {
+      grid-template-columns: 100%;
+      row-gap: 24px;
+    }
+
+    &Title {
+      order: 1;
+      font-size: 32px;
+      line-height: 40px;
+    }
+
+    &SliderWrap {
+      order: 2;
+    }
+
+    &More {
+      order: 3;
+      justify-self: stretch;
+      width: 100%;
+    }
+
+    &Slider {
+      overflow: visible;
+
+      .swiper-slide {
+        width: calc(100% - 48px);
+      }
+    }
+
+    &Card {
+      padding: 20px;
+    }
+
+    &CardMedia {
+      height: 156px;
+    }
+
+    &CardDate {
+      margin-top: 20px;
+    }
+
+    &CardTitle {
+      font-size: 16px;
+      line-height: 24px;
+    }
+
+    &CardLink {
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+      overflow: hidden;
+    }
+
+    &CardMore {
+      display: inline-flex;
+      margin-top: 20px;
+    }
+  }
+}

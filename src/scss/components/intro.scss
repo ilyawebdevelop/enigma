@@ -1,0 +1,226 @@
+// Intro
+.intro {
+  padding-top: 14px;
+
+  &-main {
+    display: grid;
+    grid-template-columns: 845fr 395fr;
+    column-gap: 30px;
+    align-items: stretch;
+  }
+
+  // Баннер
+  &-banner {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    min-height: 502px;
+    padding: 40px 56px 48px;
+    border-radius: 48px;
+    overflow: hidden;
+    background-color: var(--light10);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    // белый градиент под текстом поверх фото
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(180deg, rgba(255, 255, 255, 0) 40%, var(--white) 68%);
+    }
+
+    > * {
+      position: relative;
+    }
+  }
+
+  &-title {
+    font-size: 54px;
+    line-height: 56px;
+    font-weight: $regular;
+    color: var(--black);
+  }
+
+  &-title-accent {
+    color: var(--aquamarine);
+  }
+
+  &-subtitle {
+    margin-top: 10px;
+    font-size: 28px;
+    line-height: 36px;
+  }
+
+  // Слайдер акций
+  &-promo {
+    position: relative;
+    height: 100%;
+    width: 100%;
+
+    .swiper-slide {
+      height: auto;
+    }
+
+    .swiper-pagination {
+      --swiper-pagination-bullet-horizontal-gap: 0;
+      position: absolute;
+      bottom: 30px;
+      left: 0;
+      right: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      column-gap: 8px;
+      line-height: 0;
+    }
+
+    .swiper-pagination-bullet {
+      width: 8px;
+      height: 8px;
+      margin: 0;
+      background-color: var(--border);
+      opacity: 1;
+    }
+
+    .swiper-pagination-bullet-active {
+      background-color: var(--aquamarine);
+    }
+  }
+
+  &-promo-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 502px;
+    padding: 32px 32px 76px;
+    border-radius: 48px;
+    background-color: var(--white);
+  }
+
+  &-promo-media {
+    position: relative;
+    flex-shrink: 0;
+    height: 242px;
+    border-radius: 32px;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &-promo-badges {
+    position: absolute;
+    top: 24px;
+    left: 24px;
+    display: flex;
+    align-items: center;
+    column-gap: 10px;
+  }
+
+  &-promo-badge {
+    display: inline-flex;
+    align-items: center;
+    height: 26px;
+    padding: 0 12px;
+    border-radius: 13px;
+    background-color: var(--white);
+    font-size: 14px;
+    line-height: 20px;
+    color: var(--black);
+
+    &--orange {
+      background-color: var(--orange);
+      color: var(--white);
+    }
+  }
+
+  &-promo-title {
+    margin-top: 40px;
+    font-size: 24px;
+    line-height: 32px;
+    font-weight: $regular;
+    color: var(--black);
+  }
+
+  &-promo-link {
+    margin-top: 16px;
+  }
+
+  @media (max-width: 991px) {
+    padding-top: 0;
+
+    &-main {
+      grid-template-columns: 100%;
+      row-gap: 12px;
+    }
+
+    &-banner {
+      min-height: 396px;
+      padding: 16px 16px 30px;
+      border-radius: 32px;
+
+      &::before {
+        background-image: linear-gradient(180deg, rgba(255, 255, 255, 0) 42%, var(--white) 70%);
+      }
+    }
+
+    &-title {
+      font-size: 24px;
+      line-height: 32px;
+    }
+
+    &-subtitle {
+      margin-top: 8px;
+      font-size: 16px;
+      line-height: 24px;
+    }
+
+    &-promo {
+      height: auto;
+
+      .swiper-pagination {
+        position: static;
+        margin-top: 24px;
+      }
+    }
+
+    &-promo-card {
+      min-height: 0;
+      padding: 16px 16px 20px;
+      border-radius: 32px;
+    }
+
+    &-promo-media {
+      height: 185px;
+      border-radius: 24px;
+    }
+
+    &-promo-badges {
+      top: 12px;
+      left: 12px;
+    }
+
+    &-promo-badge {
+      height: 30px;
+      padding: 0 16px;
+      border-radius: 15px;
+    }
+
+    &-promo-title {
+      margin-top: 32px;
+      font-size: 20px;
+      line-height: 28px;
+    }
+
+    &-promo-link {
+      margin-top: 20px;
+    }
+  }
+}
+

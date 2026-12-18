@@ -1,0 +1,378 @@
+// btn
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 12px;
+  width: fit-content;
+  height: 48px;
+  padding: 0 24px;
+  border-radius: 32px;
+  font-family: var(--font-family);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: $medium;
+  color: var(--black);
+  white-space: nowrap;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color .2s linear, color .2s linear, border-color .2s linear, box-shadow .2s linear, opacity .2s linear;
+
+  &__icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 12px;
+    line-height: 1;
+    transition: color .2s linear, transform .2s linear;
+  }
+
+  &__label {
+    transition: color .2s linear, text-decoration-color .2s linear;
+    font-weight: 400;
+  }
+
+  &__icon--white,
+  & .button__icon.button__icon--white {
+    color: var(--white);
+  }
+
+  &__round {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: var(--light10);
+    color: var(--aquamarine);
+    font-size: 14px;
+    transition: background-color .2s linear, color .2s linear;
+    &--white {
+      background-color: #fff;
+      svg {
+        fill: currentColor!important;
+        stroke: transparent!important;
+      }
+    }
+  }
+
+  // Основная (aquamarine)
+  &--primary {
+    background-color: var(--aquamarine);
+    color: var(--white);
+
+    .button__icon {
+      color: var(--celadon);
+    }
+
+    &:hover,
+    &.button--hover,
+    &:active,
+    &.button--pressed {
+      background-color: var(--aquamarine-dark);
+
+      .icon {
+        fill: #fff;
+      }
+    }
+
+    .icon {
+      fill: #96E3E5;
+    }
+  }
+
+  // Вторичная (light10, серая иконка)
+  &--secondary {
+    background-color: var(--light10);
+    color: var(--black);
+
+    .button__icon {
+      color: var(--grey);
+    }
+
+    &:hover,
+    &.button--hover {
+      color: var(--aquamarine);
+
+      .button__icon {
+        color: var(--aquamarine);
+      }
+    }
+
+    &:active,
+    &.button--pressed {
+      color: var(--aquamarine-dark);
+
+      .button__icon {
+        color: var(--aquamarine-dark);
+      }
+    }
+  }
+
+  // Белая пилюля (для серых фонов)
+  &--white {
+    background-color: var(--white);
+    color: var(--black);
+
+    .button__icon {
+      color: var(--grey);
+    }
+
+    &:hover,
+    &.button--hover,
+    &:active,
+    &.button--pressed {
+      color: var(--aquamarine);
+
+      .button__icon {
+        color: var(--aquamarine);
+      }
+    }
+  }
+
+  // Ghost: иконка + текст без фона
+  &--ghost {
+    height: auto;
+    padding: 0;
+    border-radius: 0;
+    background-color: transparent;
+    color: var(--black);
+
+    .button__icon {
+      color: var(--grey);
+    }
+
+    &:hover,
+    &.button--hover {
+      color: var(--aquamarine);
+
+      .button__icon {
+        color: var(--aquamarine);
+      }
+    }
+
+    &:active,
+    &.button--pressed {
+      color: var(--aquamarine-dark);
+
+      .button__icon {
+        color: var(--aquamarine-dark);
+      }
+    }
+  }
+
+  // Link: текстовая ссылка + круглая стрелка
+  &--link {
+    height: auto;
+    padding: 0;
+    border-radius: 0;
+    background-color: transparent;
+    color: var(--aquamarine);
+
+    .icon {
+      fill: none;
+      stroke: var(--aquamarine);
+    }
+
+    &:hover,
+    &.button--hover {
+      .button__label {
+        // text-decoration: underline;
+      }
+
+      .button__round {
+        background-color: var(--aquamarine);
+        color: var(--white);
+
+        svg {
+          stroke: #fff;
+        }
+      }
+    }
+
+    &:active,
+    &.button--pressed {
+      .button__round {
+        background-color: var(--aquamarine-dark);
+        color: var(--white);
+      }
+    }
+  }
+
+  // Menu Item (dropdown)
+  &--dropdown {
+
+
+    .button__icon {
+      color: var(--grey);
+    }
+
+    &:hover,
+    &.button--hover {
+      color: var(--aquamarine);
+
+      .button__icon {
+        color: var(--aquamarine);
+      }
+    }
+
+    &:active,
+    &.button--pressed {
+      color: var(--aquamarine);
+
+      .button__icon {
+        color: var(--grey);
+        transform: rotate(180deg);
+      }
+    }
+  }
+
+  // Круглая 40px (по умолчанию белая с тенью)
+  &--round {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border-radius: 50%;
+    background-color: var(--white);
+    color: var(--aquamarine);
+    box-shadow: 0 4px 16px rgba(51, 51, 51, .08);
+
+    &:hover,
+    &.button--hover {
+      background-color: var(--aquamarine);
+      color: var(--white);
+      box-shadow: none;
+    }
+
+    &:active,
+    &.button--pressed {
+      background-color: var(--aquamarine-dark);
+      color: var(--white);
+      box-shadow: none;
+    }
+
+    // Светлый вариант: фон light10, иконка серая
+    &.button--light {
+      background-color: var(--light10);
+      color: var(--grey);
+      box-shadow: none;
+
+      &:hover,
+      &.button--hover {
+        background-color: var(--aquamarine);
+        color: var(--white);
+      }
+
+      &:active,
+      &.button--pressed {
+        background-color: var(--aquamarine-dark);
+        color: var(--white);
+      }
+    }
+
+    // Круглая 36px
+    &.button--sm {
+      width: 36px;
+      height: 36px;
+    }
+
+    // Без тени
+    &.button--flat {
+      box-shadow: none;
+    }
+
+    // Белый круг с серой иконкой (шапка, меню)
+    &.button--grey {
+      background-color: var(--white);
+      color: var(--grey);
+      box-shadow: none;
+
+      .button__icon {
+        color: inherit;
+      }
+
+      &:hover,
+      &.button--hover {
+        background-color: var(--aquamarine);
+        color: var(--white);
+      }
+
+      &:active,
+      &.button--pressed {
+        background-color: var(--aquamarine-dark);
+        color: var(--white);
+      }
+    }
+
+    // Aquamarine круг с белой иконкой (бургер)
+    &.button--primary {
+      background-color: var(--aquamarine);
+      color: var(--white);
+      box-shadow: none;
+
+      .button__icon {
+        color: var(--white);
+      }
+
+      &:hover,
+      &.button--hover {
+        background-color: var(--aquamarine-dark);
+        color: var(--white);
+      }
+
+      &:active,
+      &.button--pressed {
+        background-color: var(--aquamarine-dark);
+        color: var(--white);
+      }
+    }
+  }
+
+  // Неактивная
+  &:disabled,
+  &.button--disabled {
+    opacity: .5;
+    pointer-events: none;
+  }
+
+}
+
+.icon {
+  display: inline-block;
+  flex-shrink: 0;
+  fill: currentColor;
+  transition: fill .2s linear, color .2s linear;
+
+  &--15 {
+    width: 15px;
+    height: 15px;
+  }
+
+  &--20 {
+    width: 20px;
+    height: 20px;
+  }
+
+  &--24 {
+    width: 24px;
+    height: 24px;
+  }
+
+  &.stroke-green {
+    fill: transparent;
+    stroke: var(--aquamarine);
+  }
+}
+
+.headerBtnOrder {
+  flex: 1;
+}
+
+.doctorsCardMore {
+  column-gap: 16px;
+  font-weight: 400;
+}

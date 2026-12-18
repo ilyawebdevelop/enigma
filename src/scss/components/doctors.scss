@@ -1,0 +1,203 @@
+// Doctors
+.doctors {
+
+  &Head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  &All {
+    @media (max-width: 1199.98px) {
+      width: 100%;
+    }
+  }
+
+  &Slider {
+    width: 100%;
+
+    .swiper-slide {
+      height: auto;
+    }
+  }
+
+  &Card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 24px;
+    border-radius: 40px;
+    background-color: var(--white);
+  }
+
+  &CardContent {
+    padding: 8px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+
+  &CardMedia {
+    position: relative;
+    flex-shrink: 0;
+    aspect-ratio: 258 / 300;
+    border: 1px solid var(--light10);
+    border-radius: 24px;
+    overflow: hidden;
+  }
+
+  &CardPhoto {
+    display: block;
+    width: 100%;
+    height: 100%;
+    transition: opacity .2s linear;
+
+    &:hover {
+      opacity: .85;
+    }
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &CardBadge {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    z-index: 2;
+    padding: 4px 12px;
+    border-radius: 32px;
+    background-color: var(--orange);
+    color: var(--white);
+    font-weight: 500;
+    font-size: 13px;
+    line-height: 154%;
+    letter-spacing: 0.02em;
+    pointer-events: none;
+  }
+
+  &CardPlay {
+    position: absolute;
+    right: 16px;
+    bottom: 16px;
+    z-index: 2;
+    background-color: var(--celadon);
+    color: var(--white);
+    box-shadow: none;
+
+    &:hover,
+    &.button--hover {
+      background-color: var(--aquamarine);
+      color: var(--white);
+    }
+
+    &:active,
+    &.button--pressed {
+      background-color: var(--aquamarine-dark);
+      color: var(--white);
+    }
+  }
+
+  &CardTitle {
+    margin-top: 12px;
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: $medium;
+
+    a {
+      transition: color .2s linear;
+
+      &:hover {
+        color: var(--aquamarine);
+      }
+    }
+  }
+
+  &CardSurname {
+    display: block;
+    text-transform: uppercase;
+  }
+
+  &CardName {
+    display: block;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+
+  &CardText {
+    margin-top: 12px;
+    line-height: 125%;
+  }
+
+  &CardActions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: auto;
+    padding-top: 20px;
+  }
+
+  &MoreWrap {
+    margin-top: 45px;
+    text-align: center;
+  }
+
+  &More {
+    min-width: 236px;
+  }
+
+  &SlideHidden {
+    display: none;
+  }
+
+  @media (max-width: 1199.98px) {
+    overflow: hidden;
+
+    &Slider {
+      overflow: visible;
+
+      .swiper-slide {
+        width: calc(100% - 45px);
+      }
+    }
+
+    &All {
+      margin-top: 45px;
+    }
+
+    &Card {
+      padding: 20px;
+    }
+
+    &CardMedia {
+      aspect-ratio: 1 / 1;
+    }
+
+    &CardTitle {
+      margin-top: 16px;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    &Slider {
+
+      .swiper-wrapper {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+        transform: none !important;
+      }
+
+      .swiper-slide {
+        width: auto !important;
+        margin-right: 0 !important;
+      }
+    }
+  }
+}

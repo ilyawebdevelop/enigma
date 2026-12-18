@@ -1,0 +1,57 @@
+// Универсальный последний слайд «Все ...»
+.sliderAllSlide {
+  height: auto;
+}
+
+.sliderAllCard {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 12px;
+  height: 100%;
+  padding: 24px;
+  border-radius: 40px;
+  background-color: var(--white);
+  color: var(--aquamarine);
+  font-size: 24px;
+  line-height: 140%;
+  font-weight: $light;
+  text-align: center;
+  transition: background-color .2s linear;
+  border: 2px solid #fff;
+
+  &:hover {
+    background-color: var(--aquamarine);
+    color: var(--white);
+
+    .sliderAllRound {
+      background-color: var(--celadon);
+      color: var(--aquamarine);
+    }
+  }
+}
+
+.sliderAllLabel {
+  transition: color .2s linear;
+}
+
+.sliderAllRound {
+  font-weight: 300;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--light5);
+  font-size: 14px;
+  line-height: 1;
+  transition: background-color .2s linear, color .2s linear;
+
+  svg {
+    fill: transparent;
+    stroke: currentColor;
+  }
+}
+

@@ -1,0 +1,173 @@
+.stocks {
+  overflow: hidden;
+
+  .sectTitle {
+    @media (min-width: 992px) {
+      font-size: 64px;
+      line-height: 80px;
+    }
+  }
+
+  .stocksTitleAccent {
+    color: var(--aquamarine);
+  }
+
+  .stocksTitleBr {
+    @media (max-width: 991px) {
+      display: none;
+    }
+  }
+
+  .stocksHead {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+
+    @media (max-width: 991px) {
+      margin-bottom: 40px;
+    }
+  }
+
+  .stocksAllBtn {
+    &Head {
+      @media (min-width: 992px) {
+        margin-bottom: 16px;
+      }
+
+      @media (max-width: 991px) {
+        display: none;
+      }
+    }
+
+    &Mobile {
+      display: none;
+
+      @media (max-width: 991px) {
+        display: inline-flex;
+        width: 100%;
+        margin-top: 40px;
+      }
+    }
+  }
+
+  .stocksSlider {
+    @media (max-width: 575px) {
+      margin-right: -12px;
+    }
+  }
+
+  .stocksSlide {
+    width: 310px;
+    height: auto;
+
+    @media (min-width: 992px) {
+      width: calc((100% - 84px) / 4);
+    }
+  }
+
+  .stocksSlider .sliderAllCard {
+    border-radius: 40px;
+  }
+
+  .stocksCard {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 24px;
+    background-color: var(--white);
+    border-radius: 40px;
+  }
+
+  .stocksCardMedia {
+    display: block;
+    position: relative;
+    border-radius: 24px;
+    overflow: hidden;
+
+    &:hover {
+      opacity: .85;
+    }
+  }
+
+  .stocksCardImg {
+    display: block;
+    width: 100%;
+    height: 192px;
+    object-fit: cover;
+    border-radius: 24px;
+
+    @media (min-width: 992px) {
+      height: 200px;
+    }
+  }
+
+  .stocksCardTag {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 12px;
+    border-radius: 100px;
+    background-color: #F2764C;
+    color: var(--white);
+    font-size: 16px;
+    line-height: 150%;
+    font-weight: $medium;
+    letter-spacing: 0.02em;
+
+  }
+
+  .stocksCardDate {
+    position: absolute;
+    left: 16px;
+    bottom: 16px;
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 12px;
+    border-radius: 100px;
+    background-color: var(--white);
+    color: var(--black);
+    font-size: 14px;
+    line-height: 140%;
+    font-weight: $medium;
+  }
+
+  .stocksCardBody {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    padding: 20px 12px 0;
+  }
+
+  .stocksCardTitle {
+    font-size: 14px;
+    line-height: 140%;
+    font-weight: $regular;
+
+    @media (min-width: 992px) {
+      font-size: 20px;
+      font-weight: 500;
+    }
+  }
+
+  .stocksCardLink {
+    transition: color .2s linear;
+
+    &:hover {
+      color: var(--aquamarine);
+    }
+  }
+
+  .stocksCardMore {
+    margin-top: auto;
+    padding-top: 12px;
+    width: fit-content;
+
+    .icon {
+      fill: none;
+      stroke: currentColor;
+    }
+  }
+}

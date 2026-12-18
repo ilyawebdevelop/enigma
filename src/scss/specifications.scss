@@ -1,0 +1,440 @@
+// Specifications
+
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  color: var(--black);
+  font-family: var(--font-family);
+  font-weight: $regular;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body.hidden {
+  overflow: hidden;
+}
+
+body.modal-open {
+  overflow: hidden;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+}
+
+table {
+  border-spacing: 0;
+  width: 100%;
+}
+
+section {
+  padding-top: 120px;
+  padding-bottom: 120px;
+
+  @media (max-width: 991px) {
+    padding-bottom: 35px;
+    padding-top: 35px;
+  }
+}
+
+.sect {
+  &.pb-0 {
+    padding-bottom: 0;
+  }
+
+  &.pt-0 {
+    padding-top: 0;
+  }
+}
+
+// Насыщенность шрифта
+.fw-light {
+  font-weight: $light;
+}
+
+.fw-regular {
+  font-weight: $regular;
+}
+
+.fw-medium {
+  font-weight: $medium;
+}
+
+.fw-semibold {
+  font-weight: $semibold;
+}
+
+.fw-bold {
+  font-weight: $bold;
+}
+
+.sectHead {
+  margin-bottom: 45px;
+
+  @media (max-width:1199px) {
+    margin-bottom: 24px;
+  }
+
+  &--mb-lg {
+    margin-bottom: 64px;
+  }
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  position: relative;
+  background: var(--light5);
+}
+
+.main {
+  flex: 1 0 auto;
+}
+
+.footer {
+  flex: 0 0 auto;
+}
+
+.container {
+  padding: 0 var(--container-offset);
+  // max-width: var(--container-width);
+  // margin: 0 auto;
+
+  @media (max-width: 575px) {
+    padding: 0 12px;
+  }
+}
+
+.container {
+  padding: 0 15px;
+}
+
+@media (min-width: 575.98px) {
+  .container {
+    max-width: 540px;
+    margin: auto;
+    padding: 0;
+  }
+}
+
+@media (min-width: 767.98px) {
+  .container {
+    max-width: 720px;
+  }
+}
+
+@media (min-width: 991.98px) {
+  .container {
+    max-width: 960px;
+  }
+}
+
+@media (min-width: 1199.98px) {
+  .container {
+    max-width: 1140px;
+  }
+}
+
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1270px;
+  }
+}
+
+.container-fluid {
+  max-width: 100%;
+}
+
+// ===== Typography =====
+// Onest: заголовки Regular (400), размеры/интерлиньяжи по макету
+h1,
+.h1,
+h2,
+.h2,
+h3,
+.h3,
+h4,
+.h4,
+h5,
+.h5,
+h6,
+.h6 {
+  font-family: var(--font-family);
+  color: var(--black);
+  font-weight: $light;
+  margin-bottom: 0;
+}
+
+h1,
+.h1 {
+  font-size: 64px;
+  line-height: 80px;
+}
+
+h2,
+.h2 {
+  font-size: 48px;
+  line-height: 56px;
+}
+
+h3,
+.h3 {
+  font-size: 32px;
+  line-height: 40px;
+}
+
+h4,
+.h4 {
+  font-size: 24px;
+  line-height: 32px;
+}
+
+h5,
+.h5 {
+  font-size: 20px;
+  line-height: 28px;
+}
+
+h6,
+.h6 {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+@media (max-width: 991px) {
+
+  h1,
+  .h1 {
+    font-size: 40px;
+    line-height: 48px;
+  }
+
+  h2,
+  .h2 {
+    font-size: 32px;
+    line-height: 40px;
+  }
+
+  h3,
+  .h3 {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  h4,
+  .h4 {
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  h5,
+  .h5 {
+    font-size: 18px;
+    line-height: 24px;
+  }
+}
+
+// Текстовые стили: Large / Paragraph / Small / Extra Small / Button text / Editable text
+.text-lg {
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: $regular;
+}
+
+.text-sm {
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.text-xs {
+  font-size: 10px;
+  line-height: 14px;
+}
+
+.text-btn {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: $medium;
+}
+
+.text-editable {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: $medium;
+}
+
+.text-grey {
+  color: var(--grey);
+}
+
+// Хлебные крошки
+.breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--black);
+
+  &__item {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    &:not(:last-child) {
+      margin-right: 8px;
+
+      &::after {
+        content: "/";
+        color: var(--grey);
+      }
+    }
+
+    &:last-child {
+      color: var(--grey);
+    }
+  }
+
+  &__link {
+    transition: color .2s linear;
+
+    &:hover {
+      color: var(--aquamarine);
+    }
+  }
+}
+
+.underline {
+  text-decoration: underline;
+}
+
+@-webkit-keyframes shows {
+  from {
+    opacity: 0;
+    -webkit-transform: translateY(-120px);
+    transform: translateY(-120px);
+  }
+
+  to {
+    opacity: 1;
+    -webkit-transform: translateY(0);
+    transform: translateY(0);
+  }
+}
+
+@keyframes shows {
+  from {
+    opacity: 0;
+    -webkit-transform: translateY(-120px);
+    transform: translateY(-120px);
+  }
+
+  to {
+    opacity: 1;
+    -webkit-transform: translateY(0);
+    transform: translateY(0);
+  }
+}
+
+.content {
+  &>p {
+    margin-bottom: 15px;
+
+    a {
+      display: inline;
+      border-bottom: 1px solid #000;
+    }
+  }
+
+  &>ul {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    list-style-type: disc;
+    padding-left: 20px;
+  }
+
+  &>a {
+    display: inline;
+    border-bottom: 1px solid var(--black);
+  }
+}
+
+.navArrow {
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+
+  &.swiper-button-disabled {
+    opacity: .4;
+    pointer-events: none;
+  }
+}
+
+// Сворачиваемый текст (универсальный блок)
+.actionTextWrap {
+  .actionText {
+    position: relative;
+    overflow: hidden;
+    max-height: 250px;
+    -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 70%, transparent 100%);
+    transition: max-height .3s linear;
+
+    @media (max-width: 991px) {
+      max-height: 280px;
+    }
+  }
+
+  .loadMoreText {
+    display: flex;
+    margin: 32px auto 0;
+
+
+
+    .icon {
+      transition: transform .3s linear, fill .2s linear, color .2s linear;
+    }
+  }
+
+  &.isOpen {
+    .actionText {
+      max-height: none;
+      -webkit-mask-image: none;
+      mask-image: none;
+    }
+
+    .loadMoreText .icon {
+      transform: rotate(180deg);
+    }
+  }
+}
+
+.seo {
+  h2 {
+    font-size: 32px;
+    line-height: 125%;
+  }
+
+  .sectHead {
+    margin-bottom: 32px;
+  }
+}

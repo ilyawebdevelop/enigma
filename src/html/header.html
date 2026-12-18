@@ -1,0 +1,112 @@
+<!-- Header -->
+<header class="header" id="header">
+	<div class="container">
+
+		<!-- Верхняя строка -->
+		<div class="header__top">
+			<div class="header__top-item">
+				<span class="header__icon">
+					<svg class="icon icon--20"><use href="@img/icons/icons.svg#place"></use></svg>
+				</span>
+				<span>г. Иркутск, ул. Александра Невского, 15/2</span>
+			</div>
+			<div class="header__top-item">
+				<span class="header__icon">
+					<svg class="icon icon--20"><use href="@img/icons/icons.svg#time"></use></svg>
+				</span>
+				<span>Режим работы: ежедневно, с 8:00 до 20:00</span>
+			</div>
+			<div class="header__top-item">
+				<span class="header__icon">
+					<svg class="icon icon--15"><use href="@img/icons/icons.svg#star"></use></svg>
+				</span>
+				<a class="header__top-link" href="#">Лицензия № ЛО-38-01-003792</a>
+			</div>
+			<button class="button button--round button--sm button--grey" type="button" aria-label="Версия для слабовидящих">
+				<svg class="icon icon--20"><use href="@img/icons/icons.svg#eye"></use></svg>
+			</button>
+			<div class="header__socials">
+				<a class="button button--round button--sm button--grey" href="#" aria-label="ВКонтакте">
+					<svg class="icon icon--20"><use href="@img/icons/icons.svg#vk"></use></svg>
+				</a>
+				<a class="button button--round button--sm button--grey" href="#" aria-label="MAX">
+					<svg class="icon icon--20"><use href="@img/icons/icons.svg#max"></use></svg>
+				</a>
+				<a class="button button--round button--sm button--grey" href="#" aria-label="Telegram">
+					<svg class="icon icon--20"><use href="@img/icons/icons.svg#tg"></use></svg>
+				</a>
+			</div>
+		</div>
+
+		<!-- Основная строка -->
+		<div class="header__main">
+			<a class="header__logo" href="#">
+				<img src="@img/header/logo.svg" alt="Клиника Энигма">
+			</a>
+			<form class="header__search formWrap" action="#" role="search">
+				<input class="formInput formInput--search" type="text" name="s" placeholder="Поиск по сайту">
+				<svg class="icon icon--24 formInputIcon"><use href="@img/icons/icons.svg#search"></use></svg>
+			</form>
+			<div class="header__contacts">
+				<a class="header__phone" href="tel:+73952438169">
+					<svg class="icon icon--20"><use href="@img/icons/icons.svg#phone"></use></svg>
+					<span>+7 (3952) 43-81-69</span>
+				</a>
+				<button class="button button--white header__callback" type="button">
+					<svg class="icon icon--20 button__icon"><use href="@img/icons/icons.svg#message"></use></svg>
+					<span>Написать нам</span>
+				</button>
+			</div>
+		</div>
+
+		<!-- Навигация -->
+		<nav class="header__nav" aria-label="Основная навигация">
+			<a class="button button--dropdown button--white header__nav-btn" href="#">
+				<span>Направления</span>
+				<i class="fa-solid fa-chevron-down button__icon"></i>
+			</a>
+			<a class="button button--white header__nav-btn" href="#">
+				<span>Цены</span>
+			</a>
+			<a class="button button--white header__nav-btn" href="#">
+				<span>Специалисты</span>
+			</a>
+			<a class="button button--dropdown button--white header__nav-btn" href="#">
+				<span>О клинике</span>
+				<i class="fa-solid fa-chevron-down button__icon"></i>
+			</a>
+			<a class="button button--white header__nav-btn" href="#">
+				<span>Отзывы</span>
+			</a>
+			<a class="button button--white header__nav-btn" href="#">
+				<span>Акции</span>
+			</a>
+			<a class="button button--primary header__nav-btn headerBtnOrder" href="#">
+				<svg class="icon icon--20 button__icon button__icon--white"><use href="@img/icons/icons.svg#calendar"></use></svg>
+				<span>Записаться</span>
+			</a>
+		</nav>
+
+		<!-- Мобильная шапка -->
+		<div class="header__mobile">
+			<a class="header__logo" href="#">
+				<img src="@img/header/logo.svg" alt="Клиника Энигма">
+			</a>
+			<div class="header__mobile-actions">
+				<button class="button button--round button--sm button--grey header__mobile-btn--search" type="button" aria-label="Поиск">
+					<svg class="icon icon--20"><use href="@img/icons/icons.svg#search"></use></svg>
+				</button>
+				<button class="button button--round button--sm button--primary header__mobile-btn--burger" type="button" aria-label="Меню" aria-controls="mobileMenu" aria-expanded="false">
+					<i class="fa-solid fa-bars"></i>
+				</button>
+			</div>
+		</div>
+		<form class="header__mobile-search formWrap" action="#" role="search">
+			<input class="formInput formInput--search" type="text" name="s" placeholder="Поиск по сайту">
+			<svg class="icon icon--24 formInputIcon"><use href="@img/icons/icons.svg#search"></use></svg>
+		</form>
+
+	</div>
+
+	@@include('mobileMenu.html',{})
+</header>

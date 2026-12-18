@@ -1,0 +1,45 @@
+// Общие стили слайдеров
+.swiperW {
+  position: relative;
+}
+
+.slideNav {
+  position: absolute;
+  top: 50%;
+  z-index: 10;
+  transform: translateY(-50%);
+
+  &:hover {
+    .stroke-green {
+      fill: transparent;
+      stroke: currentColor;
+    }
+  }
+
+  &Prev {
+    left: -30px;
+  }
+
+  &Next {
+    right: -30px;
+  }
+
+  &.swiper-button-disabled {
+    opacity: .4;
+    pointer-events: none;
+  }
+
+  @media (max-width: 1399.98px) {
+    &Prev {
+      left: -20px;
+    }
+
+    &Next {
+      right: -20px;
+    }
+  }
+
+  @media (max-width: 991px) {
+    display: none;
+  }
+}
