@@ -2,6 +2,9 @@
 .modal {
   display: none;
   color: var(--black);
+  width: 960px;
+  border-radius: 0;
+
   &-header {
     padding: 45px;
     padding-bottom: 25px;
@@ -16,9 +19,61 @@
   &-title {
     font-size: 23px;
   }
-  .btn-close {
-    background: none;
-    opacity: 1;
+
+  .is-close-btn {
+    width: 36px;
+    height: 36px;
+    background-color: var(--light5);
+    border-radius: 50%;
+    margin-right: 24px;
+    margin-top: 24px;
+    color: var(--aquamarine);
+
+    &:hover {
+      background-color: var(--light10);
+      color: var(--aquamarine);
+    }
+
+    svg {
+      width: 16px;
+      height: 16px;
+      stroke-width: 3px;
+    }
   }
 }
 
+.equipModalGrid {
+  display: flex;
+  column-gap: 40px;
+}
+
+.equipModalImg {
+  width: 300px;
+  height: fit-content;
+  border-radius: 24px;
+  position: sticky;
+  top: 10px;
+}
+
+.modalEq {
+  scrollbar-width: thin;
+  scrollbar-color: var(--aquamarine) transparent;
+
+  &::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    border-radius: 999px;
+    background-color: var(--aquamarine);
+
+    &:hover {
+      background-color: var(--aquamarine-dark);
+    }
+  }
+  
+}
