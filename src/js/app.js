@@ -109,6 +109,9 @@ equipSliders.forEach((slider) => {
 			768: {
 				slidesPerView: 2,
 			},
+			992: {
+				slidesPerView: 3,
+			},
 			1200: {
 				slidesPerView: 3,
 				spaceBetween: 20,
@@ -149,8 +152,12 @@ reviewsSliders.forEach((slider) => {
 	});
 });
 
+
 // Слайдер специалистов
 const doctorsSliders = document.querySelectorAll('.doctorsSlider');
+
+
+
 
 doctorsSliders.forEach((slider) => {
 	const doctors = slider.closest('.doctors');
@@ -166,6 +173,9 @@ doctorsSliders.forEach((slider) => {
 			},
 			768: {
 				slidesPerView: 2,
+			},
+			992: {
+				slidesPerView: 3,
 			},
 			1200: {
 				enabled: false,
@@ -195,6 +205,8 @@ doctorsSliders.forEach((slider) => {
 		}
 	});
 });
+
+
 
 // Сворачиваемый текст (универсально для подобных блоков)
 const actionTextWraps = document.querySelectorAll('.actionTextWrap');

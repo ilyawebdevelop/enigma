@@ -1,5 +1,6 @@
 // Equipment
 .equip {
+  overflow: hidden;
 
   &TitleAccent {
     color: var(--aquamarine);
@@ -11,6 +12,9 @@
 
   &Slider {
     width: 100%;
+    @media(max-width: 1199px){
+      overflow: visible;
+    }
 
     .swiper-slide {
       height: auto;
@@ -28,6 +32,11 @@
       padding-left: 10px;
       padding-right: 10px;
       padding-bottom: 8px;
+      @media(max-width: 991px){
+        padding-left: 0;
+        padding-right: 0;
+        padding-bottom: 10px;
+      }
     }
   }
 
@@ -67,26 +76,33 @@
   &CardSubtitle {
     margin-top: 8px;
     color: var(--aquamarine);
+    @media(max-width: 991px){
+      margin-top: 4px;
+    }
   }
 
   &CardText {
     margin-top: 24px;
     color: var(--grey);
+    @media(max-width: 991px){
+      font-size: 14px;
+      line-height: 143%;
+      margin-top: 16px;
+    }
   }
 
   &CardProducer {
     margin-top: 16px;
     color: var(--grey);
+    @media(max-width: 991px){
+      font-size: 14px;
+      line-height: 140%;
+      margin-top: 12px;
+    }
   }
 
   @media (max-width: 991px) {
     overflow: hidden;
-
-    &Title {
-      margin-bottom: 32px;
-      font-size: 40px;
-      line-height: 48px;
-    }
 
     &Slider {
       overflow: visible;
@@ -97,7 +113,7 @@
     }
 
     &Card {
-      padding: 20px;
+      padding: 24px;
     }
 
     &CardMedia {
