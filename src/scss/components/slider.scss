@@ -58,8 +58,12 @@
   width: 8px;
   height: 8px;
   margin: 0;
-  background-color: var(--border);
+  background-color: var(--light10);
   opacity: 1;
+  transition: background-color .2s linear;
+  &:hover {
+    background-color: var(--aquamarine);
+  }
 }
 
 .swiper-pagination-bullet-active {

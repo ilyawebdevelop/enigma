@@ -80,6 +80,10 @@ introPromoSliders.forEach((slider) => {
 			el: slider.querySelector('.swiper-pagination'),
 			clickable: true,
 		},
+		autoplay: {
+			delay: 3000,
+			disableOnInteraction: false,
+		},
 	});
 });
 

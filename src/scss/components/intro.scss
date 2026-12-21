@@ -1,11 +1,23 @@
 // Intro
 .intro {
   padding-top: 14px;
-  @media(max-width: 575px){
-
-  }
   .container {
-
+    @media(max-width: 575px){
+      padding-left: 0;
+      padding-right: 0;
+    }
+    &>.row {
+      @media(max-width: 575px){
+        margin-left: 0;
+        margin-right: 0;
+      }
+      .col-lg-8,.col-lg-4 {
+        @media(max-width: 575px){
+          padding-left: 0;
+          padding-right: 0;
+        }
+      }
+    }
   }
 
   // Баннер
@@ -25,6 +37,12 @@
     background-size: cover;
     background-repeat: no-repeat;
 
+    @media(max-width: 1199px) {
+      padding: 30px;
+      border-radius: 60px;
+      min-height: 450px;
+    }
+
     // белый градиент под текстом поверх фото
     &::before {
       content: "";
@@ -43,6 +61,14 @@
     line-height: 115%;
     font-weight: $regular;
     color: var(--black);
+
+    @media(max-width: 1400px) {
+      font-size: 46px;
+    }
+
+    @media(max-width: 1199px) {
+      font-size: 36px;
+    }
   }
 
   &-title-accent {
@@ -53,6 +79,10 @@
     margin-top: 10px;
     font-size: 32px;
     line-height: 125%;
+
+    @media(max-width: 1199px) {
+      font-size: 26px;
+    }
   }
 
   // Слайдер акций
@@ -63,11 +93,12 @@
 
     .swiper-slide {
       height: auto;
+      padding-bottom: 30px;
     }
 
     .swiper-pagination {
       position: absolute;
-      bottom: 30px;
+      bottom: 65px;
       left: 0;
       right: 0;
     }
@@ -79,8 +110,15 @@
     height: 100%;
     min-height: 502px;
     padding: 36px;
+    padding-bottom: 60px;
     border-radius: 80px;
     background-color: var(--white);
+
+    @media(max-width: 1199px) {
+      border-radius: 60px;
+      padding: 24px;
+      min-height: 450px;
+    }
   }
 
   &-promo-media {
@@ -89,6 +127,11 @@
     height: 242px;
     border-radius: 40px;
     overflow: hidden;
+
+    @media(max-width: 1199px) {
+      height: 215px;
+    }
+
     &:hover {
       opacity: .85;
     }
@@ -120,6 +163,7 @@
     line-height: 20px;
     color: var(--black);
     font-weight: 500;
+
     &.text-sm {
       font-size: 14px;
     }
@@ -131,16 +175,21 @@
   }
 
   &-promo-title {
-    margin-top: 40px;
+    margin-top: 32px;
     font-size: 24px;
     line-height: 32px;
     font-weight: $regular;
     color: var(--black);
-     a {
-        &:hover {
-          color: var(--aquamarine);
-        }
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+
+    a {
+      &:hover {
+        color: var(--aquamarine);
       }
+    }
   }
 
   &-promo-link {
@@ -152,7 +201,7 @@
 
     &-banner {
       min-height: 396px;
-      padding: 16px 16px 30px;
+      padding: 16px 24px 30px;
       border-radius: 48px;
 
       &::before {
@@ -163,7 +212,7 @@
     &-title {
       font-size: 24px;
       line-height: 32px;
-     
+      font-weight: 500;
     }
 
     &-subtitle {
@@ -177,18 +226,25 @@
 
       .swiper-pagination {
         position: static;
-        margin-top: 24px;
+        bottom: unset;
+
+        &-bullet {
+          background-color: var(--grey);
+          &-active {
+            background-color: var(--aquamarine);
+          }
+        }
       }
     }
 
     &-promo-card {
       min-height: 0;
-      padding: 16px 16px 20px;
+      padding: 20px 20px 30px;
       border-radius: 32px;
     }
 
     &-promo-media {
-      height: 185px;
+      height: 235px;
       border-radius: 24px;
     }
 
@@ -204,17 +260,26 @@
     }
 
     &-promo-title {
-      margin-top: 32px;
+      margin-top: 20px;
       font-size: 20px;
       line-height: 28px;
+      font-weight: 500;
     }
 
     &-promo-link {
-      margin-top: 20px;
+      margin-top: 16px;
+      column-gap: 16px;
     }
   }
 }
-.intro-promo-card-content{
+
+.intro-promo-card-content {
   padding-left: 14px;
   padding-right: 14px;
+}
+@media(max-width: 380px){
+  .intro-title {
+    font-size: 22px;
+    line-height: normal;
+  }
 }

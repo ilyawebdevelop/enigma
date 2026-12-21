@@ -97,6 +97,10 @@
     column-gap: 24px;
     margin-top: 32px;
     @media(max-width: 991px){
+      column-gap: 24px;
+      justify-content: flex-start;
+    }
+    @media(max-width: 375px){
       column-gap: 12px;
     }
   }
@@ -219,7 +223,7 @@
     }
 
     &__contact {
-      column-gap: 20px;
+      column-gap: 12px;
 
       &--phone {
         font-size: 20px;
