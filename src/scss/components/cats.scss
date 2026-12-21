@@ -12,7 +12,12 @@
   gap: 20px;
 
   @media (max-width: 991px) {
-    gap: 16px;
+    gap: 10px;
+  }
+
+  @media(max-width: 575px) {
+    margin-left: -15px;
+    margin-right: -15px;
   }
 }
 
@@ -28,11 +33,19 @@
   &:nth-child(2) {
     grid-template-columns: 68fr 32fr;
     min-height: 352px;
+
+    @media(max-width: 1199px) {
+      grid-template-columns: 50fr 50fr;
+    }
   }
 
   &:nth-child(3) {
     grid-template-columns: 32fr 68fr;
     min-height: 336px;
+
+    @media(max-width: 1199px) {
+      grid-template-columns: 50fr 50fr;
+    }
   }
 
   &:nth-child(4) {
@@ -71,6 +84,10 @@
   overflow: hidden;
   border: 1px solid var(--white);
 
+  @media(max-width: 1199px) {
+    padding: 30px;
+  }
+
   .button__round {
     background-color: var(--light5);
   }
@@ -92,6 +109,10 @@
     flex-direction: column;
     flex: 1 1 auto;
     max-width: 340px;
+
+    @media(max-width: 1199px) {
+      max-width: 300px;
+    }
   }
 
   &List {
@@ -142,7 +163,12 @@
         z-index: 1;
         /* Градиент поверх картинки */
         pointer-events: none;
+
         /* Чтобы клики проходили сквозь градиент (важно для ссылок) */
+        @media(max-width: 575px) {
+          background: linear-gradient(177deg, #ffffff 0%, #ffffff 2%, rgba(255, 255, 255, 0.8) 20%, rgba(255, 255, 255, 0) 40%);
+          height: 160%;
+        }
       }
 
       &--lg {
@@ -150,6 +176,10 @@
 
         &::before {
           background: linear-gradient(90deg, #ffffff 0%, #ffffff 2%, rgba(255, 255, 255, 0.8) 20%, rgba(255, 255, 255, 0) 40%);
+
+          @media(max-width: 575px) {
+            background: linear-gradient(177deg, #ffffff 0%, #ffffff 2%, rgba(255, 255, 255, 0.8) 20%, rgba(255, 255, 255, 0) 40%);
+          }
         }
       }
     }
@@ -162,13 +192,20 @@
     .catsCardImgW {
       &::before {
         left: -100px;
-        background: linear-gradient(90deg, var(--aquamarine) 0%, var(--aquamarine) 17%, var(--aquamarine) 15%, rgba(255, 255, 255, 0) 43%)
+        background: linear-gradient(90deg, var(--aquamarine) 0%, var(--aquamarine) 17%, var(--aquamarine) 15%, rgba(255, 255, 255, 0) 43%);
+
+        @media(max-width: 575px) {
+          background: linear-gradient(178deg, var(--aquamarine) 0%, var(--aquamarine) 17%, var(--aquamarine) 15%, rgba(255, 255, 255, 0) 43%);
+          height: 100%;
+          left: 0;
+        }
       }
     }
 
     h3 {
       margin-bottom: 12px;
       color: var(--white);
+
       a {
         &:hover {
           color: var(--light5);
@@ -178,6 +215,14 @@
 
     .catsCardBody {
       max-width: 430px;
+
+      @media(max-width: 1400px) {
+        max-width: 360px;
+      }
+
+      @media(max-width: 1199px) {
+        max-width: 192px;
+      }
     }
 
     .catsCardText {
@@ -224,6 +269,10 @@
 
     .catsCardBody {
       max-width: 430px;
+
+      @media(max-width: 1199px) {
+        max-width: 230px;
+      }
     }
 
   }
@@ -233,19 +282,16 @@
     border-radius: 24px;
 
     h3 {
-      margin-bottom: 12px;
+      margin-bottom: 24px;
     }
 
-    &Body {
-      flex: none;
-      max-width: none;
-    }
+    &Body {}
 
     &Img {
       position: static;
-      width: auto;
-      height: 200px;
-      margin: 24px -24px -24px;
+      width: 100%;
+      height: 100%;
+      margin: 0;
       object-position: center;
       -webkit-mask-image: none;
       mask-image: none;
@@ -253,7 +299,7 @@
 
     &--consult {
       .catsCardBody {
-        max-width: none;
+        max-width: 400px;
       }
 
       .catsCardImg {
@@ -277,14 +323,48 @@
       }
 
       .catsGiftBtn {
-        width: 100%;
+        margin-top: 30px;
       }
+
+      h3 {
+        max-width: 400px;
+        margin-bottom: 16px;
+      }
+    }
+  }
+
+  &.pb-sm-370 {
+    @media(max-width: 575px) {
+      padding-bottom: 370px;
+    }
+  }
+
+  &.pb-sm-340 {
+    @media(max-width: 575px) {
+      padding-bottom: 340px;
+    }
+  }
+
+  &.pb-sm-290 {
+    @media(max-width: 575px) {
+      padding-bottom: 290px;
+    }
+  }
+
+  &.pb-sm-270 {
+    @media(max-width: 575px) {
+      padding-bottom: 270px;
     }
   }
 }
 
 .catsGiftText {
   margin: 0 0 8px;
+
+  @media(max-width: 991px) {
+    font-size: 16px;
+    line-height: 150%;
+  }
 }
 
 .catsGiftNote {
@@ -296,4 +376,81 @@
 .catsAllBtn {
   width: 100%;
   margin-top: 16px;
+  @media(max-width: 991px){
+    margin-top: 50px;
+  }
+}
+
+@media(max-width: 767px) {
+  .catsCard--consult {
+    .catsCardBody {
+      max-width: 320px;
+    }
+
+    .catsCardText {
+      max-width: 220px;
+    }
+  }
+}
+
+@media(max-width: 575px) {
+  .catsCardImgW {
+    top: unset;
+    bottom: 0;
+    left: 0;
+    right: unset;
+    width: 100%;
+    height: 360px;
+  }
+
+  .catsCard {
+    min-height: 345px;
+  }
+
+  .catsCard--consult {
+    .catsCardBody {
+      max-width: 100%;
+    }
+
+    .catsCardText {
+      max-width: 100%;
+    }
+  }
+
+  .catsCard--gift {
+    background: linear-gradient(281.77deg, #fff 26.7%, #dff1f2 99.09%);
+    min-height: unset;
+  }
+
+  .catsCard--gift .catsCardImgW {
+    width: 177px;
+    height: auto;
+    right: 0;
+    left: unset;
+  }
+
+  .catsCard--gift .catsCardImg {
+    width: 100%;
+    object-fit: contain;
+    height: fit-content;
+  }
+}
+
+.catsCard--sm-liner-left {
+  .catsCardImgW {
+    .catsCardImg {
+      @media(max-width: 575px) {
+        position: relative;
+        left: 60px;
+      }
+    }
+
+    &::before {
+      @media(max-width: 575px) {
+        background: linear-gradient(90deg, #ffffff 0%, #ffffff 23%, rgba(255, 255, 255, 0.9) 41%, rgba(255, 255, 255, 0) 100%);
+        height: 100%;
+      }
+    }
+  }
+
 }
