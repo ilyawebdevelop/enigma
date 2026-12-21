@@ -16,6 +16,11 @@
     column-gap: 24px;
     font-size: 14px;
     line-height: 20px;
+
+    @media(max-width: 1400px) {
+      font-size: 13px;
+      line-height: normal;
+    }
   }
 
   &__top-item {
@@ -57,10 +62,15 @@
     display: flex;
     align-items: center;
     margin-top: 30px;
+
+    @media(max-width: 1199px) {
+      margin-top: 20px;
+    }
   }
 
   &__logo {
     flex-shrink: 0;
+
     &:hover {
       opacity: .75;
     }
@@ -77,6 +87,10 @@
     flex-shrink: 0;
     margin-left: 72px;
 
+    @media(max-width: 1400px) {
+      margin-left: 30px;
+    }
+
     .formInputIcon {
       right: 22px;
     }
@@ -87,6 +101,10 @@
     align-items: center;
     column-gap: 80px;
     margin-left: auto;
+
+    @media(max-width: 1400px) {
+      column-gap: 40px;
+    }
   }
 
   &__phone {
@@ -117,12 +135,20 @@
     column-gap: 20px;
     row-gap: 12px;
     margin-top: 22px;
+
+    @media(max-width: 1400px) {
+      column-gap: 15px;
+    }
   }
 
   &__nav-btn {
     min-width: 150px;
     padding: 0 24px;
+
     // flex: 1;
+    @media(max-width: 1400px) {
+      min-width: unset;
+    }
 
     &.button--dropdown {
       column-gap: 16px;
@@ -153,7 +179,8 @@
 
   &__mobile-search {
     display: none;
-    padding-bottom: 16px;
+    // padding-bottom: 16px;
+    margin-bottom: 16px;
   }
 
   &.is-search-open &__mobile-search {
@@ -190,7 +217,6 @@
     padding: 0;
 
     .container {
-      max-width: none;
       padding: 0 20px;
     }
 
@@ -237,7 +263,17 @@
     display: flex;
     flex-direction: column;
     min-height: 100%;
-    padding: 22px 20px 20px;
+    padding: 22px 15px 20px;
+
+    @media (min-width: 575.98px) {
+      max-width: 540px;
+      margin: 0 auto;
+      padding: 22px 0 20px;
+    }
+
+    @media (min-width: 767.98px) {
+      max-width: 720px;
+    }
   }
 
   &__head {
@@ -251,6 +287,7 @@
   &__a11y {
     font-size: 14px;
     line-height: 20px;
+    column-gap: 8px;
   }
 
   &__nav {
@@ -270,7 +307,7 @@
 
   &__item {
     &.is-open {
-      > .mobileMenu__btn {
+      >.mobileMenu__btn {
         color: var(--aquamarine);
 
         .button__icon {
@@ -279,7 +316,7 @@
         }
       }
 
-      > .mobileMenu__sub {
+      >.mobileMenu__sub {
         grid-template-rows: 1fr;
         margin-top: 10px;
 
@@ -308,7 +345,7 @@
     flex-direction: column;
     row-gap: 20px;
     padding: 24px 24px 24px 40px;
-    border-radius: 16px;
+    border-radius: 32px;
     background-color: var(--white);
   }
 
@@ -345,8 +382,8 @@
     }
 
     &--phone {
-      font-size: 24px;
-      line-height: 32px;
+      font-size: 20px;
+      line-height: 120%;
       font-weight: $medium;
       white-space: nowrap;
     }
@@ -382,4 +419,3 @@ body.mobile-menu-open {
     display: none !important;
   }
 }
-

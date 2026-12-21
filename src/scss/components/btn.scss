@@ -370,6 +370,9 @@
 
 .headerBtnOrder {
   flex: 1;
+  @media(max-width: 1199px){
+    flex: unset;
+  }
 }
 
 .doctorsCardMore {

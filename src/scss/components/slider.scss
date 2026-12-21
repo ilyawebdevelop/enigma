@@ -43,3 +43,25 @@
     display: none;
   }
 }
+
+// Пагинация слайдеров
+.swiper-pagination {
+  --swiper-pagination-bullet-horizontal-gap: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 8px;
+  line-height: 0;
+}
+
+.swiper-pagination-bullet {
+  width: 8px;
+  height: 8px;
+  margin: 0;
+  background-color: var(--border);
+  opacity: 1;
+}
+
+.swiper-pagination-bullet-active {
+  background-color: var(--aquamarine);
+}

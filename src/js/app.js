@@ -68,6 +68,21 @@ stocksSliders.forEach((slider) => {
 	});
 });
 
+// Слайдер акций в интро
+const introPromoSliders = document.querySelectorAll('.intro-promo');
+
+introPromoSliders.forEach((slider) => {
+	new Swiper(slider, {
+		slidesPerView: 1,
+		spaceBetween: 20,
+		watchOverflow: false,
+		pagination: {
+			el: slider.querySelector('.swiper-pagination'),
+			clickable: true,
+		},
+	});
+});
+
 // Слайдер оборудования
 const equipSliders = document.querySelectorAll('.equipSlider');
 
