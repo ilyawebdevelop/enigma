@@ -193,6 +193,9 @@
       &::before {
         left: -100px;
         background: linear-gradient(90deg, var(--aquamarine) 0%, var(--aquamarine) 17%, var(--aquamarine) 15%, rgba(255, 255, 255, 0) 43%);
+        @media(max-width: 1199px){
+          left: -40px;
+        }
 
         @media(max-width: 575px) {
           background: linear-gradient(178deg, var(--aquamarine) 0%, var(--aquamarine) 17%, var(--aquamarine) 15%, rgba(255, 255, 255, 0) 43%);
@@ -317,8 +320,7 @@
         max-width: none;
       }
 
-      .catsCardImg {
-        width: auto;
+      .catsCardImg {   
         object-position: center;
       }
 

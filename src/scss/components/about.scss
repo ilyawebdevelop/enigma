@@ -71,6 +71,8 @@
 
     @media (max-width: 991px) {
       margin-bottom: 0;
+      width: 56px;
+      height: 56px;
     }
   }
 
@@ -89,6 +91,9 @@
     border-radius: 24px;
     overflow: hidden;
     background-color: var(--light10);
+    @media(max-width: 1199px){
+      height: fit-content;
+    }
 
     &::before {
       content: '';
@@ -99,6 +104,9 @@
       top: 0;
       background: linear-gradient(124.63deg, #efefef 3.98%, rgba(255, 255, 255, 0) 19.84%);
       z-index: 1;
+      @media(max-width: 991px){
+        display: none;
+      }
     }
 
     &Img {
@@ -108,6 +116,10 @@
       height: 100%;
       object-fit: cover;
       transition: transform .4s linear;
+      @media(max-width: 575px){
+        border: 2px solid var(--aquamarine);
+
+      }
     }
 
     &Label {
@@ -115,6 +127,9 @@
       line-height: 140%;
       font-weight: 500;
       color: var(--aquamarine);
+      @media(max-width: 1400px){
+        font-size: 18px;
+      }
     }
 
     &Play {
@@ -195,4 +210,10 @@
   left: 34px;
   right: 20px;
   bottom: 20px;
+  @media(max-width: 1400px){
+    left: 20px;
+  }
+  @media(max-width: 991px){
+    position: unset!important;
+  }
 }

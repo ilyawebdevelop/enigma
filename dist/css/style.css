@@ -15715,6 +15715,11 @@ body.mobile-menu-open {
   left: -100px;
   background: linear-gradient(90deg, var(--aquamarine) 0%, var(--aquamarine) 17%, var(--aquamarine) 15%, rgba(255, 255, 255, 0) 43%);
 }
+@media (max-width: 1199px) {
+  .catsCard--consult .catsCardImgW::before {
+    left: -40px;
+  }
+}
 @media (max-width: 575px) {
   .catsCard--consult .catsCardImgW::before {
     background: linear-gradient(178deg, var(--aquamarine) 0%, var(--aquamarine) 17%, var(--aquamarine) 15%, rgba(255, 255, 255, 0) 43%);
@@ -15810,7 +15815,6 @@ body.mobile-menu-open {
     max-width: none;
   }
   .catsCard--gift .catsCardImg {
-    width: auto;
     object-position: center;
   }
   .catsCard--gift .catsGiftBtn {
@@ -16949,6 +16953,8 @@ body.mobile-menu-open {
 @media (max-width: 991px) {
   .aboutCardIcon {
     margin-bottom: 0;
+    width: 56px;
+    height: 56px;
   }
 }
 .aboutCardTitle {
@@ -16966,6 +16972,11 @@ body.mobile-menu-open {
   overflow: hidden;
   background-color: var(--light10);
 }
+@media (max-width: 1199px) {
+  .aboutVideo {
+    height: fit-content;
+  }
+}
 .aboutVideo::before {
   content: "";
   position: absolute;
@@ -16976,6 +16987,11 @@ body.mobile-menu-open {
   background: linear-gradient(124.63deg, #efefef 3.98%, rgba(255, 255, 255, 0) 19.84%);
   z-index: 1;
 }
+@media (max-width: 991px) {
+  .aboutVideo::before {
+    display: none;
+  }
+}
 .aboutVideoImg {
   position: absolute;
   inset: 0;
@@ -16984,11 +17000,21 @@ body.mobile-menu-open {
   object-fit: cover;
   transition: transform 0.4s linear;
 }
+@media (max-width: 575px) {
+  .aboutVideoImg {
+    border: 2px solid var(--aquamarine);
+  }
+}
 .aboutVideoLabel {
   font-size: 20px;
   line-height: 140%;
   font-weight: 500;
   color: var(--aquamarine);
+}
+@media (max-width: 1400px) {
+  .aboutVideoLabel {
+    font-size: 18px;
+  }
 }
 .aboutVideoPlay {
   display: flex;
@@ -17055,6 +17081,16 @@ body.mobile-menu-open {
   left: 34px;
   right: 20px;
   bottom: 20px;
+}
+@media (max-width: 1400px) {
+  .aboutVideoBtnWrap {
+    left: 20px;
+  }
+}
+@media (max-width: 991px) {
+  .aboutVideoBtnWrap {
+    position: unset !important;
+  }
 }
 
 .stocks {
