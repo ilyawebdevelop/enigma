@@ -15122,19 +15122,8 @@ h6,
   display: none;
   color: var(--black);
   width: 960px;
-  border-radius: 0;
-}
-.modal-header {
-  padding: 45px;
-  padding-bottom: 25px;
-  border-bottom: none;
-}
-.modal-body {
-  padding: 45px;
-  padding-top: 0;
-}
-.modal-title {
-  font-size: 23px;
+  border-radius: 80px;
+  padding: 40px 80px;
 }
 .modal .is-close-btn {
   width: 36px;
@@ -15155,9 +15144,27 @@ h6,
   stroke-width: 3px;
 }
 
+.modalEq {
+  border-radius: 0;
+  padding: 24px;
+}
+@media (max-width: 991px) {
+  .modalEq h3 {
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 500;
+  }
+}
+
 .equipModalGrid {
   display: flex;
   column-gap: 40px;
+}
+@media (max-width: 767px) {
+  .equipModalGrid {
+    flex-direction: column;
+    row-gap: 24px;
+  }
 }
 
 .equipModalImg {
@@ -15166,6 +15173,17 @@ h6,
   border-radius: 24px;
   position: sticky;
   top: 10px;
+}
+@media (max-width: 991px) {
+  .equipModalImg {
+    position: unset;
+  }
+}
+@media (max-width: 575px) {
+  .equipModalImg {
+    width: 100%;
+    height: auto;
+  }
 }
 
 .modalEq {
@@ -15184,6 +15202,10 @@ h6,
 }
 .modalEq::-webkit-scrollbar-thumb:hover {
   background-color: var(--aquamarine-dark);
+}
+
+.modalEqHead {
+  padding-right: 50px;
 }
 
 .tabs__nav {
@@ -16486,6 +16508,10 @@ body.mobile-menu-open {
 }
 .newsCardLink {
   transition: color 0.2s linear;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
 }
 .newsCardLink:hover {
   color: var(--aquamarine);
@@ -16535,10 +16561,7 @@ body.mobile-menu-open {
     line-height: 24px;
   }
   .newsCardLink {
-    display: -webkit-box;
-    -webkit-box-orient: vertical;
     -webkit-line-clamp: 2;
-    overflow: hidden;
   }
   .newsCardMore {
     display: inline-flex;

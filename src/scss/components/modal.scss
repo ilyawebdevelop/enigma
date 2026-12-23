@@ -2,23 +2,9 @@
 .modal {
   display: none;
   color: var(--black);
-  width: 960px;
-  border-radius: 0;
-
-  &-header {
-    padding: 45px;
-    padding-bottom: 25px;
-    border-bottom: none;
-  }
-
-  &-body {
-    padding: 45px;
-    padding-top: 0;
-  }
-
-  &-title {
-    font-size: 23px;
-  }
+  width: 960px; 
+  border-radius: 80px;
+  padding: 40px 80px;
 
   .is-close-btn {
     width: 36px;
@@ -41,10 +27,24 @@
     }
   }
 }
-
+.modalEq {
+  border-radius: 0;
+  padding: 24px;
+  h3 {
+    @media(max-width: 991px){
+      font-size: 20px;
+      line-height: 28px;
+      font-weight: 500;
+    }
+  }
+}
 .equipModalGrid {
   display: flex;
   column-gap: 40px;
+  @media(max-width: 767px){
+    flex-direction: column;
+    row-gap: 24px;
+  }
 }
 
 .equipModalImg {
@@ -53,6 +53,13 @@
   border-radius: 24px;
   position: sticky;
   top: 10px;
+  @media(max-width: 991px){
+    position: unset;
+  }
+  @media(max-width: 575px){
+    width: 100%;
+    height: auto;
+  }
 }
 
 .modalEq {
@@ -76,4 +83,7 @@
     }
   }
   
+}
+.modalEqHead {
+  padding-right: 50px;
 }

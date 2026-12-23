@@ -1,6 +1,7 @@
 // News
 .news {
   overflow: hidden;
+
   &Inner {
     display: grid;
     grid-template-columns: 1fr auto;
@@ -24,7 +25,8 @@
 
   &Slider {
     width: 100%;
-    @media(max-width: 1199px){
+
+    @media(max-width: 1199px) {
       overflow: visible;
     }
 
@@ -40,6 +42,7 @@
     padding: 24px 20px;
     border-radius: 40px;
     background-color: var(--white);
+
     &Content {
       padding-left: 12px;
       padding-right: 12px;
@@ -51,6 +54,7 @@
     height: 200px;
     border-radius: 24px;
     overflow: hidden;
+
     &:hover {
       opacity: .85;
     }
@@ -76,6 +80,10 @@
 
   &CardLink {
     transition: color .2s linear;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
 
     &:hover {
       color: var(--aquamarine);
@@ -106,7 +114,7 @@
 
     &More {
       order: 3;
-      justify-self: stretch;     
+      justify-self: stretch;
       margin-top: 20px;
     }
 
@@ -137,10 +145,8 @@
     }
 
     &CardLink {
-      display: -webkit-box;
-      -webkit-box-orient: vertical;
       -webkit-line-clamp: 2;
-      overflow: hidden;
+
     }
 
     &CardMore {
@@ -148,7 +154,8 @@
       margin-top: 20px;
     }
   }
-  @media(max-width: 575px){
+
+  @media(max-width: 575px) {
     &More {
       width: 100%;
     }
