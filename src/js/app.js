@@ -58,9 +58,13 @@ stocksSliders.forEach((slider) => {
 		breakpoints: {
 			0: {
 				slidesPerView: 'auto',
-				spaceBetween: 20,
+				spaceBetween: 16,
 			},
 			992: {
+				slidesPerView: 3,
+				spaceBetween: 20,
+			},
+			1200: {
 				slidesPerView: 4,
 				spaceBetween: 20,
 			},
@@ -121,10 +125,6 @@ equipSliders.forEach((slider) => {
 });
 
 
-
-
-
-
 // Слайдер отзывов
 const reviewsSliders = document.querySelectorAll('.reviewsSlider');
 
@@ -142,6 +142,10 @@ reviewsSliders.forEach((slider) => {
 		breakpoints: {
 			0: {
 				slidesPerView: 'auto',
+				spaceBetween: 16,
+			},
+			768: {
+				slidesPerView: 2,
 				spaceBetween: 16,
 			},
 			992: {
@@ -205,8 +209,6 @@ doctorsSliders.forEach((slider) => {
 		}
 	});
 });
-
-
 
 // Сворачиваемый текст (универсально для подобных блоков)
 const actionTextWraps = document.querySelectorAll('.actionTextWrap');

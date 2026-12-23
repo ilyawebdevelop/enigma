@@ -2,9 +2,13 @@
   padding-top: 80px;
   padding-bottom: 100px;
 
+  @media(max-width: 1199px) {
+    overflow: hidden;
+  }
+
   @media (max-width: 991px) {
     padding-top: 80px;
-    padding-bottom: 48px;
+    padding-bottom: 60px;
   }
 
   .reviewsWrap {
@@ -28,6 +32,9 @@
       column-gap: 0;
       row-gap: 24px;
     }
+    @media(max-width: 991px){
+      row-gap: 0;
+    }
   }
 
   .sectHead,
@@ -38,9 +45,6 @@
   .sectTitle {
     grid-area: title;
     align-self: center;
-    font-size: 64px;
-    line-height: 76px;
-    font-weight: $light;
 
     @media (max-width: 1199px) {
       align-self: start;
@@ -51,6 +55,7 @@
     @media (max-width: 991px) {
       font-size: 32px;
       line-height: 40px;
+      margin-bottom: 20px;
     }
   }
 
@@ -65,13 +70,16 @@
 
     @media (max-width: 1199px) {
       margin-top: 16px;
+      justify-self: start;
     }
 
     @media (max-width: 991px) {
       justify-self: stretch;
+      height: 48px;
+      margin-top: 40px;
+    }
+    @media(max-width: 575px){
       width: 100%;
-      height: 52px;
-      margin-top: 60px;
     }
   }
 
@@ -86,7 +94,7 @@
     }
 
     @media (max-width: 991px) {
-      gap: 8px;
+      gap: 4px;
     }
   }
 
@@ -170,6 +178,7 @@
     @media (max-width: 991px) {
       font-size: 14px;
       line-height: 20px;
+      font-weight: 400;
     }
   }
 
@@ -183,17 +192,15 @@
     letter-spacing: 2px;
     white-space: nowrap;
     color: transparent;
-    background: linear-gradient(
-      90deg,
-      var(--reviewsStarFill) calc(var(--rating) / 5 * 100%),
-      var(--reviewsStarEmpty) 0
-    );
+    background: linear-gradient(90deg,
+        var(--reviewsStarFill) calc(var(--rating) / 5 * 100%),
+        var(--reviewsStarEmpty) 0);
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
 
     @media (max-width: 991px) {
-      font-size: 11px;
+      font-size: 9px;
       letter-spacing: 1px;
     }
   }
@@ -202,17 +209,13 @@
     grid-area: slider;
     position: relative;
     margin-top: 40px;
-
-    @media (max-width: 1199px) {
-      margin-top: 16px;
-    }
-
-    @media (max-width: 991px) {
-      margin-top: 20px;
-    }
   }
 
   .reviewsSlider {
+    @media(max-width: 1199px) {
+      overflow: visible;
+    }
+
     .swiper-wrapper {
       align-items: stretch;
     }
@@ -223,7 +226,7 @@
 
     @media (max-width: 991px) {
       .swiper-slide {
-        width: calc(100% - 32px);
+        width: 320px;
       }
     }
   }
@@ -242,7 +245,7 @@
     }
 
     @media (max-width: 991px) {
-      padding: 36px 36px 32px;
+      padding: 36px;
     }
   }
 
@@ -260,6 +263,10 @@
 
   .reviewsCardDate {
     color: var(--grey);
+
+    @media(max-width: 991px) {
+      font-size: 14px;
+    }
   }
 
   .reviewsCardSource {
@@ -282,6 +289,11 @@
     flex-shrink: 0;
     max-width: 74px;
     max-height: 24px;
+
+    @media(max-width: 991px) {
+      max-width: 60px;
+      max-height: 20px;
+    }
   }
 
   .reviewsCardName {
@@ -292,7 +304,9 @@
     color: var(--black);
 
     @media (max-width: 991px) {
-      margin-bottom: 12px;
+      margin-bottom: 20px;
+      font-size: 16px;
+      line-height: 24px;
     }
   }
 
@@ -316,6 +330,8 @@
 
       @media (max-width: 991px) {
         -webkit-line-clamp: 7;
+        font-size: 14px;
+        line-height: 20px;
       }
     }
 

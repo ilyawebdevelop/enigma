@@ -19,6 +19,9 @@
   text-align: center;
   transition: background-color .2s linear;
   border: 2px solid #fff;
+  @media(max-width: 991px){
+    font-size: 18px;
+  }
 
   &:hover {
     background-color: var(--aquamarine);
@@ -33,6 +36,7 @@
 
 .sliderAllLabel {
   transition: color .2s linear;
+  
 }
 
 .sliderAllRound {

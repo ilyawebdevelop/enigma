@@ -12,7 +12,8 @@
 
   &Slider {
     width: 100%;
-    @media(max-width: 1199px){
+
+    @media(max-width: 1199px) {
       overflow: visible;
     }
 
@@ -28,11 +29,13 @@
     padding: 24px;
     border-radius: 40px;
     background-color: var(--white);
+
     &Content {
       padding-left: 10px;
       padding-right: 10px;
       padding-bottom: 8px;
-      @media(max-width: 991px){
+
+      @media(max-width: 991px) {
         padding-left: 0;
         padding-right: 0;
         padding-bottom: 10px;
@@ -76,7 +79,8 @@
   &CardSubtitle {
     margin-top: 8px;
     color: var(--aquamarine);
-    @media(max-width: 991px){
+
+    @media(max-width: 991px) {
       margin-top: 4px;
     }
   }
@@ -84,7 +88,8 @@
   &CardText {
     margin-top: 24px;
     color: var(--grey);
-    @media(max-width: 991px){
+
+    @media(max-width: 991px) {
       font-size: 14px;
       line-height: 143%;
       margin-top: 16px;
@@ -94,12 +99,15 @@
   &CardProducer {
     margin-top: 16px;
     color: var(--grey);
-    @media(max-width: 991px){
+
+    @media(max-width: 991px) {
       font-size: 14px;
       line-height: 140%;
       margin-top: 12px;
     }
   }
+
+
 
   @media (max-width: 991px) {
     overflow: hidden;
@@ -122,6 +130,12 @@
 
     &CardTitle {
       margin-top: 16px;
+    }
+  }
+
+  @media(max-width: 767px) {
+    .swiper-slide {
+      width: 320px;
     }
   }
 }

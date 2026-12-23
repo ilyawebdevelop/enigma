@@ -1,5 +1,6 @@
 // News
 .news {
+  overflow: hidden;
   &Inner {
     display: grid;
     grid-template-columns: 1fr auto;
@@ -23,6 +24,9 @@
 
   &Slider {
     width: 100%;
+    @media(max-width: 1199px){
+      overflow: visible;
+    }
 
     .swiper-slide {
       height: auto;
@@ -102,15 +106,15 @@
 
     &More {
       order: 3;
-      justify-self: stretch;
-      width: 100%;
+      justify-self: stretch;     
+      margin-top: 20px;
     }
 
     &Slider {
       overflow: visible;
 
       .swiper-slide {
-        width: calc(100% - 48px);
+        width: 320px;
       }
     }
 
@@ -124,6 +128,7 @@
 
     &CardDate {
       margin-top: 20px;
+      font-size: 14px;
     }
 
     &CardTitle {
@@ -141,6 +146,11 @@
     &CardMore {
       display: inline-flex;
       margin-top: 20px;
+    }
+  }
+  @media(max-width: 575px){
+    &More {
+      width: 100%;
     }
   }
 }

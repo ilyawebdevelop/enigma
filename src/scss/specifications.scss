@@ -51,8 +51,8 @@ section {
   }
 
   @media (max-width: 991px) {
-    padding-bottom: 60px;
-    padding-top: 60px;
+    padding-bottom: 70px;
+    padding-top: 70px;
   }
 }
 
@@ -243,7 +243,7 @@ h6,
 
   h1,
   .h1 {
-    font-size: 40px;
+    font-size: 32px;
     line-height: normal;
   }
 
@@ -313,7 +313,12 @@ h6,
   line-height: 24px;
   font-weight: $medium;
 }
-
+.fz-lg-14 {
+  @media(max-width: 991px){
+    font-size: 14px;
+    line-height: 20px;
+  }
+}
 .text-grey {
   color: var(--grey);
 }
@@ -472,9 +477,16 @@ h6,
   h2 {
     font-size: 32px;
     line-height: 125%;
+    font-weight: 400;
+    @media(max-width: 991px){
+      font-size: 24px;
+    }
   }
 
   .sectHead {
     margin-bottom: 32px;
+    @media(max-width: 991px){
+      margin-bottom: 24px;
+    }
   }
 }

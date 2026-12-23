@@ -8,9 +8,7 @@
     gap: 20px;
   }
 
-  &All {
-    
-  }
+  &All {}
 
   &Slider {
     width: 100%;
@@ -128,7 +126,7 @@
 
   &CardName {
     display: block;
-    
+
   }
 
   &CardText {
@@ -183,6 +181,12 @@
 
     &CardTitle {
       margin-top: 16px;
+    }
+  }
+
+  @media(max-width: 767px) {
+    .swiper-slide {
+      width: 320px;
     }
   }
 
