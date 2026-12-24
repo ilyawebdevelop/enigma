@@ -1,0 +1,244 @@
+// Услуги: аккордион направлений (в мобилке — select) + карточки услуг
+
+.servNavW {
+  @media (min-width: 1200px) {
+    position: sticky;
+    top: 20px;
+  }
+}
+
+.servNavSelectW {
+  position: relative;
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 22px;
+    width: 8px;
+    height: 8px;
+    border-right: 1.5px solid var(--black);
+    border-bottom: 1.5px solid var(--black);
+    transform: translateY(-70%) rotate(45deg);
+    pointer-events: none;
+  }
+}
+
+.servNavSelect {
+  width: 100%;
+  height: 48px;
+  padding: 0 48px 0 20px;
+  border: 0;
+  border-radius: 32px;
+  background-color: var(--white);
+  color: var(--black);
+  font-family: var(--font-family);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: $medium;
+  -webkit-appearance: none;
+  appearance: none;
+  cursor: pointer;
+
+  &:focus-visible {
+    outline: 2px solid var(--aquamarine);
+    outline-offset: 2px;
+  }
+}
+
+.servNavAccordion {
+  --bs-accordion-bg: transparent;
+  --bs-accordion-border-width: 0;
+  --bs-accordion-border-radius: 0;
+  --bs-accordion-inner-border-radius: 0;
+  --bs-accordion-btn-padding-x: 0;
+  --bs-accordion-btn-padding-y: 0;
+  --bs-accordion-btn-color: var(--black);
+  --bs-accordion-btn-bg: transparent;
+  --bs-accordion-btn-icon: none;
+  --bs-accordion-btn-active-icon: none;
+  --bs-accordion-btn-focus-box-shadow: none;
+  --bs-accordion-active-color: var(--black);
+  --bs-accordion-active-bg: transparent;
+  --bs-accordion-body-padding-x: 0;
+  --bs-accordion-body-padding-y: 0;
+
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+
+
+  .servNavItem {
+    border: 0;
+    border-radius: 0;
+    background-color: transparent;
+    overflow: visible;
+    padding: 24px;
+    border-radius: 32px;
+    background-color: var(--white);
+  }
+
+  .servNavItemHead {
+    margin: 0;
+  }
+
+  .servNavItemBtn {
+    width: 100%;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 12px;
+    border: 0;
+    border-radius: 0;
+    background-color: transparent;
+    box-shadow: none;
+    font-family: var(--font-family);
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: $medium;
+    transition: color .2s linear;
+
+    &::after {
+      display: none;
+    }
+
+    &:hover {
+      color: var(--aquamarine);
+
+      .servNavItemIcon {
+        fill: var(--aquamarine);
+      }
+    }
+
+    &:focus-visible {
+      box-shadow: none;
+      color: var(--aquamarine);
+    }
+  }
+
+  .servNavItemTitle {
+    text-align: left;
+  }
+
+  .servNavItemIcon {
+    flex-shrink: 0;
+    fill: var(--grey);
+    transform: rotate(-90deg);
+    transition: transform .2s linear, fill .2s linear;
+  }
+
+  .servNavItemBtn:not(.collapsed) {
+    color: var(--aquamarine);
+
+    .servNavItemIcon {
+      fill: var(--aquamarine);
+      transform: rotate(0deg);
+    }
+  }
+
+  .servNavItemBody {
+    padding: 13px 0 8px;
+  }
+}
+
+.servNavList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 14px;
+  line-height: 20px;
+
+  a {
+    display: block;
+    color: var(--black);
+    transition: color .2s linear;
+
+    &:hover {
+      color: var(--aquamarine);
+    }
+  }
+}
+
+// Карточка услуги
+.servCard {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 24px;
+  border-radius: 40px;
+  background-color: var(--white);
+
+
+  &Media {
+    display: block;
+    border-radius: 24px;
+    overflow: hidden;
+    aspect-ratio: 16 / 10;
+    &:hover {
+      opacity: .85;
+    }
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &Body {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    padding: 0 12px 0 12px;
+  }
+
+  &Title {
+    margin-bottom: 20px;
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: $medium;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+
+    a {
+      transition: color .2s linear;
+      display: block;
+      width: fit-content;
+
+      &:hover {
+        color: var(--aquamarine);
+      }
+    }
+
+    @media (max-width: 991px) {
+      font-size: 18px;
+      line-height: 24px;
+    }
+  }
+
+  &Actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: auto;
+  }
+}
+
+.servCardMore {
+  column-gap: 16px;
+  font-weight: 400;
+}
+.servCardBook {
+  @media(max-width: 575px){
+    flex: 1;
+  }
+}

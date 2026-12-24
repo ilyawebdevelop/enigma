@@ -31,7 +31,7 @@
 
   &__label {
     transition: color .2s linear, text-decoration-color .2s linear;
-    font-weight: 400;
+    font-weight: 500;
   }
 
   &__icon--white,
@@ -345,6 +345,10 @@
     @media(max-width: 575px) {
       width: 100%;
     }
+  }
+
+  &.min-w-240 {
+    min-width: 240px;
   }
 }
 

@@ -75,10 +75,6 @@ section {
   font-weight: $regular;
 }
 
-.fw-medium {
-  font-weight: $medium;
-}
-
 .fw-semibold {
   font-weight: $semibold;
 }
@@ -191,6 +187,7 @@ h6,
   color: var(--black);
   font-weight: $light;
   margin-bottom: 0;
+
   span {
     color: var(--aquamarine);
   }
@@ -509,17 +506,39 @@ h6,
     }
   }
 }
+
 .pt-60 {
   padding-top: 60px;
 }
+
 .pt-40 {
   padding-top: 40px;
 }
+
 .pt-lg-30 {
-  @media(max-width: 991px){
+  @media(max-width: 991px) {
     padding-top: 30px;
   }
 }
+
+.pt-xl-30 {
+  @media(max-width: 1199px) {
+    padding-top: 30px;
+  }
+}
+
 .mt-40 {
   margin-top: 40px;
+}
+
+.px-100 {
+  padding-left: 100px;
+  padding-right: 100px;
+}
+
+.px-xl-0 {
+  @media(max-width: 1199px) {
+    padding-left: 0;
+    padding-right: 0;
+  }
 }

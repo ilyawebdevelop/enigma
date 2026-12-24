@@ -193,7 +193,8 @@
       &::before {
         left: -100px;
         background: linear-gradient(90deg, var(--aquamarine) 0%, var(--aquamarine) 17%, var(--aquamarine) 15%, rgba(255, 255, 255, 0) 43%);
-        @media(max-width: 1199px){
+
+        @media(max-width: 1199px) {
           left: -40px;
         }
 
@@ -239,9 +240,6 @@
     }
 
     .button--white {
-      .button__icon {
-        color: var(--black);
-      }
 
       &:hover .button__icon,
       &.button--hover .button__icon {
@@ -281,8 +279,8 @@
   }
 
   @media (max-width: 991px) {
-    padding: 24px;
-    border-radius: 24px;
+    padding: 40px 24px;
+    border-radius: 40px;
 
     h3 {
       margin-bottom: 24px;
@@ -320,7 +318,7 @@
         max-width: none;
       }
 
-      .catsCardImg {   
+      .catsCardImg {
         object-position: center;
       }
 
@@ -378,7 +376,8 @@
 .catsAllBtn {
   width: 100%;
   margin-top: 16px;
-  @media(max-width: 991px){
+
+  @media(max-width: 991px) {
     margin-top: 50px;
   }
 }
@@ -455,4 +454,28 @@
     }
   }
 
+}
+
+.catsCardImg--contain {
+  object-fit: contain;
+}
+
+.catsCard--gift-sidebar {
+  background: linear-gradient(281.77deg, #fff 24.87%, #dff1f2 98.75%);
+
+  .catsCardBody {
+    @media(max-width: 1199px) {
+      max-width: 300px;
+    }
+  }
+
+  .catsCardImgW {
+    max-height: calc(100% - 40px);
+    top: unset;
+    bottom: 0;
+  }
+
+  .catsCardImg {
+    object-position: right;
+  }
 }

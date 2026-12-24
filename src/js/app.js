@@ -196,16 +196,19 @@ doctorsSliders.forEach((slider) => {
 
 	// Загрузить ещё специалистов
 	moreBtn.addEventListener('click', () => {
+		// Берём количество из data-атрибута кнопки (по умолчанию 4)
+		const count = parseInt(moreBtn.dataset.count, 10) || 4;
+
 		const hiddenSlides = slider.querySelectorAll('.swiper-slide.doctorsSlideHidden');
 
-		Array.from(hiddenSlides).slice(0, 4).forEach((slide) => {
+		Array.from(hiddenSlides).slice(0, count).forEach((slide) => {
 			slide.classList.remove('doctorsSlideHidden');
 		});
 
 		swiper.update();
 
 		if (!slider.querySelector('.swiper-slide.doctorsSlideHidden')) {
-			doctors.querySelector('.doctorsMoreWrap').remove();
+			doctors.querySelector('.doctorsMoreWrap')?.remove();
 		}
 	});
 });
@@ -234,3 +237,55 @@ actionTextWraps.forEach((wrap) => {
 	});
 });
 
+// Услуги: аккордион направлений, в мобилке — select (универсально для всех страниц)
+const servNavAccordions = document.querySelectorAll('.servNavAccordion');
+
+servNavAccordions.forEach((acc) => {
+	const navW = acc.closest('.servNavW');
+	const select = navW ? navW.querySelector('.servNavSelect') : null;
+
+	if (!select) return;
+
+	acc.querySelectorAll('.servNavItem').forEach((item) => {
+		const btn = item.querySelector('.servNavItemBtn');
+		const title = item.querySelector('.servNavItemTitle');
+		const collapse = item.querySelector('.accordion-collapse');
+
+		if (!btn || !collapse) return;
+
+		const option = document.createElement('option');
+		option.value = collapse.id;
+		option.textContent = title ? title.textContent.trim() : '';
+		option.dataset.href = btn.dataset.href || '';
+		select.appendChild(option);
+
+		// Ручное раскрытие пункта — синхронизируем select
+		collapse.addEventListener('show.bs.collapse', () => {
+			select.value = collapse.id;
+		});
+	});
+
+	const openedItem = acc.querySelector('.accordion-collapse.show');
+
+	if (openedItem) {
+		select.value = openedItem.id;
+	}
+
+	select.addEventListener('change', () => {
+		const option = select.selectedOptions[0];
+
+		if (!option) return;
+
+		// Если у пункта есть ссылка — переходим на страницу направления
+		if (option.dataset.href && option.dataset.href !== '#') {
+			window.location.href = option.dataset.href;
+			return;
+		}
+
+		const btn = acc.querySelector(`[data-bs-target="#${option.value}"]`);
+
+		if (btn && btn.classList.contains('collapsed')) {
+			btn.click();
+		}
+	});
+});

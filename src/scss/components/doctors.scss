@@ -152,6 +152,9 @@
 
   &SlideHidden {
     display: none;
+    @media(max-width: 1199px){
+      display: flex;
+    }
   }
 
   @media (max-width: 1199.98px) {
@@ -163,7 +166,7 @@
       .swiper-slide {
         width: calc(100% - 45px);
       }
-    } 
+    }
 
     &Card {
       padding: 20px;
@@ -187,6 +190,7 @@
   @media (min-width: 1200px) {
     &Slider {
 
+
       .swiper-wrapper {
         display: grid;
         grid-template-columns: repeat(12, 1fr);
@@ -199,6 +203,15 @@
         margin-right: 0 !important;
         grid-column: 3 span;
       }
+
+      &--sidebar {
+        .swiper-slide {
+          grid-column: 4 span;
+        }
+      }
+
     }
   }
+
+
 }
