@@ -1,16 +1,6 @@
 .stocks {
   overflow: hidden;
 
-  .stocksTitleAccent {
-    color: var(--aquamarine);
-  }
-
-  .stocksTitleBr {
-    @media (max-width: 991px) {
-      display: none;
-    }
-  }
-
   .stocksHead {
     display: flex;
     align-items: flex-end;
@@ -22,16 +12,7 @@
     }
   }
 
-  .stocksAllBtn {
-    &Head {
-      @media (min-width: 992px) {
-        margin-bottom: 16px;
-      }
-
-      @media (max-width: 991px) {
-        display: none;
-      }
-    }
+  .stocksAllBtn {  
 
     &Mobile {
       display: none;

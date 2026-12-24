@@ -191,6 +191,9 @@ h6,
   color: var(--black);
   font-weight: $light;
   margin-bottom: 0;
+  span {
+    color: var(--aquamarine);
+  }
 }
 
 h1,
@@ -243,6 +246,21 @@ h6,
 
   h1,
   .h1 {
+    font-size: 42px;
+    line-height: normal;
+  }
+
+  h2,
+  .h2 {
+    font-size: 42px;
+    line-height: normal;
+  }
+}
+
+@media (max-width: 991px) {
+
+  h1,
+  .h1 {
     font-size: 32px;
     line-height: normal;
   }
@@ -252,15 +270,12 @@ h6,
     font-size: 32px;
     line-height: normal;
   }
-}
-
-@media (max-width: 991px) {
-
 
   h3,
   .h3 {
     font-size: 24px;
     line-height: 32px;
+    font-weight: 400;
   }
 
   h4,
@@ -313,12 +328,14 @@ h6,
   line-height: 24px;
   font-weight: $medium;
 }
+
 .fz-lg-14 {
-  @media(max-width: 991px){
+  @media(max-width: 991px) {
     font-size: 14px;
     line-height: 20px;
   }
 }
+
 .text-grey {
   color: var(--grey);
 }
@@ -329,39 +346,24 @@ h6,
 
 // Хлебные крошки
 .breadcrumbs {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
   font-size: 14px;
   line-height: 20px;
   color: var(--black);
+  padding-top: 30px;
+  padding-bottom: 0;
 
-  &__item {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-
-    &:not(:last-child) {
-      margin-right: 8px;
-
-      &::after {
-        content: "/";
+  ul {
+    li {
+      span:not(.sep) {
         color: var(--grey);
       }
-    }
 
-    &:last-child {
-      color: var(--grey);
-    }
-  }
-
-  &__link {
-    transition: color .2s linear;
-
-    &:hover {
-      color: var(--aquamarine);
+      &:nth-last-child(2) .sep {
+        color: #ccc;
+      }
     }
   }
+
 }
 
 .underline {
@@ -474,19 +476,50 @@ h6,
 }
 
 .seo {
+
   h2 {
     font-size: 32px;
     line-height: 125%;
     font-weight: 400;
-    @media(max-width: 991px){
+
+    @media(max-width: 991px) {
       font-size: 24px;
     }
   }
 
   .sectHead {
     margin-bottom: 32px;
-    @media(max-width: 991px){
+    padding-left: 36px;
+    padding-right: 36px;
+
+    @media(max-width: 991px) {
       margin-bottom: 24px;
+      padding-left: 0;
+      padding-right: 0;
     }
   }
+
+  .actionTextWrap {
+    padding-left: 36px;
+    padding-right: 36px;
+
+    @media(max-width: 991px) {
+      padding-left: 0;
+      padding-right: 0;
+    }
+  }
+}
+.pt-60 {
+  padding-top: 60px;
+}
+.pt-40 {
+  padding-top: 40px;
+}
+.pt-lg-30 {
+  @media(max-width: 991px){
+    padding-top: 30px;
+  }
+}
+.mt-40 {
+  margin-top: 40px;
 }

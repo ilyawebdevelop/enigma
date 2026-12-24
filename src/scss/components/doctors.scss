@@ -8,8 +8,6 @@
     gap: 20px;
   }
 
-  &All {}
-
   &Slider {
     width: 100%;
 
@@ -165,11 +163,7 @@
       .swiper-slide {
         width: calc(100% - 45px);
       }
-    }
-
-    &All {
-      margin-top: 45px;
-    }
+    } 
 
     &Card {
       padding: 20px;

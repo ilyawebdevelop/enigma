@@ -1,5 +1,6 @@
 // faq
 .faq {
+  
   .container {
     @media(max-width: 575px){
       padding-left: 0;
@@ -21,8 +22,7 @@
 .faqInner {
   width: 100%;
   max-width: 850px;
-  margin: 0 auto;
-  row-gap: 45px;
+  margin: 0 auto; 
 
   @media (max-width: 1199px) {
     row-gap: 28px;
