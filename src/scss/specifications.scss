@@ -225,6 +225,11 @@ h4,
 .h4 {
   font-size: 24px;
   line-height: 32px;
+  &.h4-sm-16 {
+    @media(max-width: 575px){
+      font-size: 16px;
+    }
+  }
 }
 
 h5,
@@ -302,11 +307,21 @@ h6,
   font-size: 20px;
   line-height: 28px;
   font-weight: $regular;
+  &.text-lg-xl-14 {
+    @media(max-width: 1199px){
+      font-size: 14px;
+    }
+  }
 }
 
 .text-sm {
   font-size: 14px;
   line-height: 20px;
+  &.fz-lg-9 {
+    @media(max-width: 991px){
+      font-size: 9px;
+    }
+  }
 }
 
 .text-xs {
@@ -340,7 +355,9 @@ h6,
 .text-aqua {
   color: var(--aquamarine);
 }
-
+.text-black {
+  color: var(--black);
+}
 // Хлебные крошки
 .breadcrumbs {
   font-size: 14px;
@@ -410,6 +427,11 @@ h6,
     margin-bottom: 15px;
     list-style-type: disc;
     padding-left: 20px;
+  }
+
+  h3 {
+    margin-bottom: 20px;
+    margin-top: 35px;
   }
 
   &>a {
@@ -540,5 +562,57 @@ h6,
   @media(max-width: 1199px) {
     padding-left: 0;
     padding-right: 0;
+  }
+}
+.my-60 {
+  margin-top: 60px;
+  margin-bottom: 60px;
+  &.my-lg-20 {
+    @media(max-width: 991px){
+      margin-top: 20px;
+      margin-bottom: 20px;
+    }
+  }
+}
+.article-block{
+  background-color: #fff;
+  padding: 40px 50px;
+  border-radius: 40px;
+  @media(max-width: 991px){
+    border-radius: 32px;
+  }
+  @media(max-width: 575px){
+    margin-left: -15px;
+    margin-right: -15px;
+    padding: 20px;
+  }
+  h4 {
+    color: var(--aquamarine);
+    margin-bottom: 24px;
+    font-weight: 400;
+    @media(max-width: 991px){
+      margin-bottom: 16px;
+    }
+  }
+  ul {
+    li {
+      display: flex;
+      align-items: flex-start;
+      column-gap: 16px;
+      &:not(:last-child){
+        margin-bottom: 12px;
+      }
+      &::Before {
+        content: '';
+        width: 8px;
+        height: 8px;
+        display: block;
+        border-radius: 50%;
+        background-color: var(--aquamarine);
+        flex-shrink: 0;
+        position: relative;
+        top: 8px;
+      }
+    }
   }
 }

@@ -1,0 +1,54 @@
+.priceTable {
+  background: var(--white);
+  border-radius: 40px;
+  padding-bottom: 30px;
+  overflow: hidden;
+  @media(max-width: 1199px){
+    border-radius: 32px;
+  }
+
+  &Head {
+    background: #e2f9fa;
+    padding: 24px 40px;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+     column-gap: 7px;
+
+    @media(max-width: 1199px) {
+      padding: 14px 20px;
+    }
+
+    span {
+      &:nth-child(1) {
+        grid-column: 8 span;
+      }
+
+      &:nth-child(2) {
+        grid-column: 4 span;
+        white-space: nowrap;
+      }
+    }
+  }
+
+  &Row {
+    border-bottom: 1px solid rgba(#C6C6C6, .45);
+    padding: 20px 40px;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    column-gap: 7px;
+
+    @media(max-width: 1199px) {
+      padding: 14px 20px;
+    }
+
+    span {
+      &:nth-child(1) {
+        grid-column: 8 span;
+      }
+
+      &:nth-child(2) {
+        grid-column: 4 span;
+      }
+    }
+  }
+}

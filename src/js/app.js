@@ -41,6 +41,34 @@ newsSliders.forEach((slider) => {
 	});
 });
 
+// Слайдер новостей
+const newsSlidersSidebar = document.querySelectorAll('.newsSlider--sidebar');
+
+newsSlidersSidebar.forEach((slider) => {
+	const wrap = slider.closest('.swiperW');
+
+	new Swiper(slider, {
+		slidesPerView: 3,
+		spaceBetween: 20,
+		watchOverflow: false,
+		navigation: {
+			prevEl: wrap.querySelector('.slideNavPrev'),
+			nextEl: wrap.querySelector('.slideNavNext'),
+		},
+		breakpoints: {
+			320: {
+				slidesPerView: 'auto',
+				spaceBetween: 16,
+			},
+			768: {
+				slidesPerView: 2,
+				spaceBetween: 20,
+			},
+		},
+	});
+});
+
+
 // Слайдер акций
 const stocksSliders = document.querySelectorAll('.stocksSlider');
 
@@ -90,6 +118,62 @@ introPromoSliders.forEach((slider) => {
 		},
 	});
 });
+
+// Слайдер before-after
+const beforeAfter = document.querySelectorAll('.before-after-slider');
+
+beforeAfter.forEach((slider) => {
+	new Swiper(slider, {
+		slidesPerView: 1,
+		spaceBetween: 20,
+		watchOverflow: false,
+		pagination: {
+			el: slider.querySelector('.swiper-pagination'),
+			clickable: true,
+		},
+		navigation: {
+			prevEl: slider.closest('.swiperW').querySelector('.slideNavPrev'),
+			nextEl: slider.closest('.swiperW').querySelector('.slideNavNext'),
+		},
+	});
+});
+
+// Сравнение «до / после» (мобилка)
+const beforeAfterBlocks = document.querySelectorAll('.before-after-js');
+
+beforeAfterBlocks.forEach((block) => {
+	let isDrag = false;
+
+	const setPos = (clientX) => {
+		const rect = block.getBoundingClientRect();
+
+		if (!rect.width) return;
+
+		const pos = ((clientX - rect.left) / rect.width) * 100;
+
+		block.style.setProperty('--pos', `${Math.min(Math.max(pos, 0), 100)}%`);
+	};
+
+	block.addEventListener('pointerdown', (e) => {
+		isDrag = true;
+		block.setPointerCapture(e.pointerId);
+		setPos(e.clientX);
+	});
+
+	block.addEventListener('pointermove', (e) => {
+		if (!isDrag) return;
+
+		setPos(e.clientX);
+	});
+
+	const stopDrag = () => {
+		isDrag = false;
+	};
+
+	block.addEventListener('pointerup', stopDrag);
+	block.addEventListener('pointercancel', stopDrag);
+});
+
 
 // Слайдер оборудования
 const equipSliders = document.querySelectorAll('.equipSlider');

@@ -19,6 +19,12 @@
     grid-column: 1 / -1;
   }
 
+  .newsSlider--sidebar {
+    .swiper-slide {
+      height: auto;
+    }
+  }
+
   &Slider {
     width: 100%;
 
@@ -156,4 +162,7 @@
       width: 100%;
     }
   }
+}
+.news--sidebar {
+  overflow: visible;
 }

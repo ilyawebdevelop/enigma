@@ -10,11 +10,40 @@
     }
 
   }
-
+  a.catContentMedia{
+    &:hover {
+      opacity: .85;
+    }
+  }
   &Media {
     border-radius: 40px;
     overflow: hidden;
     height: auto;
+    position: relative;
+    .aboutVideoPlay {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      left: 0;
+      right: 0;
+      margin: auto;
+      width: 96px;
+      height: 96px;
+      @media(max-width: 991px){
+        width: 60px;
+        height: 60px;
+      }
+      .icon {
+        width: 35px;
+        height: 35px;
+        position: relative;
+        left: 3px;
+        @media(max-width: 991px){
+          width: 20px;
+          height: 20px;
+        }
+      }
+    }
 
     img {
       width: 100%;
