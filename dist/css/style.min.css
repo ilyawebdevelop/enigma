@@ -15071,6 +15071,13 @@ h6,
   color: var(--grey);
   transform: rotate(180deg);
 }
+.button--dropdown.show {
+  color: var(--aquamarine);
+}
+.button--dropdown.show .button__icon {
+  color: var(--grey);
+  transform: rotate(180deg);
+}
 .button--round {
   width: 40px;
   height: 40px;
@@ -15198,6 +15205,20 @@ h6,
   font-weight: 400;
 }
 
+.pricesInfoBtn {
+  display: flex;
+  width: 36px;
+  height: 36px;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+  flex-shrink: 0;
+  border-radius: 50%;
+}
+.pricesInfoBtn img {
+  width: 20px;
+}
+
 .formGroup {
   display: flex;
   flex-direction: column;
@@ -15294,6 +15315,12 @@ h6,
   font-size: 14px;
   line-height: 20px;
   color: var(--orange);
+}
+
+.formSelect {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
 }
 
 /* Hamburger Menu */
@@ -18841,6 +18868,61 @@ body.mobile-menu-open {
 }
 .action-sort[data-dir=asc] svg {
   transform: rotate(180deg);
+}
+
+.pricesForm {
+  width: 400px;
+}
+@media (max-width: 991px) {
+  .pricesForm {
+    width: 100%;
+  }
+}
+
+.priceSelect {
+  width: 100%;
+}
+@media (min-width: 992px) {
+  .priceSelect {
+    width: auto;
+  }
+}
+.priceSelectBtn {
+  width: 100%;
+  justify-content: space-between;
+}
+@media (min-width: 992px) {
+  .priceSelectBtn {
+    width: auto;
+    justify-content: center;
+  }
+}
+.priceSelectBtn:disabled {
+  opacity: 1;
+  color: var(--grey);
+}
+.priceSelectBtn:disabled .button__icon {
+  color: var(--grey);
+}
+.priceSelectMenu {
+  --bs-dropdown-bg: var(--white);
+  --bs-dropdown-border-width: 0;
+  --bs-dropdown-border-radius: 24px;
+  --bs-dropdown-min-width: 100%;
+  --bs-dropdown-padding-x: 8px;
+  --bs-dropdown-padding-y: 8px;
+  --bs-dropdown-spacer: 8px;
+  --bs-dropdown-font-size: 16px;
+  --bs-dropdown-color: var(--black);
+  --bs-dropdown-link-color: var(--black);
+  --bs-dropdown-link-hover-color: var(--aquamarine);
+  --bs-dropdown-link-hover-bg: var(--light5);
+  --bs-dropdown-link-active-color: var(--aquamarine);
+  --bs-dropdown-link-active-bg: transparent;
+  --bs-dropdown-item-padding-x: 16px;
+  --bs-dropdown-item-padding-y: 10px;
+  --bs-dropdown-item-border-radius: 16px;
+  --bs-dropdown-box-shadow: 0 4px 24px rgba(51, 51, 51, .08);
 }
 
 .footer {

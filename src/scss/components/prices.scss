@@ -99,3 +99,59 @@
     }
   }
 }
+.pricesForm{
+  width: 400px;
+
+  @media(max-width: 991px) {
+    width: 100%;
+  }
+}
+
+// Селекты-кнопки (направление, услуга)
+.priceSelect {
+  width: 100%;
+
+  @media(min-width: 992px) {
+    width: auto;
+  }
+
+  &Btn {
+    width: 100%;
+    justify-content: space-between;
+
+    @media(min-width: 992px) {
+      width: auto;
+      justify-content: center;
+    }
+
+    &:disabled {
+      opacity: 1;
+      color: var(--grey);
+
+      .button__icon {
+        color: var(--grey);
+      }
+    }
+  }
+
+  &Menu {
+    --bs-dropdown-bg: var(--white);
+    --bs-dropdown-border-width: 0;
+    --bs-dropdown-border-radius: 24px;
+    --bs-dropdown-min-width: 100%;
+    --bs-dropdown-padding-x: 8px;
+    --bs-dropdown-padding-y: 8px;
+    --bs-dropdown-spacer: 8px;
+    --bs-dropdown-font-size: 16px;
+    --bs-dropdown-color: var(--black);
+    --bs-dropdown-link-color: var(--black);
+    --bs-dropdown-link-hover-color: var(--aquamarine);
+    --bs-dropdown-link-hover-bg: var(--light5);
+    --bs-dropdown-link-active-color: var(--aquamarine);
+    --bs-dropdown-link-active-bg: transparent;
+    --bs-dropdown-item-padding-x: 16px;
+    --bs-dropdown-item-padding-y: 10px;
+    --bs-dropdown-item-border-radius: 16px;
+    --bs-dropdown-box-shadow: 0 4px 24px rgba(51, 51, 51, .08);
+  }
+}

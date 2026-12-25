@@ -466,3 +466,134 @@ priceTables.forEach((table) => {
 		});
 	});
 });
+
+// Фильтр прайса: выбор направления и услуги
+const pricesFilters = document.querySelector('.pricesFilters');
+
+if (pricesFilters) {
+	const sections = document.querySelectorAll('.priceSect');
+
+	// Название строки прайса
+	const getRowName = (row) => (row.dataset.name || row.children[0]?.textContent || '').trim();
+
+	// Строки прайса: все или только выбранного направления
+	const getRows = (cat) => {
+		const rows = [];
+
+		sections.forEach((section) => {
+			if (cat && section.dataset.cat !== cat) return;
+
+			section.querySelectorAll('.priceTableRow').forEach((row) => rows.push(row));
+		});
+
+		return rows;
+	};
+
+	// Кастомный селект на Bootstrap dropdown
+	const initPriceSelect = (root) => {
+		if (!root) return null;
+
+		const btn = root.querySelector('.priceSelectBtn');
+		const label = root.querySelector('.priceSelectLabel');
+		const menu = root.querySelector('.priceSelectMenu');
+
+		if (!btn || !label || !menu) return null;
+
+		const select = {
+			btn,
+			label,
+			menu,
+			value: '',
+
+			// Выбранный пункт: текст на кнопке + подсветка пункта
+			setValue(value, text) {
+				select.value = value;
+				label.textContent = text;
+
+				menu.querySelectorAll('.priceSelectItem').forEach((item) => {
+					item.classList.toggle('active', item.dataset.value === value);
+				});
+			},
+
+			// Пересобрать список пунктов, первый — сброс
+			fill(items, placeholder) {
+				menu.innerHTML = '';
+
+				[placeholder, ...items].forEach(({ value, text }) => {
+					const li = document.createElement('li');
+					const item = document.createElement('button');
+
+					item.type = 'button';
+					item.className = 'dropdown-item priceSelectItem';
+					item.dataset.value = value;
+					item.textContent = text;
+
+					li.appendChild(item);
+					menu.appendChild(li);
+				});
+
+				select.setValue('', placeholder.text);
+			},
+		};
+
+		return select;
+	};
+
+	const catSelect = initPriceSelect(pricesFilters.querySelector('[data-price-select="cat"]'));
+	const serviceSelect = initPriceSelect(pricesFilters.querySelector('[data-price-select="service"]'));
+
+	if (catSelect && serviceSelect) {
+		// Список услуг выбранного направления + сброс фильтра по услуге
+		const updateServices = (cat) => {
+			const names = [];
+
+			getRows(cat).forEach((row) => {
+				const name = getRowName(row);
+
+				if (name && !names.includes(name)) names.push(name);
+			});
+
+			serviceSelect.fill(
+				names.map((name) => ({ value: name, text: name })),
+				{ value: '', text: 'Услуга' }
+			);
+
+			serviceSelect.btn.disabled = !cat || !names.length;
+		};
+
+		// Показ строк по выбранной услуге
+		const filterRows = (service) => {
+			getRows(catSelect.value).forEach((row) => {
+				row.classList.toggle('d-none', Boolean(service) && getRowName(row) !== service);
+			});
+		};
+
+		// Выбор направления
+		catSelect.menu.addEventListener('click', (e) => {
+			const item = e.target.closest('.priceSelectItem');
+
+			if (!item) return;
+
+			const value = item.dataset.value || '';
+
+			catSelect.setValue(value, item.textContent.trim());
+
+			sections.forEach((section) => {
+				section.classList.toggle('d-none', Boolean(value) && section.dataset.cat !== value);
+			});
+
+			updateServices(value);
+			filterRows('');
+		});
+
+		// Выбор услуги
+		serviceSelect.menu.addEventListener('click', (e) => {
+			const item = e.target.closest('.priceSelectItem');
+
+			if (!item) return;
+
+			serviceSelect.setValue(item.dataset.value || '', item.textContent.trim());
+			filterRows(serviceSelect.value);
+		});
+	}
+}

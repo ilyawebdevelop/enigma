@@ -1,0 +1,301 @@
+<section class="sect pt-40 pt-lg-30">
+  <div class="container">
+
+    <div class="mb-3 mb-lg-4 pb-3  align-items-center row">
+      <div class="col-xl-6">
+        <h1>
+          Цены
+        </h1>
+      </div>
+      <div class="col-xl-6">
+        <div class="d-flex align-items-center gap-3">
+          <div class="pricesInfoBtn">
+            <img src="@img/icons/info-green.svg" alt="icon">
+          </div>
+          <span class="text-sm">Итоговая стоимость зависит от назначений на консультации. Точную стоимость приема и
+            доступные услуги
+            можно
+            уточнить у администратора.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="pricesFilters d-flex flex-column flex-lg-row gap-3 justify-content-between mb-5">
+      <div class="d-flex flex-column flex-lg-row gap-3">
+        <div class="dropdown priceSelect" data-price-select="cat">
+          <button class="button button--dropdown button--white priceSelectBtn" type="button" data-bs-toggle="dropdown" data-bs-display="static" aria-expanded="false">
+            <span class="priceSelectLabel">Направление</span>
+            <i class="fa-solid fa-chevron-down button__icon"></i>
+          </button>
+          <ul class="dropdown-menu priceSelectMenu">
+            <li>
+              <button class="dropdown-item priceSelectItem active" type="button" data-value="">Направление</button>
+            </li>
+            <li>
+              <button class="dropdown-item priceSelectItem" type="button" data-value="1">Аппаратная косметология</button>
+            </li>
+            <li>
+              <button class="dropdown-item priceSelectItem" type="button" data-value="2">Инъекционная косметология</button>
+            </li>
+            <li>
+              <button class="dropdown-item priceSelectItem" type="button" data-value="3">Трихология (Лечение волос)</button>
+            </li>
+            <li>
+              <button class="dropdown-item priceSelectItem" type="button" data-value="4">Лазерная эпиляция и депиляция</button>
+            </li>
+          </ul>
+        </div>
+        <div class="dropdown priceSelect" data-price-select="service">
+          <button class="button button--dropdown button--secondary priceSelectBtn" type="button" data-bs-toggle="dropdown" data-bs-display="static" aria-expanded="false" disabled>
+            <span class="priceSelectLabel">Услуга</span>
+            <i class="fa-solid fa-chevron-down button__icon"></i>
+          </button>
+          <ul class="dropdown-menu priceSelectMenu">
+            <li>
+              <button class="dropdown-item priceSelectItem active" type="button" data-value="">Услуга</button>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <form class="pricesForm position-relative" action="#" role="search">
+        <input class="formInput formInput--search" type="text" name="s" placeholder="Поиск по сайту">
+        <svg class="icon icon--24 formInputIcon">
+          <use href="@img/icons/icons.svg#search"></use>
+        </svg>
+      </form>
+    </div>
+
+    <div class="priceSect mb-4 pb-3 pb-lg-0 mb-lg-5" data-cat="1">
+
+      <div class="mb-3 pb-0 pb-lg-3">
+        <h3>
+          Аппаратная косметология
+        </h3>
+      </div>
+
+      <div class="priceTable priceTable--md pb-0 mx-sm-minus">
+        <div class="priceTableHead fz-lg-14">
+          <span class="fw-medium">
+            <div class="d-flex gap-2 justify-content-start">
+              <button class="d-flex align-items-center gap-2 action-sort text-start" data-sort="name" type="button">
+                Наименование услуги
+                <svg class="icon icon--20">
+                  <use xlink:href="img/icons/icons.svg#sort"></use>
+                </svg>
+              </button>
+            </div>
+          </span>
+          <span class="fw-medium">
+            <div class="d-flex gap-2 justify-content-center justify-content-lg-start">
+              <button class="d-flex align-items-center gap-2 action-sort" data-sort="price" type="button">
+                Стоимость, ₽
+                <svg class="icon icon--20">
+                  <use xlink:href="img/icons/icons.svg#sort"></use>
+                </svg>
+              </button>
+            </div>
+          </span>
+        </div>
+        <div class="priceTableBody fz-lg-14">
+          <div class="priceTableRow" data-name="Первичная консультация" data-price="">
+            <span>Первичная консультация</span>
+            <span class="fw-medium text-center text-lg-start">Уточняется</span>
+          </div>
+          <div class="priceTableRow" data-name="Повторная консультация" data-price="">
+            <span>Повторная консультация</span>
+            <span class="fw-medium text-center text-lg-start">Уточняется</span>
+          </div>
+          <div class="priceTableRow" data-name="Диагностика" data-price="3500">
+            <span>Диагностика</span>
+            <span class="fw-medium text-center text-lg-start">3 500 ₽</span>
+          </div>
+          <div class="priceTableRow" data-name="Лечебная процедура" data-price="">
+            <span>Лечебная процедура</span>
+            <span class="fw-medium text-center text-lg-start">Уточняется</span>
+          </div>
+          <div class="priceTableRow" data-name="Инъекционная косметология" data-price="5500">
+            <span>Инъекционная косметология</span>
+            <span class="fw-medium text-center text-lg-start">5 500 ₽</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="priceSect mb-4 pb-3 pb-lg-0 mb-lg-5" data-cat="2">
+
+      <div class="mb-3 pb-0 pb-lg-3">
+        <h3>
+          Инъекционная косметология
+        </h3>
+      </div>
+
+      <div class="priceTable priceTable--md pb-0 mx-sm-minus">
+        <div class="priceTableHead fz-lg-14">
+          <span class="fw-medium">
+            <div class="d-flex gap-2 justify-content-start">
+              <button class="d-flex align-items-center gap-2 action-sort text-start" data-sort="name" type="button">
+                Наименование услуги
+                <svg class="icon icon--20">
+                  <use xlink:href="img/icons/icons.svg#sort"></use>
+                </svg>
+              </button>
+            </div>
+          </span>
+          <span class="fw-medium">
+            <div class="d-flex gap-2 justify-content-center justify-content-lg-start">
+              <button class="d-flex align-items-center gap-2 action-sort" data-sort="price" type="button">
+                Стоимость, ₽
+                <svg class="icon icon--20">
+                  <use xlink:href="img/icons/icons.svg#sort"></use>
+                </svg>
+              </button>
+            </div>
+          </span>
+        </div>
+        <div class="priceTableBody fz-lg-14">
+          <div class="priceTableRow" data-name="Первичная консультация" data-price="">
+            <span>Первичная консультация</span>
+            <span class="fw-medium text-center text-lg-start">Уточняется</span>
+          </div>
+          <div class="priceTableRow" data-name="Повторная консультация" data-price="">
+            <span>Повторная консультация</span>
+            <span class="fw-medium text-center text-lg-start">Уточняется</span>
+          </div>
+          <div class="priceTableRow" data-name="Диагностика" data-price="13500">
+            <span>Диагностика</span>
+            <span class="fw-medium text-center text-lg-start">13 500 ₽</span>
+          </div>
+          <div class="priceTableRow" data-name="Лечебная процедура" data-price="">
+            <span>Лечебная процедура</span>
+            <span class="fw-medium text-center text-lg-start">Уточняется</span>
+          </div>
+          <div class="priceTableRow" data-name="Инъекционная косметология" data-price="6500">
+            <span>Инъекционная косметология</span>
+            <span class="fw-medium text-center text-lg-start">6 500 ₽</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="priceSect mb-4 pb-3 pb-lg-0 mb-lg-5" data-cat="3">
+
+      <div class="mb-3 pb-0 pb-lg-3">
+        <h3>
+          Трихология (Лечение волос)
+        </h3>
+      </div>
+
+      <div class="priceTable priceTable--md pb-0 mx-sm-minus">
+        <div class="priceTableHead fz-lg-14">
+          <span class="fw-medium">
+            <div class="d-flex gap-2 justify-content-start">
+              <button class="d-flex align-items-center gap-2 action-sort text-start" data-sort="name" type="button">
+                Наименование услуги
+                <svg class="icon icon--20">
+                  <use xlink:href="img/icons/icons.svg#sort"></use>
+                </svg>
+              </button>
+            </div>
+          </span>
+          <span class="fw-medium">
+            <div class="d-flex gap-2 justify-content-center justify-content-lg-start">
+              <button class="d-flex align-items-center gap-2 action-sort" data-sort="price" type="button">
+                Стоимость, ₽
+                <svg class="icon icon--20">
+                  <use xlink:href="img/icons/icons.svg#sort"></use>
+                </svg>
+              </button>
+            </div>
+          </span>
+        </div>
+        <div class="priceTableBody fz-lg-14">
+          <div class="priceTableRow" data-name="Первичная консультация" data-price="">
+            <span>Первичная консультация</span>
+            <span class="fw-medium text-center text-lg-start">Уточняется</span>
+          </div>
+          <div class="priceTableRow" data-name="Повторная консультация" data-price="">
+            <span>Повторная консультация</span>
+            <span class="fw-medium text-center text-lg-start">Уточняется</span>
+          </div>
+          <div class="priceTableRow" data-name="Диагностика" data-price="3500">
+            <span>Диагностика</span>
+            <span class="fw-medium text-center text-lg-start">3 500 ₽</span>
+          </div>
+          <div class="priceTableRow" data-name="Лечебная процедура" data-price="">
+            <span>Лечебная процедура</span>
+            <span class="fw-medium text-center text-lg-start">Уточняется</span>
+          </div>
+          <div class="priceTableRow" data-name="Инъекционная косметология" data-price="5500">
+            <span>Инъекционная косметология</span>
+            <span class="fw-medium text-center text-lg-start">5 500 ₽</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="priceSect" data-cat="4">
+
+      <div class="mb-3 pb-0 pb-lg-3">
+        <h3>
+          Лазерная эпиляция и депиляция
+        </h3>
+      </div>
+
+      <div class="priceTable priceTable--md pb-0 mx-sm-minus">
+        <div class="priceTableHead fz-lg-14">
+          <span class="fw-medium">
+            <div class="d-flex gap-2 justify-content-start">
+              <button class="d-flex align-items-center gap-2 action-sort text-start" data-sort="name" type="button">
+                Наименование услуги
+                <svg class="icon icon--20">
+                  <use xlink:href="img/icons/icons.svg#sort"></use>
+                </svg>
+              </button>
+            </div>
+          </span>
+          <span class="fw-medium">
+            <div class="d-flex gap-2 justify-content-center justify-content-lg-start">
+              <button class="d-flex align-items-center gap-2 action-sort" data-sort="price" type="button">
+                Стоимость, ₽
+                <svg class="icon icon--20">
+                  <use xlink:href="img/icons/icons.svg#sort"></use>
+                </svg>
+              </button>
+            </div>
+          </span>
+        </div>
+        <div class="priceTableBody fz-lg-14">
+          <div class="priceTableRow" data-name="Первичная консультация" data-price="">
+            <span>Первичная консультация</span>
+            <span class="fw-medium text-center text-lg-start">Уточняется</span>
+          </div>
+          <div class="priceTableRow" data-name="Повторная консультация" data-price="">
+            <span>Повторная консультация</span>
+            <span class="fw-medium text-center text-lg-start">Уточняется</span>
+          </div>
+          <div class="priceTableRow" data-name="Диагностика" data-price="">
+            <span>Диагностика</span>
+            <span class="fw-medium text-center text-lg-start">Уточняется</span>
+          </div>
+          <div class="priceTableRow" data-name="Лечебная процедура" data-price="">
+            <span>Лечебная процедура</span>
+            <span class="fw-medium text-center text-lg-start">Уточняется</span>
+          </div>
+          <div class="priceTableRow" data-name="Инъекционная косметология" data-price="5500">
+            <span>Инъекционная косметология</span>
+            <span class="fw-medium text-center text-lg-start">5 500 ₽</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
