@@ -479,3 +479,36 @@
     object-position: right;
   }
 }
+
+.cats-slider {
+  @media(max-width: 1199px) {
+    overflow: visible;
+  }
+  .swiper-slide {
+    height: auto;
+    @media(max-width: 991px){
+      width: 320px;
+    }
+    .catsCard {
+      height: 100%;
+      @media(max-width: 991px){
+        border-radius: 32px;
+        padding: 20px;
+      }
+    }
+    .button__label {
+      @media(max-width: 991px){
+        font-size: 14px;
+      }
+    }
+    .catsCardList {
+      li {
+        a {
+          @media(max-width: 991px){
+            font-size: 14px;
+          }
+        }
+      }
+    }
+  }
+}

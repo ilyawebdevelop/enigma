@@ -350,6 +350,12 @@
   &.min-w-240 {
     min-width: 240px;
   }
+  &.fz-lg-14 {
+    @media(max-width: 991px){
+      font-size: 14px;
+      line-height: normal;
+    }
+  }
 }
 
 .icon {

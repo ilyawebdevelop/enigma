@@ -1,0 +1,1918 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="icon" type="image/png" href="img/favicon.png">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+	<link rel="stylesheet" href="css/style.min.css">
+
+	<title>Специалисты</title>
+</head>
+
+<body>
+
+	<div class="wrapper">
+		<!-- Header -->
+<header class="header" id="header">
+	<div class="container">
+
+		<!-- Верхняя строка -->
+		<div class="header__top">
+			<div class="header__top-item">
+				<span class="header__icon">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#place"></use></svg>
+				</span>
+				<span>г. Иркутск, ул. Александра Невского, 15/2</span>
+			</div>
+			<div class="header__top-item">
+				<span class="header__icon">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#time"></use></svg>
+				</span>
+				<span>Режим работы: ежедневно, с 8:00 до 20:00</span>
+			</div>
+			<div class="header__top-item">
+				<span class="header__icon">
+					<svg class="icon icon--15"><use href="img/icons/icons.svg#star"></use></svg>
+				</span>
+				<a class="header__top-link" href="#">Лицензия № ЛО-38-01-003792</a>
+			</div>
+			<button class="button button--round button--sm button--grey" type="button" aria-label="Версия для слабовидящих">
+				<svg class="icon icon--20"><use href="img/icons/icons.svg#eye"></use></svg>
+			</button>
+			<div class="header__socials">
+				<a class="button button--round button--sm button--grey" href="#" aria-label="ВКонтакте">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#vk"></use></svg>
+				</a>
+				<a class="button button--round button--sm button--grey" href="#" aria-label="MAX">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#max"></use></svg>
+				</a>
+				<a class="button button--round button--sm button--grey" href="#" aria-label="Telegram">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#tg"></use></svg>
+				</a>
+			</div>
+		</div>
+
+		<!-- Основная строка -->
+		<div class="header__main">
+			<a class="header__logo" href="#">
+				<img src="img/header/logo.svg" alt="Клиника Энигма">
+			</a>
+			<form class="header__search formWrap" action="#" role="search">
+				<input class="formInput formInput--search" type="text" name="s" placeholder="Поиск по сайту">
+				<svg class="icon icon--24 formInputIcon"><use href="img/icons/icons.svg#search"></use></svg>
+			</form>
+			<div class="header__contacts">
+				<a class="header__phone" href="tel:+73952438169">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#phone"></use></svg>
+					<span>+7 (3952) 43-81-69</span>
+				</a>
+				<button class="button button--white header__callback" type="button">
+					<svg class="icon icon--20 button__icon"><use href="img/icons/icons.svg#message"></use></svg>
+					<span>Написать нам</span>
+				</button>
+			</div>
+		</div>
+
+		<!-- Навигация -->
+		<nav class="header__nav" aria-label="Основная навигация">
+			<a class="button button--dropdown button--white header__nav-btn" href="#">
+				<span>Направления</span>
+				<i class="fa-solid fa-chevron-down button__icon"></i>
+			</a>
+			<a class="button button--white header__nav-btn" href="#">
+				<span>Цены</span>
+			</a>
+			<a class="button button--white header__nav-btn" href="#">
+				<span>Специалисты</span>
+			</a>
+			<a class="button button--dropdown button--white header__nav-btn" href="#">
+				<span>О клинике</span>
+				<i class="fa-solid fa-chevron-down button__icon"></i>
+			</a>
+			<a class="button button--white header__nav-btn" href="#">
+				<span>Отзывы</span>
+			</a>
+			<a class="button button--white header__nav-btn" href="#">
+				<span>Акции</span>
+			</a>
+			<a class="button button--primary header__nav-btn headerBtnOrder" href="#">
+				<svg class="icon icon--20 button__icon button__icon--white"><use href="img/icons/icons.svg#calendar"></use></svg>
+				<span>Записаться</span>
+			</a>
+		</nav>
+
+		<!-- Мобильная шапка -->
+		<div class="header__mobile">
+			<a class="header__logo" href="#">
+				<img src="img/header/logo.svg" alt="Клиника Энигма">
+			</a>
+			<div class="header__mobile-actions">
+				<button class="button button--round button--sm button--grey header__mobile-btn--search" type="button" aria-label="Поиск">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#search"></use></svg>
+				</button>
+				<button class="button button--round button--sm button--primary header__mobile-btn--burger" type="button" aria-label="Меню" aria-controls="mobileMenu" aria-expanded="false">
+					<i class="fa-solid fa-bars"></i>
+				</button>
+			</div>
+		</div>
+		<form class="header__mobile-search formWrap" action="#" role="search">
+			<input class="formInput formInput--search" type="text" name="s" placeholder="Поиск по сайту">
+			<svg class="icon icon--24 formInputIcon"><use href="img/icons/icons.svg#search"></use></svg>
+		</form>
+
+	</div>
+
+	<!-- Мобильное меню -->
+<div class="mobileMenu" id="mobileMenu">
+	<div class="mobileMenu__in">
+
+		<div class="mobileMenu__head">
+			<a class="button button--ghost mobileMenu__a11y" href="#">
+				<span class="header__icon">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#eye"></use></svg>
+				</span>
+				<span>Версия для слабовидящих</span>
+			</a>
+			<a class="button button--round button--sm button--flat mobileMenu__close" href="#mobileMenu" aria-label="Закрыть меню">
+				<i class="fa-solid fa-xmark"></i>
+			</a>
+		</div>
+
+		<nav class="mobileMenu__nav" aria-label="Мобильная навигация">
+			<div class="mobileMenu__item">
+				<a class="button button--white mobileMenu__btn mobileMenu__btn--toggle" href="#mobileMenu" aria-expanded="false" data-menu-toggle>
+					<span>Направления</span>
+					<i class="fa-solid fa-chevron-right button__icon"></i>
+				</a>
+				<div class="mobileMenu__sub">
+					<div class="mobileMenu__sub-in">
+						<div class="mobileMenu__sub-panel">
+							<a class="mobileMenu__link" href="#">Аппаратная косметология</a>
+							<a class="mobileMenu__link" href="#">Инъекционная косметология</a>
+							<a class="mobileMenu__link" href="#">Трихология (Лечение волос)</a>
+							<a class="mobileMenu__link" href="#">Эстетическая косметология</a>
+							<a class="mobileMenu__link" href="#">Коррекция фигуры и массаж</a>
+							<a class="mobileMenu__link" href="#">Лазерная эпиляция и депиляция</a>
+							<a class="mobileMenu__link" href="#">Консультации и диагностика</a>
+							<a class="mobileMenu__link" href="#">Дополнительные услуги</a>
+						</div>
+					</div>
+				</div>
+			</div>
+			<a class="button button--white mobileMenu__btn" href="#">Цены</a>
+			<a class="button button--white mobileMenu__btn" href="#">Специалисты</a>
+			<div class="mobileMenu__item">
+				<a class="button button--white mobileMenu__btn mobileMenu__btn--toggle" href="#mobileMenu" aria-expanded="false" data-menu-toggle>
+					<span>О клинике</span>
+					<i class="fa-solid fa-chevron-right button__icon"></i>
+				</a>
+				<div class="mobileMenu__sub">
+					<div class="mobileMenu__sub-in">
+						<div class="mobileMenu__sub-panel">
+							<a class="mobileMenu__link" href="#">О клинике</a>
+						</div>
+					</div>
+				</div>
+			</div>
+			<a class="button button--white mobileMenu__btn" href="#">Отзывы</a>
+			<a class="button button--white mobileMenu__btn" href="#">Акции</a>
+		</nav>
+
+		<div class="mobileMenu__contacts">
+			<a class="mobileMenu__contact mobileMenu__contact--phone" href="tel:+73952438169">
+				<span class="header__icon">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#phone"></use></svg>
+				</span>
+				<span>+7 (3952) 43-81-69</span>
+			</a>
+			<a class="mobileMenu__contact" href="#">
+				<span class="header__icon">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#place"></use></svg>
+				</span>
+				<span>г. Иркутск, ул. Александра Невского, 15/2</span>
+			</a>
+			<div class="mobileMenu__contact">
+				<span class="header__icon">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#time"></use></svg>
+				</span>
+				<span>Режим работы: ежедневно, с 8:00 до 20:00</span>
+			</div>
+			<div class="mobileMenu__contact">
+				<span class="header__icon">
+					<svg class="icon icon--15"><use href="img/icons/icons.svg#star"></use></svg>
+				</span>
+				<a class="mobileMenu__license" href="#">Лицензия № ЛО-38-01-003792</a>
+			</div>
+			<div class="mobileMenu__socials">
+				<a class="button button--round button--sm button--grey" href="#" aria-label="ВКонтакте">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#vk"></use></svg>
+				</a>
+				<a class="button button--round button--sm button--grey" href="#" aria-label="MAX">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#max"></use></svg>
+				</a>
+				<a class="button button--round button--sm button--grey" href="#" aria-label="Telegram">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#tg"></use></svg>
+				</a>
+			</div>
+		</div>
+
+		<a class="button button--primary mobileMenu__order" href="#">
+			<svg class="icon icon--20 button__icon button__icon--white"><use href="img/icons/icons.svg#calendar"></use></svg>
+			<span>Записаться</span>
+		</a>
+
+	</div>
+</div>
+
+</header>
+
+		<main class="main">
+
+			<div class="breadcrumbs">
+  <div class="container">
+    <ul class="d-flex gap-2 align-center flex-wrap">
+      <li>
+        <a href="#">
+          Главная
+        </a>
+      </li>
+      <li>
+        <span class="sep">
+          /
+        </span>
+      </li>
+      <li>
+        <a href="#">
+          Направления услуг
+        </a>
+      </li>
+      <li>
+        <span class="sep">
+          /
+        </span>
+      </li>
+      <li>
+        <a href="#">
+          Аппаратная косметология
+        </a>
+      </li>
+      <li>
+        <span class="sep">
+          /
+        </span>
+      </li>
+      <li>
+        <span>
+         ФДТ (фотодинамическая терапия)
+        </span>
+      </li>
+    </ul>
+  </div>
+</div>
+			<section class="sect pt-40 pt-lg-30">
+  <div class="container">
+    <div class="mb-3 mb-lg-4 pb-3">
+      <h1>
+        Специалисты
+      </h1>
+    </div>
+
+    <nav class="nav mb-3 mb-lg-4 pb-3">
+      <ul class="d-flex">
+        <li class="active">
+          <a href="#">Все</a>
+        </li>
+        <li>
+          <a href="#">Главный врач</a>
+        </li>
+        <li>
+          <a href="#">Врач – дерматолог-косметолог</a>
+        </li>
+        <li>
+          <a href="#">Косметолог-эстетист</a>
+        </li>
+        <li>
+          <a href="#">Медицинская сестра по массажу</a>
+        </li>
+        <li>
+          <a href="#">Медицинский брат по массажу</a>
+        </li>
+        <li>
+          <a href="#">Трихолог</a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="row g-3">
+      <div class="col-6 col-lg-4 col-xl-3">
+        <article class="doctorsCard doctorsCard--sm">
+  <div class="doctorsCardMedia">
+    <span class="doctorsCardBadge text-sm">Главный врач</span>
+    <a class="doctorsCardPhoto" href="#">
+      <img src="img/admin/doctors/image-1.jpg" alt="Бриль Елена Валерьевна">
+    </a>
+   
+  </div>
+  <div class="doctorsCardContent">
+    <h3 class="doctorsCardTitle">
+      <a href="#">
+        <span class="doctorsCardSurname">Бриль</span>
+        <span class="doctorsCardName">Елена Валерьевна</span>
+      </a>
+    </h3>
+    <p class="doctorsCardText text-grey">Врач – дерматолог-косметолог, трихолог</p>
+    <div class="doctorsCardActions">
+      <a class="button button--link doctorsCardMore" href="#">
+        <span class="button__label d-none d-sm-block">Подробнее</span>
+        <span class="button__round">
+          <svg class="icon icon--15 stroke-green" style="stroke-width: 1.5px;">
+            <use href="img/icons/icons.svg#btn-round-arrow"></use>
+          </svg>
+        </span>
+      </a>
+      <a class="button button--round button--sm button--primary" href="#" aria-label="Записаться">
+        <svg class="icon icon--20">
+          <use href="img/icons/icons.svg#calendar"></use>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+</article>
+      </div>
+      <div class="col-6 col-lg-4 col-xl-3">
+        <article class="doctorsCard doctorsCard--sm">
+  <div class="doctorsCardMedia">
+    <span class="doctorsCardBadge text-sm">Врач</span>
+    <a class="doctorsCardPhoto" href="#">
+      <img src="img/admin/doctors/image-2.jpg" alt="Жарик Елизавета Вячеславовна">
+    </a>
+    <a class="button button--round button--sm doctorsCardPlay" href="#" data-fancybox aria-label="Смотреть видео">
+      <svg class="icon icon--15">
+        <use href="img/icons/icons.svg#play"></use>
+      </svg>
+    </a>
+  </div>
+  <div class="doctorsCardContent">
+    <h3 class="doctorsCardTitle">
+      <a href="#">
+        <span class="doctorsCardSurname">Жарик</span>
+        <span class="doctorsCardName">Елизавета Вячеславовна</span>
+      </a>
+    </h3>
+    <p class="doctorsCardText text-grey">Врач – дерматолог-косметолог, трихолог</p>
+    <div class="doctorsCardActions">
+      <a class="button button--link doctorsCardMore" href="#">
+        <span class="button__label d-none d-sm-block">Подробнее</span>
+        <span class="button__round">
+          <svg class="icon icon--15 stroke-green" style="stroke-width: 1.5px;">
+            <use href="img/icons/icons.svg#btn-round-arrow"></use>
+          </svg>
+        </span>
+      </a>
+      <a class="button button--round button--sm button--primary" href="#" aria-label="Записаться">
+        <svg class="icon icon--20">
+          <use href="img/icons/icons.svg#calendar"></use>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+</article>
+      </div>
+      <div class="col-6 col-lg-4 col-xl-3">
+        <article class="doctorsCard doctorsCard--sm">
+  <div class="doctorsCardMedia">
+    <span class="doctorsCardBadge text-sm">Врач</span>
+    <a class="doctorsCardPhoto" href="#">
+      <img src="img/admin/doctors/image-3.jpg" alt="Жарик Елизавета Вячеславовна">
+    </a>
+  </div>
+  <div class="doctorsCardContent">
+    <h3 class="doctorsCardTitle">
+      <a href="#">
+        <span class="doctorsCardSurname">Жарик</span>
+        <span class="doctorsCardName">Елизавета Вячеславовна</span>
+      </a>
+    </h3>
+    <p class="doctorsCardText text-grey">Врач – дерматолог-косметолог, трихолог</p>
+    <div class="doctorsCardActions">
+      <a class="button button--link doctorsCardMore" href="#">
+        <span class="button__label d-none d-sm-block">Подробнее</span>
+        <span class="button__round">
+          <svg class="icon icon--15 stroke-green" style="stroke-width: 1.5px;">
+            <use href="img/icons/icons.svg#btn-round-arrow"></use>
+          </svg>
+        </span>
+      </a>
+      <a class="button button--round button--sm button--primary" href="#" aria-label="Записаться">
+        <svg class="icon icon--20">
+          <use href="img/icons/icons.svg#calendar"></use>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+</article>
+      </div>
+      <div class="col-6 col-lg-4 col-xl-3">
+        <article class="doctorsCard doctorsCard--sm">
+  <div class="doctorsCardMedia">
+    <span class="doctorsCardBadge text-sm">Главный врач</span>
+    <a class="doctorsCardPhoto" href="#">
+      <img src="img/admin/doctors/image-1.jpg" alt="Бриль Елена Валерьевна">
+    </a>
+   
+  </div>
+  <div class="doctorsCardContent">
+    <h3 class="doctorsCardTitle">
+      <a href="#">
+        <span class="doctorsCardSurname">Бриль</span>
+        <span class="doctorsCardName">Елена Валерьевна</span>
+      </a>
+    </h3>
+    <p class="doctorsCardText text-grey">Врач – дерматолог-косметолог, трихолог</p>
+    <div class="doctorsCardActions">
+      <a class="button button--link doctorsCardMore" href="#">
+        <span class="button__label d-none d-sm-block">Подробнее</span>
+        <span class="button__round">
+          <svg class="icon icon--15 stroke-green" style="stroke-width: 1.5px;">
+            <use href="img/icons/icons.svg#btn-round-arrow"></use>
+          </svg>
+        </span>
+      </a>
+      <a class="button button--round button--sm button--primary" href="#" aria-label="Записаться">
+        <svg class="icon icon--20">
+          <use href="img/icons/icons.svg#calendar"></use>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+</article>
+      </div>
+      <div class="col-6 col-lg-4 col-xl-3">
+        <article class="doctorsCard doctorsCard--sm">
+  <div class="doctorsCardMedia">
+    <span class="doctorsCardBadge text-sm">Главный врач</span>
+    <a class="doctorsCardPhoto" href="#">
+      <img src="img/admin/doctors/image-1.jpg" alt="Бриль Елена Валерьевна">
+    </a>
+   
+  </div>
+  <div class="doctorsCardContent">
+    <h3 class="doctorsCardTitle">
+      <a href="#">
+        <span class="doctorsCardSurname">Бриль</span>
+        <span class="doctorsCardName">Елена Валерьевна</span>
+      </a>
+    </h3>
+    <p class="doctorsCardText text-grey">Врач – дерматолог-косметолог, трихолог</p>
+    <div class="doctorsCardActions">
+      <a class="button button--link doctorsCardMore" href="#">
+        <span class="button__label d-none d-sm-block">Подробнее</span>
+        <span class="button__round">
+          <svg class="icon icon--15 stroke-green" style="stroke-width: 1.5px;">
+            <use href="img/icons/icons.svg#btn-round-arrow"></use>
+          </svg>
+        </span>
+      </a>
+      <a class="button button--round button--sm button--primary" href="#" aria-label="Записаться">
+        <svg class="icon icon--20">
+          <use href="img/icons/icons.svg#calendar"></use>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+</article>
+      </div>
+      <div class="col-6 col-lg-4 col-xl-3">
+        <article class="doctorsCard doctorsCard--sm">
+  <div class="doctorsCardMedia">
+    <span class="doctorsCardBadge text-sm">Главный врач</span>
+    <a class="doctorsCardPhoto" href="#">
+      <img src="img/admin/doctors/image-1.jpg" alt="Бриль Елена Валерьевна">
+    </a>
+   
+  </div>
+  <div class="doctorsCardContent">
+    <h3 class="doctorsCardTitle">
+      <a href="#">
+        <span class="doctorsCardSurname">Бриль</span>
+        <span class="doctorsCardName">Елена Валерьевна</span>
+      </a>
+    </h3>
+    <p class="doctorsCardText text-grey">Врач – дерматолог-косметолог, трихолог</p>
+    <div class="doctorsCardActions">
+      <a class="button button--link doctorsCardMore" href="#">
+        <span class="button__label d-none d-sm-block">Подробнее</span>
+        <span class="button__round">
+          <svg class="icon icon--15 stroke-green" style="stroke-width: 1.5px;">
+            <use href="img/icons/icons.svg#btn-round-arrow"></use>
+          </svg>
+        </span>
+      </a>
+      <a class="button button--round button--sm button--primary" href="#" aria-label="Записаться">
+        <svg class="icon icon--20">
+          <use href="img/icons/icons.svg#calendar"></use>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+</article>
+      </div>
+      <div class="col-6 col-lg-4 col-xl-3">
+        <article class="doctorsCard doctorsCard--sm">
+  <div class="doctorsCardMedia">
+    <span class="doctorsCardBadge text-sm">Врач</span>
+    <a class="doctorsCardPhoto" href="#">
+      <img src="img/admin/doctors/image-2.jpg" alt="Жарик Елизавета Вячеславовна">
+    </a>
+    <a class="button button--round button--sm doctorsCardPlay" href="#" data-fancybox aria-label="Смотреть видео">
+      <svg class="icon icon--15">
+        <use href="img/icons/icons.svg#play"></use>
+      </svg>
+    </a>
+  </div>
+  <div class="doctorsCardContent">
+    <h3 class="doctorsCardTitle">
+      <a href="#">
+        <span class="doctorsCardSurname">Жарик</span>
+        <span class="doctorsCardName">Елизавета Вячеславовна</span>
+      </a>
+    </h3>
+    <p class="doctorsCardText text-grey">Врач – дерматолог-косметолог, трихолог</p>
+    <div class="doctorsCardActions">
+      <a class="button button--link doctorsCardMore" href="#">
+        <span class="button__label d-none d-sm-block">Подробнее</span>
+        <span class="button__round">
+          <svg class="icon icon--15 stroke-green" style="stroke-width: 1.5px;">
+            <use href="img/icons/icons.svg#btn-round-arrow"></use>
+          </svg>
+        </span>
+      </a>
+      <a class="button button--round button--sm button--primary" href="#" aria-label="Записаться">
+        <svg class="icon icon--20">
+          <use href="img/icons/icons.svg#calendar"></use>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+</article>
+      </div>
+      <div class="col-6 col-lg-4 col-xl-3">
+        <article class="doctorsCard doctorsCard--sm">
+  <div class="doctorsCardMedia">
+    <span class="doctorsCardBadge text-sm">Врач</span>
+    <a class="doctorsCardPhoto" href="#">
+      <img src="img/admin/doctors/image-3.jpg" alt="Жарик Елизавета Вячеславовна">
+    </a>
+  </div>
+  <div class="doctorsCardContent">
+    <h3 class="doctorsCardTitle">
+      <a href="#">
+        <span class="doctorsCardSurname">Жарик</span>
+        <span class="doctorsCardName">Елизавета Вячеславовна</span>
+      </a>
+    </h3>
+    <p class="doctorsCardText text-grey">Врач – дерматолог-косметолог, трихолог</p>
+    <div class="doctorsCardActions">
+      <a class="button button--link doctorsCardMore" href="#">
+        <span class="button__label d-none d-sm-block">Подробнее</span>
+        <span class="button__round">
+          <svg class="icon icon--15 stroke-green" style="stroke-width: 1.5px;">
+            <use href="img/icons/icons.svg#btn-round-arrow"></use>
+          </svg>
+        </span>
+      </a>
+      <a class="button button--round button--sm button--primary" href="#" aria-label="Записаться">
+        <svg class="icon icon--20">
+          <use href="img/icons/icons.svg#calendar"></use>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+</article>
+      </div>
+      <div class="col-6 col-lg-4 col-xl-3">
+        <article class="doctorsCard doctorsCard--sm">
+  <div class="doctorsCardMedia">
+    <span class="doctorsCardBadge text-sm">Главный врач</span>
+    <a class="doctorsCardPhoto" href="#">
+      <img src="img/admin/doctors/image-1.jpg" alt="Бриль Елена Валерьевна">
+    </a>
+   
+  </div>
+  <div class="doctorsCardContent">
+    <h3 class="doctorsCardTitle">
+      <a href="#">
+        <span class="doctorsCardSurname">Бриль</span>
+        <span class="doctorsCardName">Елена Валерьевна</span>
+      </a>
+    </h3>
+    <p class="doctorsCardText text-grey">Врач – дерматолог-косметолог, трихолог</p>
+    <div class="doctorsCardActions">
+      <a class="button button--link doctorsCardMore" href="#">
+        <span class="button__label d-none d-sm-block">Подробнее</span>
+        <span class="button__round">
+          <svg class="icon icon--15 stroke-green" style="stroke-width: 1.5px;">
+            <use href="img/icons/icons.svg#btn-round-arrow"></use>
+          </svg>
+        </span>
+      </a>
+      <a class="button button--round button--sm button--primary" href="#" aria-label="Записаться">
+        <svg class="icon icon--20">
+          <use href="img/icons/icons.svg#calendar"></use>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+</article>
+      </div>
+      <div class="col-6 col-lg-4 col-xl-3">
+        <article class="doctorsCard doctorsCard--sm">
+  <div class="doctorsCardMedia">
+    <span class="doctorsCardBadge text-sm">Главный врач</span>
+    <a class="doctorsCardPhoto" href="#">
+      <img src="img/admin/doctors/image-1.jpg" alt="Бриль Елена Валерьевна">
+    </a>
+   
+  </div>
+  <div class="doctorsCardContent">
+    <h3 class="doctorsCardTitle">
+      <a href="#">
+        <span class="doctorsCardSurname">Бриль</span>
+        <span class="doctorsCardName">Елена Валерьевна</span>
+      </a>
+    </h3>
+    <p class="doctorsCardText text-grey">Врач – дерматолог-косметолог, трихолог</p>
+    <div class="doctorsCardActions">
+      <a class="button button--link doctorsCardMore" href="#">
+        <span class="button__label d-none d-sm-block">Подробнее</span>
+        <span class="button__round">
+          <svg class="icon icon--15 stroke-green" style="stroke-width: 1.5px;">
+            <use href="img/icons/icons.svg#btn-round-arrow"></use>
+          </svg>
+        </span>
+      </a>
+      <a class="button button--round button--sm button--primary" href="#" aria-label="Записаться">
+        <svg class="icon icon--20">
+          <use href="img/icons/icons.svg#calendar"></use>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+</article>
+      </div>
+    </div>
+
+  </div>
+</section>	
+			<section class="giftCat sect pt-0">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-12 col-xl-6 mb-3 mb-xl-0">
+        <article class="catsCard catsCard--consult pb-sm-290">
+          <div class="catsCardBody">
+            <h3><a href="#">Запишитесь на консультацию</a></h3>
+            <p class="catsCardText">Составим индивидуальную программу с учётом состояния кожи, возраста и задач</p>
+            <a class="button button--white catsCardBtn" href="#">
+              <span class="button__icon">
+                <svg class="icon icon--20" aria-hidden="true">
+                  <use href="img/icons/icons.svg#calendar"></use>
+                </svg>
+              </span>
+              <span class="button__label fw-medium w-sm-100">Записаться</span>
+            </a>
+          </div>
+          <div class="catsCardImgW">
+            <img class="catsCardImg d-none d-sm-block" src="img/admin/cats/image-3.jpg" alt="" loading="lazy">
+            <img class="catsCardImg d-block d-sm-none" src="img/admin/cats/image-3-sm.jpg" alt="" loading="lazy">
+          </div>
+        </article>
+      </div>
+
+      <div class="col-12 col-xl-6">
+        <article class="catsCard catsCard--gift catsCard--gift-sidebar">
+          <div class="catsCardBody">
+            <h3>
+              <div class="d-block d-xl-none">Подарите <span>здоровье</span> и <span>красоту</span> своим близким</div>
+              <div class="d-none d-xl-block">
+                Подарочные<br> сертификаты
+              </div>
+            </h3>
+            <p class="text-lg catsGiftText d-block d-xl-none">Подарочные сертификаты<br>на сумму от 1000 рублей</p>
+            <p class="text-lg catsGiftText d-none d-xl-block">на сумму от 1000 рублей</p>
+            <span class="text-sm fw-medium catsGiftNote">в печатном и в электронном виде</span>
+            <a class="button button--primary catsGiftBtn" href="#">
+              <span class="button__icon">
+                <svg class="icon icon--20" aria-hidden="true">
+                  <use href="img/icons/icons.svg#gift"></use>
+                </svg>
+              </span>
+              <span class="button__label">Выбрать сертификат</span>
+            </a>
+          </div>
+          <div class="catsCardImgW">
+            <img class="catsCardImg catsCardImg--contain" src="img/admin/cats/image-6-sm.png"
+              alt="Подарочный сертификат" loading="lazy">
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </div>
+</section>
+			<section class="sect swiperW pt-0 overflow-hidden">
+  <div class="container">
+
+    <div class="mb-4 pb-3 pb-lg-0 mb-lg-5 d-flex gap-3 align-items-center justify-content-between">
+      <h2>Направления услуг</h2>
+      <a href="#" class="button button--primary d-none d-xl-flex">
+        <span class="button__icon">
+          <svg class="icon icon--20" aria-hidden="true">
+            <use xlink:href="img/icons/icons.svg#ways"></use>
+          </svg>
+        </span>
+        <span class="button__label">Все направления</span>
+      </a>
+    </div>
+
+    <div class="swiperW">
+      <div class="swiper cats-slider">
+        <div class="swiper-wrapper">
+
+          <div class="swiper-slide">
+            <div class="catsCard">
+              <h3><a href="#">Эстетическая косметология</a></h3>
+              <ul class="catsCardList">
+                <li><a href="#">Уходовые процедуры</a></li>
+                <li><a href="#">Интенсивный уход Джинео+ 4в1</a></li>
+                <li><a href="#">Микротоковая терапия</a></li>
+              </ul>
+              <a class="button button--link catsCardMore" href="#">
+                <span class="button__label">Смотреть все услуги и цены</span>
+                <span class="button__round">
+                  <svg class="icon icon--15 stroke-green" style="stroke-width: 1.5px;" aria-hidden="true">
+                    <use href="img/icons/icons.svg#btn-round-arrow"></use>
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="catsCard">
+              <h3><a href="#">Инъекционная косметология</a></h3>
+              <ul class="catsCardList">
+                <li><a href="#">Инъекции полимолочной кислоты</a></li>
+                <li><a href="#">Лечение рубцовых деформаций</a></li>
+                <li><a href="#">Плазмотерапия</a></li>
+                <li><a href="#">Лечение рубцовых деформаций</a></li>
+                <li><a href="#">Плазмотерапия</a></li>
+              </ul>
+              <a class="button button--link catsCardMore" href="#">
+                <span class="button__label">Смотреть все услуги и цены</span>
+                <span class="button__round">
+                  <svg class="icon icon--15 stroke-green" style="stroke-width: 1.5px;" aria-hidden="true">
+                    <use href="img/icons/icons.svg#btn-round-arrow"></use>
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="catsCard">
+              <h3><a href="#">Трихология
+                  (Лечение волос)</a></h3>
+              <ul class="catsCardList">
+                <li><a href="#">ФДТ (фотодинамическая терапия)</a></li>
+                <li><a href="#">Лечение рубцовых деформаций</a></li>
+                <li><a href="#">Плазмотерапия</a></li>
+              </ul>
+              <a class="button button--link catsCardMore" href="#">
+                <span class="button__label">Смотреть все услуги и цены</span>
+                <span class="button__round">
+                  <svg class="icon icon--15 stroke-green" style="stroke-width: 1.5px;" aria-hidden="true">
+                    <use href="img/icons/icons.svg#btn-round-arrow"></use>
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="catsCard">
+              <h3><a href="#">Эстетическая косметология</a></h3>
+              <ul class="catsCardList">
+                <li><a href="#">Уходовые процедуры</a></li>
+                <li><a href="#">Интенсивный уход Джинео+ 4в1</a></li>
+                <li><a href="#">Микротоковая терапия</a></li>
+              </ul>
+              <a class="button button--link catsCardMore" href="#">
+                <span class="button__label">Смотреть все услуги и цены</span>
+                <span class="button__round">
+                  <svg class="icon icon--15 stroke-green" style="stroke-width: 1.5px;" aria-hidden="true">
+                    <use href="img/icons/icons.svg#btn-round-arrow"></use>
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <a href="#" class="button button--primary d-flex d-xl-none mt-40 w-sm-100">
+        <span class="button__icon">
+          <svg class="icon icon--20" aria-hidden="true">
+            <use xlink:href="img/icons/icons.svg#ways"></use>
+          </svg>
+        </span>
+        <span class="button__label">Все направления</span>
+      </a>
+      <button class="button button--round slideNav slideNavPrev" type="button" aria-label="Предыдущее">
+        <svg class="icon icon--15 stroke-green" style="stroke-width: 1.5px; transform: rotate(180deg);">
+          <use href="img/icons/icons.svg#btn-round-arrow"></use>
+        </svg>
+      </button>
+      <button class="button button--round slideNav slideNavNext" type="button" aria-label="Следующее">
+        <svg class="icon icon--15 stroke-green" style="stroke-width: 1.5px;">
+          <use href="img/icons/icons.svg#btn-round-arrow"></use>
+        </svg>
+      </button>
+    </div>
+
+  </div>
+</section>
+
+			<section class="stocks pt-0">
+  <div class="container">
+    <div class="sectHead align-items-center sectHead--mb-lg stocksHead">
+      <h2 class="h2 sectTitle">
+        <span class="stocksTitleAccent">Акции</span>, скидки,
+        специальные предложения
+      </h2>
+      <a href="#" class="button button--primary d-none d-xl-flex">
+        <span class="button__icon">
+          <svg class="icon icon--20" aria-hidden="true">
+            <use xlink:href="img/icons/icons.svg#fire"></use>
+          </svg>
+        </span>
+        <span class="button__label">Все акции</span>
+      </a>
+    </div>
+
+    <div class="stocksSliderWrap swiperW">
+      <div class="stocksSlider swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide stocksSlide">
+            <article class="stocksCard">
+  <a href="#" class="stocksCardMedia">
+    <img class="stocksCardImg" src="img/admin/intro/main-intro-stock.jpg"
+      alt="Абонемент на массаж тела со скидкой до 20%">
+    <span class="stocksCardTag">Акция</span>
+    <span class="stocksCardDate">1-14 марта</span>
+  </a>
+  <div class="stocksCardBody">
+    <h3 class="stocksCardTitle">
+      <a class="stocksCardLink" href="#">Абонемент на массаж тела со скидкой до 20%</a>
+    </h3>
+    <a href="#" class="button button--link stocksCardMore">
+      <span class="button__label">Подробнее об акции</span>
+      <span class="button__round">
+        <svg class="icon icon--15" style="stroke-width: 1.5px;">
+          <use href="img/icons/icons.svg#btn-round-arrow"></use>
+        </svg>
+      </span>
+    </a>
+  </div>
+</article>
+          </div>
+
+          <div class="swiper-slide stocksSlide">
+            <article class="stocksCard">
+  <a href="#" class="stocksCardMedia">
+    <img class="stocksCardImg" src="img/admin/intro/main-intro-stock.jpg"
+      alt="Абонемент на массаж тела со скидкой до 20%">
+    <span class="stocksCardTag">Акция</span>
+    <span class="stocksCardDate">1-14 марта</span>
+  </a>
+  <div class="stocksCardBody">
+    <h3 class="stocksCardTitle">
+      <a class="stocksCardLink" href="#"> скидкой до 20%</a>
+    </h3>
+    <a href="#" class="button button--link stocksCardMore">
+      <span class="button__label">Подробнее об акции</span>
+      <span class="button__round">
+        <svg class="icon icon--15" style="stroke-width: 1.5px;">
+          <use href="img/icons/icons.svg#btn-round-arrow"></use>
+        </svg>
+      </span>
+    </a>
+  </div>
+</article>
+          </div>
+
+          <div class="swiper-slide stocksSlide">
+            <article class="stocksCard">
+  <a href="#" class="stocksCardMedia">
+    <img class="stocksCardImg" src="img/admin/intro/main-intro-stock.jpg"
+      alt="Абонемент на массаж тела со скидкой до 20%">
+    <span class="stocksCardTag">Акция</span>
+    <span class="stocksCardDate">1-14 марта</span>
+  </a>
+  <div class="stocksCardBody">
+    <h3 class="stocksCardTitle">
+      <a class="stocksCardLink" href="#">Абонемент на массаж тела со скидкой до 20%</a>
+    </h3>
+    <a href="#" class="button button--link stocksCardMore">
+      <span class="button__label">Подробнее об акции</span>
+      <span class="button__round">
+        <svg class="icon icon--15" style="stroke-width: 1.5px;">
+          <use href="img/icons/icons.svg#btn-round-arrow"></use>
+        </svg>
+      </span>
+    </a>
+  </div>
+</article>
+          </div>
+
+          <div class="swiper-slide stocksSlide">
+            <article class="stocksCard">
+  <a href="#" class="stocksCardMedia">
+    <img class="stocksCardImg" src="img/admin/intro/main-intro-stock.jpg"
+      alt="Абонемент на массаж тела со скидкой до 20%">
+    <span class="stocksCardTag">Акция</span>
+    <span class="stocksCardDate">1-14 марта</span>
+  </a>
+  <div class="stocksCardBody">
+    <h3 class="stocksCardTitle">
+      <a class="stocksCardLink" href="#"> скидкой до 20%</a>
+    </h3>
+    <a href="#" class="button button--link stocksCardMore">
+      <span class="button__label">Подробнее об акции</span>
+      <span class="button__round">
+        <svg class="icon icon--15" style="stroke-width: 1.5px;">
+          <use href="img/icons/icons.svg#btn-round-arrow"></use>
+        </svg>
+      </span>
+    </a>
+  </div>
+</article>
+          </div>
+          <div class="swiper-slide stocksSlide">
+            <article class="stocksCard">
+  <a href="#" class="stocksCardMedia">
+    <img class="stocksCardImg" src="img/admin/intro/main-intro-stock.jpg"
+      alt="Абонемент на массаж тела со скидкой до 20%">
+    <span class="stocksCardTag">Акция</span>
+    <span class="stocksCardDate">1-14 марта</span>
+  </a>
+  <div class="stocksCardBody">
+    <h3 class="stocksCardTitle">
+      <a class="stocksCardLink" href="#">Абонемент на массаж тела со скидкой до 20%</a>
+    </h3>
+    <a href="#" class="button button--link stocksCardMore">
+      <span class="button__label">Подробнее об акции</span>
+      <span class="button__round">
+        <svg class="icon icon--15" style="stroke-width: 1.5px;">
+          <use href="img/icons/icons.svg#btn-round-arrow"></use>
+        </svg>
+      </span>
+    </a>
+  </div>
+</article>
+          </div>
+
+          <div class="swiper-slide stocksSlide">
+            <article class="stocksCard">
+  <a href="#" class="stocksCardMedia">
+    <img class="stocksCardImg" src="img/admin/intro/main-intro-stock.jpg"
+      alt="Абонемент на массаж тела со скидкой до 20%">
+    <span class="stocksCardTag">Акция</span>
+    <span class="stocksCardDate">1-14 марта</span>
+  </a>
+  <div class="stocksCardBody">
+    <h3 class="stocksCardTitle">
+      <a class="stocksCardLink" href="#"> скидкой до 20%</a>
+    </h3>
+    <a href="#" class="button button--link stocksCardMore">
+      <span class="button__label">Подробнее об акции</span>
+      <span class="button__round">
+        <svg class="icon icon--15" style="stroke-width: 1.5px;">
+          <use href="img/icons/icons.svg#btn-round-arrow"></use>
+        </svg>
+      </span>
+    </a>
+  </div>
+</article>
+          </div>
+
+          <div class="swiper-slide stocksSlide sliderAllSlide">
+            <a href="#" class="sliderAllCard">
+              <span class="sliderAllLabel">Все акции</span>
+              <span class="sliderAllRound">
+                <svg class="icon icon--15" style="stroke-width: 1.5px;">
+                  <use href="img/icons/icons.svg#btn-round-arrow"></use>
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <button class="button button--round slideNav slideNavPrev" type="button" aria-label="Предыдущее">
+        <svg class="icon icon--15 stroke-green" style="stroke-width: 1.5px; transform: rotate(180deg);">
+          <use href="img/icons/icons.svg#btn-round-arrow"></use>
+        </svg>
+      </button>
+      <button class="button button--round slideNav slideNavNext" type="button" aria-label="Следующее">
+        <svg class="icon icon--15 stroke-green" style="stroke-width: 1.5px;">
+          <use href="img/icons/icons.svg#btn-round-arrow"></use>
+        </svg>
+      </button>
+    </div>
+
+    <a href="#" class="button button--primary stocksAllBtnMobile d-flex d-xl-none mt-40">
+      <span class="button__icon">
+        <svg class="icon icon--20" aria-hidden="true">
+          <use xlink:href="img/icons/icons.svg#fire"></use>
+        </svg>
+      </span>
+      <span class="button__label">Все акции</span>
+    </a>
+  </div>
+</section>
+			<section class="reviews sect pt-0">
+  <div class="container">
+    <div class="d-flex flex-column">
+      <div class="d-flex align-items-end justify-content-between gap-3">
+        <div class="d-flex flex-column gap-4">
+          <h2 class="h2">Клиенты,которые <span>нас ценят</span></h2>
+          <div class="reviewsRatings">
+            <div class="reviewsRating">
+              <div class="reviewsRatingHead">
+                <span class="reviewsRatingLabel">Оценка в Яндекс</span>
+                <a class="reviewsRatingLink" href="#">Оставить отзыв</a>
+              </div>
+              <div class="reviewsRatingBody">
+                <img class="reviewsRatingIcon" src="img/admin/reviews/yandex.svg" width="16" height="16" alt="">
+                <span class="reviewsRatingScore">5,0</span>
+                <span class="reviewsRatingStars" style="--rating: 5" role="img"
+                  aria-label="Оценка 5,0 из 5">★★★★★</span>
+              </div>
+            </div>
+
+            <div class="reviewsRating">
+              <div class="reviewsRatingHead">
+                <span class="reviewsRatingLabel">Оценка в 2ГИС</span>
+                <a class="reviewsRatingLink" href="#">Оставить отзыв</a>
+              </div>
+              <div class="reviewsRatingBody">
+                <img class="reviewsRatingIcon" src="img/admin/reviews/2gis.svg" width="16" height="16" alt="">
+                <span class="reviewsRatingScore">4,5</span>
+                <span class="reviewsRatingStars" style="--rating: 4.5" role="img"
+                  aria-label="Оценка 4,5 из 5">★★★★★</span>
+              </div>
+            </div>
+
+            <div class="reviewsRating">
+              <div class="reviewsRatingHead">
+                <span class="reviewsRatingLabel">Оценка в Продокторов</span>
+                <a class="reviewsRatingLink" href="#">Оставить отзыв</a>
+              </div>
+              <div class="reviewsRatingBody">
+                <img class="reviewsRatingIcon" src="img/admin/reviews/prodoctor.svg" width="16" height="16" alt="">
+                <span class="reviewsRatingScore">3,2</span>
+                <span class="reviewsRatingStars" style="--rating: 3.2" role="img"
+                  aria-label="Оценка 3,2 из 5">★★★★★</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a class="button button--primary d-none d-xl-flex" href="#">
+          <span class="button__icon">
+            <svg class="icon icon--20" width="20" height="20" aria-hidden="true">
+              <use xlink:href="img/icons/icons.svg#message-rect"></use>
+            </svg>
+          </span>
+          <span class="button__label">Оставить отзыв</span>
+        </a>
+
+      </div>
+
+      <div class="swiperW reviewsSliderW">
+        <div class="swiper reviewsSlider">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <article class="reviewsCard">
+  <div class="reviewsCardHead">
+    <time class="reviewsCardDate" datetime="2026-11-20">20.11.2026</time>
+    <div class="reviewsCardSource">
+      <img class="reviewsCardSourceIcon" src="img/admin/reviews/2gis-logo.svg" alt="logo">
+    </div>
+  </div>
+
+  <h3 class="reviewsCardName">Иван Иванов</h3>
+
+  <div class="actionTextWrap reviewsCardTextWrap">
+    <div class="actionText reviewsCardText">Компания "Авто Выбор" предлагает выгодные кредиты на покупку автомобилей.
+      Сотрудничество с ними с 2022 года оставляет только положительные впечатления. Профессионализм и компетентность
+      сотрудников на высшем уровне, а процесс оформления кредита проходит быстро и удобно. Гибкие условия и
+      индивидуальный подход позволяют подобрать оптимальный вариант для каждого клиента. Руководство компании всегда
+      готово помочь и оперативно решает любые вопросы. Работать с "Авто Выбор" комфортно и надежно.</div>
+    <button class="button button--link loadMoreText reviewsCardMore" type="button" aria-expanded="false"
+      data-text-open="Свернуть">
+      <span class="button__label">Читать целиком</span>
+      <span class="button__round">
+        <svg class="icon icon--15 stroke-green" style="stroke-width: 1.5px;">
+          <use href="img/icons/icons.svg#btn-round-arrow"></use>
+        </svg>
+      </span>
+    </button>
+  </div>
+</article>
+            </div>
+
+            <div class="swiper-slide">
+              <article class="reviewsCard">
+  <div class="reviewsCardHead">
+    <time class="reviewsCardDate" datetime="2026-11-20">20.11.2026</time>
+    <div class="reviewsCardSource">
+      <img class="reviewsCardSourceIcon" src="img/admin/reviews/2gis-logo.svg" alt="logo">      
+    </div>
+  </div>
+
+  <h3 class="reviewsCardName">Виктория Васильевна</h3>
+
+  <div class="actionTextWrap reviewsCardTextWrap">
+    <div class="actionText reviewsCardText">Компания "Авто Выбор" предлагает выгодные кредиты на покупку автомобилей.
+     </div>
+  </div>
+</article>
+            </div>
+
+            <div class="swiper-slide">
+              <article class="reviewsCard">
+  <div class="reviewsCardHead">
+    <time class="reviewsCardDate" datetime="2026-11-20">20.11.2026</time>
+    <div class="reviewsCardSource">
+      <img class="reviewsCardSourceIcon" src="img/admin/reviews/2gis-logo.svg" alt="logo">
+    </div>
+  </div>
+
+  <h3 class="reviewsCardName">Иван Иванов</h3>
+
+  <div class="actionTextWrap reviewsCardTextWrap">
+    <div class="actionText reviewsCardText">Компания "Авто Выбор" предлагает выгодные кредиты на покупку автомобилей.
+      Сотрудничество с ними с 2022 года оставляет только положительные впечатления. Профессионализм и компетентность
+      сотрудников на высшем уровне, а процесс оформления кредита проходит быстро и удобно. Гибкие условия и
+      индивидуальный подход позволяют подобрать оптимальный вариант для каждого клиента. Руководство компании всегда
+      готово помочь и оперативно решает любые вопросы. Работать с "Авто Выбор" комфортно и надежно.</div>
+    <button class="button button--link loadMoreText reviewsCardMore" type="button" aria-expanded="false"
+      data-text-open="Свернуть">
+      <span class="button__label">Читать целиком</span>
+      <span class="button__round">
+        <svg class="icon icon--15 stroke-green" style="stroke-width: 1.5px;">
+          <use href="img/icons/icons.svg#btn-round-arrow"></use>
+        </svg>
+      </span>
+    </button>
+  </div>
+</article>
+            </div>
+            <div class="swiper-slide">
+              <article class="reviewsCard">
+  <div class="reviewsCardHead">
+    <time class="reviewsCardDate" datetime="2026-11-20">20.11.2026</time>
+    <div class="reviewsCardSource">
+      <img class="reviewsCardSourceIcon" src="img/admin/reviews/2gis-logo.svg" alt="logo">
+    </div>
+  </div>
+
+  <h3 class="reviewsCardName">Иван Иванов</h3>
+
+  <div class="actionTextWrap reviewsCardTextWrap">
+    <div class="actionText reviewsCardText">Компания "Авто Выбор" предлагает выгодные кредиты на покупку автомобилей.
+      Сотрудничество с ними с 2022 года оставляет только положительные впечатления. Профессионализм и компетентность
+      сотрудников на высшем уровне, а процесс оформления кредита проходит быстро и удобно. Гибкие условия и
+      индивидуальный подход позволяют подобрать оптимальный вариант для каждого клиента. Руководство компании всегда
+      готово помочь и оперативно решает любые вопросы. Работать с "Авто Выбор" комфортно и надежно.</div>
+    <button class="button button--link loadMoreText reviewsCardMore" type="button" aria-expanded="false"
+      data-text-open="Свернуть">
+      <span class="button__label">Читать целиком</span>
+      <span class="button__round">
+        <svg class="icon icon--15 stroke-green" style="stroke-width: 1.5px;">
+          <use href="img/icons/icons.svg#btn-round-arrow"></use>
+        </svg>
+      </span>
+    </button>
+  </div>
+</article>
+            </div>
+
+            <div class="swiper-slide">
+              <article class="reviewsCard">
+  <div class="reviewsCardHead">
+    <time class="reviewsCardDate" datetime="2026-11-20">20.11.2026</time>
+    <div class="reviewsCardSource">
+      <img class="reviewsCardSourceIcon" src="img/admin/reviews/2gis-logo.svg" alt="logo">      
+    </div>
+  </div>
+
+  <h3 class="reviewsCardName">Виктория Васильевна</h3>
+
+  <div class="actionTextWrap reviewsCardTextWrap">
+    <div class="actionText reviewsCardText">Компания "Авто Выбор" предлагает выгодные кредиты на покупку автомобилей.
+     </div>
+  </div>
+</article>
+            </div>
+
+            <div class="swiper-slide">
+              <article class="reviewsCard">
+  <div class="reviewsCardHead">
+    <time class="reviewsCardDate" datetime="2026-11-20">20.11.2026</time>
+    <div class="reviewsCardSource">
+      <img class="reviewsCardSourceIcon" src="img/admin/reviews/2gis-logo.svg" alt="logo">
+    </div>
+  </div>
+
+  <h3 class="reviewsCardName">Иван Иванов</h3>
+
+  <div class="actionTextWrap reviewsCardTextWrap">
+    <div class="actionText reviewsCardText">Компания "Авто Выбор" предлагает выгодные кредиты на покупку автомобилей.
+      Сотрудничество с ними с 2022 года оставляет только положительные впечатления. Профессионализм и компетентность
+      сотрудников на высшем уровне, а процесс оформления кредита проходит быстро и удобно. Гибкие условия и
+      индивидуальный подход позволяют подобрать оптимальный вариант для каждого клиента. Руководство компании всегда
+      готово помочь и оперативно решает любые вопросы. Работать с "Авто Выбор" комфортно и надежно.</div>
+    <button class="button button--link loadMoreText reviewsCardMore" type="button" aria-expanded="false"
+      data-text-open="Свернуть">
+      <span class="button__label">Читать целиком</span>
+      <span class="button__round">
+        <svg class="icon icon--15 stroke-green" style="stroke-width: 1.5px;">
+          <use href="img/icons/icons.svg#btn-round-arrow"></use>
+        </svg>
+      </span>
+    </button>
+  </div>
+</article>
+            </div>
+            <div class="swiper-slide stocksSlide sliderAllSlide">
+              <a href="#" class="sliderAllCard">
+                <span class="sliderAllLabel">Все отзывы клиентов</span>
+                <span class="sliderAllRound">
+                  <svg class="icon icon--15" style="stroke-width: 1.5px;">
+                    <use href="img/icons/icons.svg#btn-round-arrow"></use>
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <button class="button button--round slideNavPrev slideNav" type="button" aria-label="Предыдущий отзыв">
+          <svg class="icon icon--15 stroke-green" style="stroke-width: 1.5px; transform: rotate(180deg);">
+            <use href="img/icons/icons.svg#btn-round-arrow"></use>
+          </svg>
+        </button>
+        <button class="button button--round slideNavNext slideNav" type="button" aria-label="Следующий отзыв">
+          <svg class="icon icon--15 stroke-green" style="stroke-width: 1.5px;">
+            <use href="img/icons/icons.svg#btn-round-arrow"></use>
+          </svg>
+        </button>
+
+      </div>
+
+      <a class="button button--primary d-flex d-xl-none mt-40 w-sm-100" href="#">
+        <span class="button__icon">
+          <svg class="icon icon--20" width="20" height="20" aria-hidden="true">
+            <use xlink:href="img/icons/icons.svg#message-rect"></use>
+          </svg>
+        </span>
+        <span class="button__label">Оставить отзыв</span>
+      </a>
+    </div>
+  </div>
+</section>
+			<!-- Info -->
+<section class="info sect pt-0">
+	<div class="container">
+		<div class="infoCard">
+			<div class="infoContent">
+				<h2 class="infoTitle">
+					Нужна дополнительная<br>
+					<span>информация?</span>
+				</h2>
+				<p class="infoText">Оставьте заявку и мы свяжемся с вами в ближайшее время!</p>
+				<div class="infoButtons">
+					<a class="button button--primary" href="#">
+						<span class="button__icon">
+							<svg class="icon icon--20">
+								<use xlink:href="img/icons/icons.svg#message"></use>
+							</svg>
+						</span>
+						<span class="button__label">Оставить заявку</span>
+					</a>
+					<a class="button button--secondary" href="tel:+73952438169">
+						<span class="button__icon">
+							<svg class="icon icon--15">
+								<use xlink:href="img/icons/icons.svg#phone"></use>
+							</svg>
+						</span>
+						<span class="button__label fw-semibold">+7 (3952) 43-81-69</span>
+					</a>
+				</div>
+			</div>
+			<div class="infoMedia">
+				<img class="d-none d-lg-block" src="img/admin/info/image-1.jpg" alt="Сотрудник «Энигма» на связи">
+				<img class="d-block d-lg-none" src="img/admin/info/image-1-sm.jpg" alt="Сотрудник «Энигма» на связи">
+			</div>
+		</div>
+	</div>
+</section>
+			<section class="faq pt-0">
+  <div class="container">
+    <div class="faqCard">
+      <div class="faqInner">
+        <div class="d-flex gap-3 mb-4 pb-3 mb-lg-5 pb-lg-0 align-items-end justify-content-between">
+          <div class="sectHead faqHead">
+            <h2>Часто задаваемые<span> вопросы</span></h2>
+          </div>
+          <a href="#" class="button button--primary faqBtn d-none d-lg-flex">
+            <span class="button__icon">
+              <svg class="icon icon--20" aria-hidden="true">
+                <use xlink:href="img/icons/icons.svg#message-rect"></use>
+              </svg>
+            </span>
+            <span class="button__label">Задать вопрос</span>
+          </a>
+        </div>
+
+        <div class="ms-lg-auto">
+
+        </div>
+        <div class="w-100">
+          <div class="accordion faqAccordion" id="faqAccordion">
+            <div class="accordion-item faqItem">
+              <h2 class="accordion-header faqItemHead">
+                <button class="accordion-button faqItemBtn" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#faqItem1" aria-expanded="true" aria-controls="faqItem1">
+                  <span class="faqItemTitle">Как убрать морщины?</span>
+                  <span class="faqItemIcon">
+                    <svg class="icon icon--20 faqIconPlus" aria-hidden="true">
+                      <use xlink:href="img/icons/icons.svg#plus"></use>
+                    </svg>
+                    <svg class="icon icon--20 faqIconMinus" aria-hidden="true">
+                      <use xlink:href="img/icons/icons.svg#minus"></use>
+                    </svg>
+                  </span>
+                </button>
+              </h2>
+              <div id="faqItem1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                <div class="accordion-body faqItemBody content">
+                  <p>Морщины могут появляться и становиться глубже по разным причинам: из-за активной мимики, снижения
+                    упругости кожи, изменения положения мягких тканей или особенностей анатомии. Поэтому и подход к их
+                    коррекции будет различаться в зависимости от зоны и характера изменений. Врач –
+                    дерматолог-косметолог, трихолог Елена Валерьевна Бриль рассказывает, какие механизмы лежат в основе
+                    разных типов морщин, какие методы врач может использовать для их коррекции и почему сначала важно
+                    определить причину, а уже потом выбирать процедуру.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item faqItem">
+              <h2 class="accordion-header faqItemHead">
+                <button class="accordion-button faqItemBtn collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#faqItem2" aria-expanded="false" aria-controls="faqItem2">
+                  <span class="faqItemTitle">Сколько сеансов потребуется?</span>
+                  <span class="faqItemIcon">
+                    <svg class="icon icon--20 faqIconPlus" aria-hidden="true">
+                      <use xlink:href="img/icons/icons.svg#plus"></use>
+                    </svg>
+                    <svg class="icon icon--20 faqIconMinus" aria-hidden="true">
+                      <use xlink:href="img/icons/icons.svg#minus"></use>
+                    </svg>
+                  </span>
+                </button>
+              </h2>
+              <div id="faqItem2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body faqItemBody content">
+                  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore
+                    et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+                    aliquip ex ea commodo consequat.</p>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item faqItem">
+              <h2 class="accordion-header faqItemHead">
+                <button class="accordion-button faqItemBtn collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#faqItem3" aria-expanded="false" aria-controls="faqItem3">
+                  <span class="faqItemTitle">Есть ли противопоказания?</span>
+                  <span class="faqItemIcon">
+                    <svg class="icon icon--20 faqIconPlus" aria-hidden="true">
+                      <use xlink:href="img/icons/icons.svg#plus"></use>
+                    </svg>
+                    <svg class="icon icon--20 faqIconMinus" aria-hidden="true">
+                      <use xlink:href="img/icons/icons.svg#minus"></use>
+                    </svg>
+                  </span>
+                </button>
+              </h2>
+              <div id="faqItem3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body faqItemBody content">
+                  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in
+                    voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+                    proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item faqItem">
+              <h2 class="accordion-header faqItemHead">
+                <button class="accordion-button faqItemBtn collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#faqItem4" aria-expanded="false" aria-controls="faqItem4">
+                  <span class="faqItemTitle">Как долго сохраняется результат?</span>
+                  <span class="faqItemIcon">
+                    <svg class="icon icon--20 faqIconPlus" aria-hidden="true">
+                      <use xlink:href="img/icons/icons.svg#plus"></use>
+                    </svg>
+                    <svg class="icon icon--20 faqIconMinus" aria-hidden="true">
+                      <use xlink:href="img/icons/icons.svg#minus"></use>
+                    </svg>
+                  </span>
+                </button>
+              </h2>
+              <div id="faqItem4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body faqItemBody content">
+                  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque habitant morbi tristique
+                    senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae,
+                    ultricies eget, tempor sit amet, ante.</p>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item faqItem">
+              <h2 class="accordion-header faqItemHead">
+                <button class="accordion-button faqItemBtn collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#faqItem5" aria-expanded="false" aria-controls="faqItem5">
+                  <span class="faqItemTitle">Нужна ли подготовка перед процедурой?</span>
+                  <span class="faqItemIcon">
+                    <svg class="icon icon--20 faqIconPlus" aria-hidden="true">
+                      <use xlink:href="img/icons/icons.svg#plus"></use>
+                    </svg>
+                    <svg class="icon icon--20 faqIconMinus" aria-hidden="true">
+                      <use xlink:href="img/icons/icons.svg#minus"></use>
+                    </svg>
+                  </span>
+                </button>
+              </h2>
+              <div id="faqItem5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body faqItemBody content">
+                  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec porta, arcu non euismod tincidunt,
+                    sapien arcu sagittis turpis, at bibendum enim neque at lorem. Integer euismod, justo vel pharetra
+                    dictum, nunc enim tincidunt erat, a mattis justo ligula sed purus.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a href="#" class="button button--primary faqBtn d-flex d-lg-none mt-40">
+          <span class="button__icon">
+            <svg class="icon icon--20" aria-hidden="true">
+              <use xlink:href="img/icons/icons.svg#message-rect"></use>
+            </svg>
+          </span>
+          <span class="button__label">Задать вопрос</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+			<section class="seo pt-0">
+  <div class="container">
+    <div class="sectHead">
+      <h2>CEO-заголовок</h2>
+    </div>
+    <div class="actionTextWrap">
+      <div class="actionText">
+        <div class="content fz-lg-14">
+          <p>"Энигма" - это косметологическая клиника, в которой представлены различные аппаратные и инъекционные
+            процедуры для здоровья и молодости кожи. Специалисты клиники, учитывая Ваши пожелания и индивидуальные
+            особенности организма, помогут подобрать эффективную методику для устранения недостатков кожи и тела.
+            Команда из врачей, медицинских сестер и массажистов вернут здоровье Вашей коже и помогут стать ещё
+            привлекательней!</p>
+          <p>"Энигма" - это косметологическая клиника, в которой представлены различные аппаратные и инъекционные
+            процедуры для здоровья и молодости кожи. Специалисты клиники, учитывая Ваши пожелания и индивидуальные
+            особенности организма, помогут подобрать эффективную методику для устранения недостатков кожи и тела.
+            Команда из врачей, медицинских сестер и массажистов вернут здоровье Вашей коже и помогут стать ещё
+            привлекательней!</p>
+          <p>"Энигма" - это косметологическая клиника, в которой представлены различные аппаратные и инъекционные
+            процедуры для здоровья и молодости кожи. Специалисты клиники, учитывая Ваши пожелания и индивидуальные
+            особенности организма, помогут подобрать эффективную методику для устранения недостатков кожи и тела.
+            Команда из врачей, медицинских сестер и массажистов вернут здоровье Вашей коже и помогут стать ещё
+            привлекательней!</p>
+          <p>"Энигма" - это косметологическая клиника, в которой представлены различные аппаратные и инъекционные
+            процедуры для здоровья и молодости кожи. Специалисты клиники, учитывая Ваши пожелания и индивидуальные
+            особенности организма, помогут подобрать эффективную методику для устранения недостатков кожи и тела.
+            Команда из врачей, медицинских сестер и массажистов вернут здоровье Вашей коже и помогут стать ещё
+            привлекательней!</p>
+          <p>"Энигма" - это косметологическая клиника, в которой представлены различные аппаратные и инъекционные
+            процедуры для здоровья и молодости кожи. Специалисты клиники, учитывая Ваши пожелания и индивидуальные
+            особенности организма, помогут подобрать эффективную методику для устранения недостатков кожи и тела.
+            Команда из врачей, медицинских сестер и массажистов вернут здоровье Вашей коже и помогут стать ещё
+            привлекательней!</p>
+        </div>
+      </div>
+      <button type="button" class="button button--link loadMoreText" aria-expanded="false">
+        <span class="button__label">Читать полностью</span>
+        <span class="button__round button__round--white">
+          <svg class="icon icon--20">
+            <use xlink:href="img/icons/icons.svg#more-icon"></use>
+          </svg>
+        </span>
+      </button>
+    </div>
+  </div>
+</section>
+		</main>
+		<!-- Footer -->
+<footer class="footer" id="footer">
+  <div class="container">
+
+    <!-- Верхняя часть -->
+    <div class="footer__top">
+      <div class="row">
+
+        <!-- Меню -->
+        <div class="col-12 col-lg-3 mb-5 mb-lg-0">
+          <nav class="footer__nav" aria-label="Навигация в подвале">
+            <a class="footer__nav-link" href="#">Направления</a>
+            <a class="footer__nav-link" href="#">Цены</a>
+            <a class="footer__nav-link" href="#">Специалисты</a>
+            <a class="footer__nav-link" href="#">О клинике</a>
+            <a class="footer__nav-link" href="#">Отзывы</a>
+            <a class="footer__nav-link" href="#">Акции</a>
+            <a class="footer__nav-link" href="#">Новости и публикации</a>
+          </nav>
+        </div>
+
+        <!-- Контакты -->
+        <div class="col-12 col-lg-4">
+          <div class="footer__contacts">
+            <div class="footer__title">Свяжитесь с нами:</div>
+            <div class="footer__contacts-list">
+              <a class="footer__contact footer__contact--phone" href="tel:+73952438169">
+                <span class="footer__contact-icon">
+                  <svg class="icon icon--15">
+                    <use href="img/icons/icons.svg#phone"></use>
+                  </svg>
+                </span>
+                <span>+7 (3952) 43-81-69</span>
+              </a>
+              <a class="footer__contact footer__contact--link" href="mailto:info@enigmaclinic.ru">
+                <span class="footer__contact-icon">
+                  <i class="fa-solid fa-envelope"></i>
+                </span>
+                <span>info@enigmaclinic.ru</span>
+              </a>
+              <div class="footer__contact">
+                <span class="footer__contact-icon">
+                  <svg class="icon icon--20">
+                    <use href="img/icons/icons.svg#place"></use>
+                  </svg>
+                </span>
+                <span>г. Иркутск, ул. Александра Невского, 15/2</span>
+              </div>
+              <div class="footer__contact">
+                <span class="footer__contact-icon">
+                  <svg class="icon icon--20">
+                    <use href="img/icons/icons.svg#time"></use>
+                  </svg>
+                </span>
+                <span>Режим работы: ежедневно, с 8:00 до 20:00</span>
+              </div>
+            </div>
+            <div class="footer__actions">
+              <button class="button button--primary footer__callback" type="button">
+                <svg class="icon icon--20 button__icon">
+                  <use href="img/icons/icons.svg#message"></use>
+                </svg>
+                <span>Написать нам</span>
+              </button>
+              <!-- Соцсети (мобильная версия) -->
+              <div class="footer__socials footer__socials--mobile d-flex d-lg-none gap-2">
+                <a class="button button--round button--sm button--grey" href="#" aria-label="ВКонтакте">
+                  <svg class="icon icon--20">
+                    <use href="img/icons/icons.svg#vk"></use>
+                  </svg>
+                </a>
+                <a class="button button--round button--sm button--grey" href="#" aria-label="MAX">
+                  <svg class="icon icon--20">
+                    <use href="img/icons/icons.svg#max"></use>
+                  </svg>
+                </a>
+                <a class="button button--round button--sm button--grey" href="#" aria-label="Telegram">
+                  <svg class="icon icon--20">
+                    <use href="img/icons/icons.svg#tg"></use>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Соцсети и юридическая информация -->
+        <div class="col-12 col-lg-5">
+          <div class="footer__info">
+            <div class="footer__socials gap-2 footer__socials--desktop d-none d-lg-flex">
+              <a class="button button--round button--sm button--grey" href="#" aria-label="ВКонтакте">
+                <svg class="icon icon--20">
+                  <use href="img/icons/icons.svg#vk"></use>
+                </svg>
+              </a>
+              <a class="button button--round button--sm button--grey" href="#" aria-label="MAX">
+                <svg class="icon icon--20">
+                  <use href="img/icons/icons.svg#max"></use>
+                </svg>
+              </a>
+              <a class="button button--round button--sm button--grey" href="#" aria-label="Telegram">
+                <svg class="icon icon--20">
+                  <use href="img/icons/icons.svg#tg"></use>
+                </svg>
+              </a>
+            </div>
+            <p class="footer__legal">
+              Вся информация на сайте enigmaclinic.ru носит справочный характер и не является публичной офертой.
+              Уточняйте подробности по каждой конкретной косметологической услуге у сотрудников клиники. ООО "Энигма"
+              ИНН:3811463090 / ОГРН:1193850018339
+            </p>
+            <a class="footer__license" href="#">Лицензия № ЛО-38-01-003792</a>
+            <p class="footer__note">
+              *Корпорация Meta (владеющая Facebook, Instagram и WhatsApp) признана в России экстремистской организацией.
+              Её деятельность официально запрещена на территории страны.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Нижняя строка -->
+    <div class="footer__bottom">
+      <div class="footer__copyright">© ООО "Энигма", 2026 г.</div>
+      <div class="footer__docs">
+        <a class="footer__doc" href="#">Соглашение на обработку персональных данных</a>
+        <a class="footer__doc" href="#">Политика обработки персональных данных</a>
+      </div>
+      <div class="footer__dev">
+        <i class="fa-solid fa-gears footer__dev-icon"></i>
+        <span>Разработка сайта - <a href="#">Вангер.рф</a></span>
+      </div>
+    </div>
+
+  </div>
+</footer>
+		<!-- modal -->
+<!-- order -->
+<div class="modal" id="modalOrder">
+
+  <div class="modalHead">
+    <h2 class="h2">Оставьте заявку</h2>
+    <button data-fancybox-close class="f-button is-close-btn" title="Close"><svg xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24" tabindex="-1">
+        <path d="M20 20L4 4m16 0L4 20"></path>
+      </svg>
+    </button>
+  </div>
+
+  <div class="modalContent">
+    <p class="modalDescr">
+      Оставьте заявку на бесплатную консультацию и наши специалисты ответят на все Ваши вопросы
+    </p>
+    <div class="modalForm">
+      <div class="inputW">
+        <input type="text" class="formInput" placeholder="Как вас зовут?">
+      </div>
+      <div class="inputW">
+        <input type="tel" class="formInput" placeholder="+7 (___) ___-__-__" inputmode="text">
+      </div>
+      <button class="button button--blue formBtn">
+        Отправить заявку
+      </button>
+      <div class="agreement">
+        <p>
+          Нажимая кнопку выше, вы даёте согласие на обработку своих персональных данных.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- modalEq_1 -->
+<div class="modal modalEq" id="modalEq_1">
+
+  <div class="modalContent">
+    <div class="d-flex gap-2 justify-content-between mb-4 pb-0 pb-lg-3 modalEqHead">
+      <div class="d-flex flex-column gap-2">
+        <div class="text-aqua fw-medium">
+          Vivace (Виваче)
+        </div>
+        <h3>
+          Микроигольчатый RF-лифтинг
+        </h3>
+      </div>
+      <button data-fancybox-close class="f-button is-close-btn" title="Close"><svg xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24" tabindex="-1">
+          <path d="M20 20L4 4m16 0L4 20"></path>
+        </svg>
+      </button>
+    </div>
+
+    <div class="equipModalGrid">
+      <img src="img/admin/equip/image-1.jpg" alt="image" class="equipModalImg">
+      <div class="d-flex flex-column gap-3 gap-lg-4 fz-lg-14">
+        <div class="d-flex flex-column">
+          <div class="text-aqua mb-1">
+            Технология:
+          </div>
+          <div class="text-grey">
+            Аппарат сочетает микронидлинг и радиочастотное (RF) воздействие. Изолированные иглы с позолоченным покрытием
+            прокалывают кожу на заданную глубину и отдают RF-энергию только кончиком — в целевой слой дермы, не
+            перегревая поверхность. Роботизированный мотор обеспечивает быстрое и равномерное введение игл. Двойной
+            стимул (микротравма + прогрев) запускает выработку нового коллагена и эластина.
+          </div>
+        </div>
+        <div class="d-flex flex-column">
+          <div class="text-aqua mb-1">
+            Показания:
+          </div>
+          <div class="text-grey">
+            Снижение тонуса и упругости кожи, нечёткий овал лица, мелкие и средние морщины, расширенные поры, неровный
+            рельеф, постакне и рубцы, растяжки, дряблость кожи шеи, декольте и тела.
+          </div>
+        </div>
+        <div class="d-flex flex-column">
+          <div class="text-aqua mb-1">
+            Зоны:
+          </div>
+          <div class="text-grey">
+            Лицо, шея, декольте, тело (живот, руки, бёдра и др.).
+          </div>
+        </div>
+        <div class="d-flex flex-column">
+          <div class="text-aqua mb-1">
+            Ощущения и восстановление:
+          </div>
+          <div class="text-grey">
+            Процедура проводится с аппликационной анестезией. После — покраснение и небольшая отёчность 1–3 дня,
+            возможны точечные следы от игл.
+          </div>
+        </div>
+        <div class="d-flex flex-column">
+          <div class="text-aqua mb-1">
+            Курс и результат:
+          </div>
+          <div class="text-grey">
+            Обычно 3 процедуры с интервалом около 4 недель; первые изменения заметны сразу, итоговый результат
+            формируется в течение 2–3 месяцев.
+          </div>
+        </div>
+        <div class="d-flex flex-column">
+          <div class="text-aqua mb-1">
+            Основные противопоказания:
+          </div>
+          <div class="text-grey">
+            Беременность и лактация, онкологические заболевания, кардиостимулятор и металлические импланты в зоне
+            воздействия, воспаления и инфекции кожи в зоне процедуры, нарушения свёртываемости крови, склонность к
+            келоидным рубцам, декомпенсированный сахарный диабет.
+          </div>
+        </div>
+        <div class="d-flex flex-column">
+          <div class="text-aqua mb-1">
+            Производитель:
+          </div>
+          <div class="text-grey">
+            США.
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+  </div>
+</div>
+
+<!-- modalEq_2 -->
+<div class="modal modalEq" id="modalEq_2">
+
+  <div class="modalContent">
+    <div class="d-flex gap-2 justify-content-between mb-4 pb-0 pb-lg-3 modalEqHead">
+      <div class="d-flex flex-column gap-2">
+        <div class="text-aqua fw-medium">
+         Oligio (Олиджио)
+        </div>
+        <h3>
+          Монополярный RF-термолифтинг
+        </h3>
+      </div>
+      <button data-fancybox-close class="f-button is-close-btn" title="Close"><svg xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24" tabindex="-1">
+          <path d="M20 20L4 4m16 0L4 20"></path>
+        </svg>
+      </button>
+    </div>
+
+    <div class="equipModalGrid">
+      <img src="img/admin/obor/image-2.jpg" alt="image" class="equipModalImg">
+      <div class="d-flex flex-column gap-3 gap-lg-4 fz-lg-14">
+        <div class="d-flex flex-column">
+          <div class="text-aqua mb-1">
+            Технология:
+          </div>
+          <div class="text-grey">
+            Аппарат сочетает микронидлинг и радиочастотное (RF) воздействие. Изолированные иглы с позолоченным покрытием
+            прокалывают кожу на заданную глубину и отдают RF-энергию только кончиком — в целевой слой дермы, не
+            перегревая поверхность. Роботизированный мотор обеспечивает быстрое и равномерное введение игл. Двойной
+            стимул (микротравма + прогрев) запускает выработку нового коллагена и эластина.
+          </div>
+        </div>
+        <div class="d-flex flex-column">
+          <div class="text-aqua mb-1">
+            Показания:
+          </div>
+          <div class="text-grey">
+            Снижение тонуса и упругости кожи, нечёткий овал лица, мелкие и средние морщины, расширенные поры, неровный
+            рельеф, постакне и рубцы, растяжки, дряблость кожи шеи, декольте и тела.
+          </div>
+        </div>
+        <div class="d-flex flex-column">
+          <div class="text-aqua mb-1">
+            Зоны:
+          </div>
+          <div class="text-grey">
+            Лицо, шея, декольте, тело (живот, руки, бёдра и др.).
+          </div>
+        </div>
+        <div class="d-flex flex-column">
+          <div class="text-aqua mb-1">
+            Ощущения и восстановление:
+          </div>
+          <div class="text-grey">
+            Процедура проводится с аппликационной анестезией. После — покраснение и небольшая отёчность 1–3 дня,
+            возможны точечные следы от игл.
+          </div>
+        </div>
+        <div class="d-flex flex-column">
+          <div class="text-aqua mb-1">
+            Курс и результат:
+          </div>
+          <div class="text-grey">
+            Обычно 3 процедуры с интервалом около 4 недель; первые изменения заметны сразу, итоговый результат
+            формируется в течение 2–3 месяцев.
+          </div>
+        </div>
+        <div class="d-flex flex-column">
+          <div class="text-aqua mb-1">
+            Основные противопоказания:
+          </div>
+          <div class="text-grey">
+            Беременность и лактация, онкологические заболевания, кардиостимулятор и металлические импланты в зоне
+            воздействия, воспаления и инфекции кожи в зоне процедуры, нарушения свёртываемости крови, склонность к
+            келоидным рубцам, декомпенсированный сахарный диабет.
+          </div>
+        </div>
+        <div class="d-flex flex-column">
+          <div class="text-aqua mb-1">
+            Производитель:
+          </div>
+          <div class="text-grey">
+            США.
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+	</div>
+
+	<script src="js/app.min.js"></script>
+
+
+
+</body>
+
+</html>

@@ -68,6 +68,36 @@ newsSlidersSidebar.forEach((slider) => {
 	});
 });
 
+// Слайдер направлений
+const catsSlider = document.querySelectorAll('.cats-slider');
+
+catsSlider.forEach((slider) => {
+	const wrap = slider.closest('.swiperW');
+
+	new Swiper(slider, {
+		slidesPerView: 3,
+		spaceBetween: 20,
+		watchOverflow: false,
+		navigation: {
+			prevEl: wrap.querySelector('.slideNavPrev'),
+			nextEl: wrap.querySelector('.slideNavNext'),
+		},
+		breakpoints: {
+			320: {
+				slidesPerView: 'auto',
+				spaceBetween: 16,
+			},
+			992: {
+				slidesPerView: 2,
+			},
+			1200: {
+				slidesPerView: 3,
+				spaceBetween: 20,
+			},
+		},
+	});
+});
+
 
 // Слайдер акций
 const stocksSliders = document.querySelectorAll('.stocksSlider');
@@ -371,5 +401,68 @@ servNavAccordions.forEach((acc) => {
 		if (btn && btn.classList.contains('collapsed')) {
 			btn.click();
 		}
+	});
+});
+
+// Сортировка таблицы цен
+const priceTables = document.querySelectorAll('.priceTable');
+
+priceTables.forEach((table) => {
+	const body = table.querySelector('.priceTableBody');
+	const buttons = table.querySelectorAll('.action-sort');
+
+	if (!body || !buttons.length) return;
+
+	// Значение для сортировки: строка (name) или число (price), либо null
+	const getValue = (row, type) => {
+		if (type === 'price') {
+			const num = parseFloat(String(row.dataset.price ?? '').replace(/\s+/g, '').replace(',', '.'));
+
+			return Number.isNaN(num) ? null : num;
+		}
+
+		const name = row.dataset.name || row.children[0]?.textContent || '';
+
+		return name.trim().toLowerCase();
+	};
+
+	const sortTable = (type, dir) => {
+		const rows = Array.from(body.querySelectorAll('.priceTableRow'));
+
+		rows.sort((a, b) => {
+			const av = getValue(a, type);
+			const bv = getValue(b, type);
+
+			// Строки без значения (например, «Уточняется») — всегда в конце
+			if (av === null && bv === null) return 0;
+			if (av === null) return 1;
+			if (bv === null) return -1;
+
+			if (typeof av === 'string') {
+				return dir === 'asc' ? av.localeCompare(bv, 'ru') : bv.localeCompare(av, 'ru');
+			}
+
+			return dir === 'asc' ? av - bv : bv - av;
+		});
+
+		rows.forEach((row) => body.appendChild(row));
+	};
+
+	buttons.forEach((btn) => {
+		btn.addEventListener('click', () => {
+			const type = btn.dataset.sort;
+			// Повторный клик по активной кнопке меняет направление
+			const dir = btn.classList.contains('active') && btn.dataset.dir !== 'desc' ? 'desc' : 'asc';
+
+			buttons.forEach((b) => {
+				b.classList.remove('active');
+				delete b.dataset.dir;
+			});
+
+			btn.classList.add('active');
+			btn.dataset.dir = dir;
+
+			sortTable(type, dir);
+		});
 	});
 });
