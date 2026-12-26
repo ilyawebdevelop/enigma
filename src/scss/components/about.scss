@@ -91,7 +91,8 @@
     border-radius: 24px;
     overflow: hidden;
     background-color: var(--light10);
-    @media(max-width: 1199px){
+
+    @media(max-width: 1199px) {
       height: fit-content;
     }
 
@@ -104,7 +105,8 @@
       top: 0;
       background: linear-gradient(124.63deg, #efefef 3.98%, rgba(255, 255, 255, 0) 19.84%);
       z-index: 1;
-      @media(max-width: 991px){
+
+      @media(max-width: 991px) {
         display: none;
       }
     }
@@ -116,7 +118,8 @@
       height: 100%;
       object-fit: cover;
       transition: transform .4s linear;
-      @media(max-width: 575px){
+
+      @media(max-width: 575px) {
         border: 2px solid var(--aquamarine);
 
       }
@@ -127,7 +130,8 @@
       line-height: 140%;
       font-weight: 500;
       color: var(--aquamarine);
-      @media(max-width: 1400px){
+
+      @media(max-width: 1400px) {
         font-size: 18px;
       }
     }
@@ -210,10 +214,127 @@
   left: 34px;
   right: 20px;
   bottom: 20px;
-  @media(max-width: 1400px){
+
+  @media(max-width: 1400px) {
     left: 20px;
   }
+
+  @media(max-width: 991px) {
+    position: unset !important;
+  }
+}
+
+.aboutIntroImg {
+  position: relative;
+  display: flex;
+
+  @media(max-width: 575px) {
+    margin-left: -15px;
+    margin-right: -15px;
+  }
+
+  &:hover {
+    opacity: .85;
+  }
+
+  &>img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 40px;
+
+    @media(max-width: 575px) {
+      height: auto;
+    }
+  }
+
+  .play-icon {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 0;
+    right: 0;
+    margin: auto;
+    z-index: 1;
+    width: fit-content;
+
+    img {
+      width: 96px;
+
+      @media(max-width: 991px) {
+        width: 65px;
+      }
+    }
+  }
+}
+
+.aboutIntroContent {
+  padding-top: 60px;
+
+  @media(max-width: 991px) {
+    padding-top: 0;
+  }
+}
+
+.aboutIntroDoctorImg {
+  border-radius: 40px;
+  height: 415px;
+  min-height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border: 1px solid var(--white);
+
+  @media(max-width: 991px) {
+    height: 600px;
+  }
+  @media(max-width: 575px){
+   height: auto; 
+  }
+}
+
+.aboutIntroQuote {
+  padding: 55px 90px 45px 150px;
+  min-height: 100%;
+  position: relative;
+
+  @media(max-width: 1199px) {
+    padding: 40px 50px 40px 80px;
+  }
   @media(max-width: 991px){
-    position: unset!important;
+    padding: 36px 28px 36px 80px;
+  }
+
+  &::before {
+    content: '“';
+    font-weight: 300;
+    font-size: 160px;
+    line-height: 100%;
+    letter-spacing: 0.01em;
+    display: block;
+    pointer-events: none;
+    position: absolute;
+    color: var(--aquamarine);
+    left: 45px;
+    top: 40px;
+
+    @media(max-width: 1199px) {
+      font-size: 120px;
+      line-height: 100%;
+      left: 20px;
+      top: 25px;
+    }
+    @media(max-width: 991px){
+      top: 19px;
+      left: 18px;
+    }
+  }
+
+  .text-lg {
+    line-height: 180%;
+    &.lh-lg-150{
+      @media(max-width: 991px){
+        line-height: 150%;
+      }
+    }
   }
 }

@@ -14503,7 +14503,7 @@ h6,
 @media (max-width: 1500px) {
   h1,
 .h1 {
-    font-size: 42px;
+    font-size: 52px;
     line-height: normal;
   }
   h2,
@@ -14560,7 +14560,7 @@ h6,
 @media (max-width: 991px) {
   .text-lg.fz-lg-16 {
     font-size: 16px;
-    line-height: normal;
+    line-height: 150%;
   }
 }
 
@@ -14755,18 +14755,18 @@ h6,
 }
 
 .pt-40 {
-  padding-top: 40px;
+  padding-top: 40px !important;
 }
 
 @media (max-width: 991px) {
   .pt-lg-30 {
-    padding-top: 30px;
+    padding-top: 30px !important;
   }
 }
 
 @media (max-width: 1199px) {
   .pt-xl-30 {
-    padding-top: 30px;
+    padding-top: 30px !important;
   }
 }
 
@@ -14814,6 +14814,15 @@ h6,
 @media (max-width: 575px) {
   .p-36-40 {
     padding: 40px;
+  }
+}
+
+.rounded-24 {
+  border-radius: 24px;
+}
+@media (max-width: 991px) {
+  .rounded-24.rounded-lg-20 {
+    border-radius: 20px;
   }
 }
 
@@ -14905,6 +14914,10 @@ h6,
   .pt-lg-0px {
     padding-top: 0 !important;
   }
+}
+
+.lh-180 {
+  line-height: 180%;
 }
 
 .button {
@@ -18302,6 +18315,128 @@ body.mobile-menu-open {
   }
 }
 
+.aboutIntroImg {
+  position: relative;
+  display: flex;
+}
+@media (max-width: 575px) {
+  .aboutIntroImg {
+    margin-left: -15px;
+    margin-right: -15px;
+  }
+}
+.aboutIntroImg:hover {
+  opacity: 0.85;
+}
+.aboutIntroImg > img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 40px;
+}
+@media (max-width: 575px) {
+  .aboutIntroImg > img {
+    height: auto;
+  }
+}
+.aboutIntroImg .play-icon {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 0;
+  right: 0;
+  margin: auto;
+  z-index: 1;
+  width: fit-content;
+}
+.aboutIntroImg .play-icon img {
+  width: 96px;
+}
+@media (max-width: 991px) {
+  .aboutIntroImg .play-icon img {
+    width: 65px;
+  }
+}
+
+.aboutIntroContent {
+  padding-top: 60px;
+}
+@media (max-width: 991px) {
+  .aboutIntroContent {
+    padding-top: 0;
+  }
+}
+
+.aboutIntroDoctorImg {
+  border-radius: 40px;
+  height: 415px;
+  min-height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border: 1px solid var(--white);
+}
+@media (max-width: 991px) {
+  .aboutIntroDoctorImg {
+    height: 600px;
+  }
+}
+@media (max-width: 575px) {
+  .aboutIntroDoctorImg {
+    height: auto;
+  }
+}
+
+.aboutIntroQuote {
+  padding: 55px 90px 45px 150px;
+  min-height: 100%;
+  position: relative;
+}
+@media (max-width: 1199px) {
+  .aboutIntroQuote {
+    padding: 40px 50px 40px 80px;
+  }
+}
+@media (max-width: 991px) {
+  .aboutIntroQuote {
+    padding: 36px 28px 36px 80px;
+  }
+}
+.aboutIntroQuote::before {
+  content: "“";
+  font-weight: 300;
+  font-size: 160px;
+  line-height: 100%;
+  letter-spacing: 0.01em;
+  display: block;
+  pointer-events: none;
+  position: absolute;
+  color: var(--aquamarine);
+  left: 45px;
+  top: 40px;
+}
+@media (max-width: 1199px) {
+  .aboutIntroQuote::before {
+    font-size: 120px;
+    line-height: 100%;
+    left: 20px;
+    top: 25px;
+  }
+}
+@media (max-width: 991px) {
+  .aboutIntroQuote::before {
+    top: 19px;
+    left: 18px;
+  }
+}
+.aboutIntroQuote .text-lg {
+  line-height: 180%;
+}
+@media (max-width: 991px) {
+  .aboutIntroQuote .text-lg.lh-lg-150 {
+    line-height: 150%;
+  }
+}
+
 .stocks {
   overflow: hidden;
 }
@@ -18923,6 +19058,72 @@ body.mobile-menu-open {
   --bs-dropdown-item-padding-y: 10px;
   --bs-dropdown-item-border-radius: 16px;
   --bs-dropdown-box-shadow: 0 4px 24px rgba(51, 51, 51, .08);
+}
+
+.doc {
+  overflow: hidden;
+}
+
+@media (max-width: 1199px) {
+  .docSlider {
+    overflow: visible;
+  }
+}
+.docSlider .swiper-slide {
+  border: 1px solid var(--white);
+  border-radius: 40px;
+  background: var(--white);
+  padding: 24px;
+  overflow: hidden;
+  transition: opacity 0.2s linear;
+}
+.docSlider .swiper-slide:hover {
+  opacity: 0.85;
+}
+.docSlider .swiper-slide img {
+  object-fit: cover;
+  width: 100%;
+  height: 360px;
+}
+@media (max-width: 1199px) {
+  .docSlider .swiper-slide {
+    width: 320px;
+  }
+}
+
+.aboutGalImg {
+  display: flex;
+}
+.aboutGalImg:hover {
+  opacity: 0.85;
+}
+.aboutGalImg--480 img {
+  height: 480px;
+}
+@media (max-width: 575px) {
+  .aboutGalImg--480 img {
+    height: 400px;
+  }
+}
+.aboutGalImg--50 img {
+  height: 232px;
+}
+@media (max-width: 575px) {
+  .aboutGalImg--main {
+    margin-left: -15px;
+    margin-right: -15px;
+  }
+}
+@media (max-width: 575px) {
+  .aboutGalImg--main img {
+    object-position: right;
+  }
+}
+.aboutGalImg img {
+  border: 1px solid var(--white);
+  border-radius: 40px;
+  width: 100%;
+  object-fit: cover;
 }
 
 .footer {

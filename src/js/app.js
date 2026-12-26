@@ -130,6 +130,37 @@ stocksSliders.forEach((slider) => {
 	});
 });
 
+// Слайдер Доков
+const docSlider = document.querySelectorAll('.docSlider');
+
+docSlider.forEach((slider) => {
+	const wrap = slider.closest('.swiperW');
+
+	new Swiper(slider, {
+		slidesPerView: 4,
+		spaceBetween: 20,
+		watchOverflow: false,
+		navigation: {
+			prevEl: wrap.querySelector('.slideNavPrev'),
+			nextEl: wrap.querySelector('.slideNavNext'),
+		},
+		breakpoints: {
+			0: {
+				slidesPerView: 'auto',
+				spaceBetween: 16,
+			},
+			992: {
+				slidesPerView: 3,
+				spaceBetween: 20,
+			},
+			1200: {
+				slidesPerView: 4,
+				spaceBetween: 20,
+			},
+		},
+	});
+});
+
 // Слайдер акций в интро
 const introPromoSliders = document.querySelectorAll('.intro-promo');
 
