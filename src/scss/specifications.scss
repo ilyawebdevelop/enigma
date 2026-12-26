@@ -564,7 +564,11 @@ h6,
 .mt-40 {
   margin-top: 40px;
 }
-
+.mt-lg-20 {
+  @media(max-width: 991px){
+    margin-top: 20px;
+  }
+}
 .px-100 {
   padding-left: 100px;
   padding-right: 100px;
@@ -710,4 +714,12 @@ h6,
 }
 .lh-180 {
   line-height: 180%;
+}
+.mb-40 {
+  margin-bottom: 40px;
+}
+.mb-lg-30 {
+  @media(max-width: 991px){
+    margin-bottom: 30px;
+  }
 }

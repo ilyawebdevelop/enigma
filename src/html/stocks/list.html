@@ -1,0 +1,49 @@
+<section class="sect pt-40 pt-lg-30 stocks">
+  <div class="container">
+    <div class="mb-3 mb-lg-4 pb-3">
+      <h1>
+        Акции
+      </h1>
+    </div>
+
+    <nav class="nav mb-3 mb-lg-4 pb-3">
+      <ul class="d-flex">
+        <li class="active">
+          <a href="#">Все</a>
+        </li>
+        <li>
+          <a href="#">Акции месяца</a>
+        </li>
+        <li>
+          <a href="#">Постоянные акции</a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="row g-3">
+      <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+        @@include('card-1.html',{})
+      </div>
+      <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+        @@include('card-2.html',{})
+      </div>
+      <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+        @@include('card-1.html',{})
+      </div>
+      <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+        @@include('card-2.html',{})
+      </div>
+      <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+        @@include('card-1.html',{})
+      </div>
+      <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+        @@include('card-2.html',{})
+      </div>
+    </div>
+
+    <button class="button button--white w-sm-100 min-w-240 mt-40 mt-lg-20 mx-auto d-block" type="button">
+      <span class="button__label">Загрузить ещё</span>
+    </button>
+
+  </div>
+</section>

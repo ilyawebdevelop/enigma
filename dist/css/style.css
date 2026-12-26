@@ -14774,6 +14774,12 @@ h6,
   margin-top: 40px;
 }
 
+@media (max-width: 991px) {
+  .mt-lg-20 {
+    margin-top: 20px;
+  }
+}
+
 .px-100 {
   padding-left: 100px;
   padding-right: 100px;
@@ -14918,6 +14924,16 @@ h6,
 
 .lh-180 {
   line-height: 180%;
+}
+
+.mb-40 {
+  margin-bottom: 40px;
+}
+
+@media (max-width: 991px) {
+  .mb-lg-30 {
+    margin-bottom: 30px;
+  }
 }
 
 .button {
@@ -18581,6 +18597,66 @@ body.mobile-menu-open {
   stroke: currentColor;
 }
 
+.stockDate {
+  border-radius: 32px;
+  padding: 8px 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 143%;
+  letter-spacing: 0.02em;
+  background: var(--celadon);
+  white-space: nowrap;
+}
+
+@media (max-width: 575px) {
+  .stockImage {
+    margin-left: -15px;
+    margin-right: -15px;
+  }
+}
+.stockImage > img {
+  border: 1px solid var(--white);
+  border-radius: 40px;
+}
+@media (max-width: 575px) {
+  .stockImage > img {
+    min-height: 250px;
+    object-fit: cover;
+  }
+}
+
+.stockDescr {
+  max-width: 735px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+a.stockImage:hover {
+  opacity: 0.85;
+}
+a.stockImage .play-icon {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 0;
+  right: 0;
+  margin: auto;
+  z-index: 1;
+  width: fit-content;
+}
+a.stockImage .play-icon img {
+  width: 96px;
+}
+@media (max-width: 991px) {
+  a.stockImage .play-icon img {
+    width: 65px;
+  }
+}
+
 .reviews {
   padding-top: 80px;
   padding-bottom: 100px;
@@ -19091,6 +19167,35 @@ body.mobile-menu-open {
   }
 }
 
+.docImage {
+  border: 1px solid var(--white);
+  border-radius: 40px;
+  background: var(--white);
+  display: flex;
+  padding: 24px;
+}
+@media (max-width: 575px) {
+  .docImage {
+    padding: 8px;
+    border-radius: 24px;
+  }
+}
+.docImage:hover {
+  opacity: 0.85;
+}
+.docImage img {
+  height: 360px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 24px;
+}
+@media (max-width: 575px) {
+  .docImage img {
+    height: 55vw;
+    border-radius: 16px;
+  }
+}
+
 .aboutGalImg {
   display: flex;
 }
@@ -19124,6 +19229,22 @@ body.mobile-menu-open {
   border-radius: 40px;
   width: 100%;
   object-fit: cover;
+}
+
+.galImage:hover {
+  opacity: 0.85;
+}
+.galImage img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border: 1px solid var(--white);
+  border-radius: 40px;
+}
+@media (max-width: 575px) {
+  .galImage img {
+    height: 45vw;
+  }
 }
 
 .footer {

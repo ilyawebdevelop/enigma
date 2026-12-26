@@ -12,7 +12,7 @@
     }
   }
 
-  .stocksAllBtn {  
+  .stocksAllBtn {
 
     &Mobile {
       display: none;
@@ -153,6 +153,69 @@
     .icon {
       fill: none;
       stroke: currentColor;
+    }
+  }
+}
+
+.stockDate {
+  border-radius: 32px;
+  padding: 8px 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 143%;
+  letter-spacing: 0.02em;
+  background: var(--celadon);
+  white-space: nowrap;
+}
+
+.stockImage {
+  @media(max-width: 575px) {
+    margin-left: -15px;
+    margin-right: -15px;
+  }
+
+  &>img {
+    border: 1px solid var(--white);
+    border-radius: 40px;
+
+    @media(max-width: 575px) {
+      min-height: 250px;
+      object-fit: cover;
+    }
+  }
+}
+
+.stockDescr {
+  max-width: 735px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+a.stockImage {
+  &:hover {
+    opacity: .85;
+  }
+
+  .play-icon {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 0;
+    right: 0;
+    margin: auto;
+    z-index: 1;
+    width: fit-content;
+
+    img {
+      width: 96px;
+
+      @media(max-width: 991px) {
+        width: 65px;
+      }
     }
   }
 }

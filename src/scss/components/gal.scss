@@ -1,36 +1,61 @@
 .aboutGalImg {
   display: flex;
+
   &:hover {
     opacity: .85;
   }
+
   &--480 {
     img {
       height: 480px;
-      @media(max-width: 575px){
+
+      @media(max-width: 575px) {
         height: 400px;
       }
     }
   }
+
   &--50 {
     img {
       height: 232px;
     }
   }
+
   &--main {
-    @media(max-width: 575px){
+    @media(max-width: 575px) {
       margin-left: -15px;
       margin-right: -15px;
     }
+
     img {
-      @media(max-width: 575px){
+      @media(max-width: 575px) {
         object-position: right;
       }
     }
   }
+
   img {
     border: 1px solid var(--white);
     border-radius: 40px;
     width: 100%;
     object-fit: cover;
+  }
+}
+
+.galImage {
+  &:hover {
+    opacity: .85;
+  }
+
+  img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border: 1px solid var(--white);
+    border-radius: 40px;
+
+    @media(max-width: 575px) {
+      height: 45vw;
+    }
   }
 }

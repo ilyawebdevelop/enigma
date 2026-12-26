@@ -3,9 +3,10 @@
 }
 
 .docSlider {
-  @media(max-width: 1199px){
+  @media(max-width: 1199px) {
     overflow: visible;
   }
+
   .swiper-slide {
     border: 1px solid var(--white);
     border-radius: 40px;
@@ -13,9 +14,11 @@
     padding: 24px;
     overflow: hidden;
     transition: opacity .2s linear;
+
     &:hover {
       opacity: .85;
     }
+
     img {
       object-fit: cover;
       width: 100%;
@@ -24,6 +27,34 @@
 
     @media(max-width: 1199px) {
       width: 320px;
+    }
+  }
+}
+
+.docImage {
+  border: 1px solid var(--white);
+  border-radius: 40px;
+  background: var(--white);
+  display: flex;
+  padding: 24px;
+  @media(max-width: 575px){
+    padding: 8px;
+    border-radius: 24px;
+  }
+
+  &:hover {
+    opacity: .85;
+  }
+
+  img {
+    height: 360px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 24px;
+    @media(max-width: 575px){
+      height: 55vw;
+      border-radius: 16px;
+
     }
   }
 }

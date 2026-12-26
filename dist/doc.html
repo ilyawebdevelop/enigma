@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="icon" type="image/png" href="img/favicon.png">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+	<link rel="stylesheet" href="css/style.min.css">
+
+	<title>Документы</title>
+</head>
+
+<body>
+
+	<div class="wrapper">
+		<!-- Header -->
+<header class="header" id="header">
+	<div class="container">
+
+		<!-- Верхняя строка -->
+		<div class="header__top">
+			<div class="header__top-item">
+				<span class="header__icon">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#place"></use></svg>
+				</span>
+				<span>г. Иркутск, ул. Александра Невского, 15/2</span>
+			</div>
+			<div class="header__top-item">
+				<span class="header__icon">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#time"></use></svg>
+				</span>
+				<span>Режим работы: ежедневно, с 8:00 до 20:00</span>
+			</div>
+			<div class="header__top-item">
+				<span class="header__icon">
+					<svg class="icon icon--15"><use href="img/icons/icons.svg#star"></use></svg>
+				</span>
+				<a class="header__top-link" href="#">Лицензия № ЛО-38-01-003792</a>
+			</div>
+			<button class="button button--round button--sm button--grey" type="button" aria-label="Версия для слабовидящих">
+				<svg class="icon icon--20"><use href="img/icons/icons.svg#eye"></use></svg>
+			</button>
+			<div class="header__socials">
+				<a class="button button--round button--sm button--grey" href="#" aria-label="ВКонтакте">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#vk"></use></svg>
+				</a>
+				<a class="button button--round button--sm button--grey" href="#" aria-label="MAX">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#max"></use></svg>
+				</a>
+				<a class="button button--round button--sm button--grey" href="#" aria-label="Telegram">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#tg"></use></svg>
+				</a>
+			</div>
+		</div>
+
+		<!-- Основная строка -->
+		<div class="header__main">
+			<a class="header__logo" href="#">
+				<img src="img/header/logo.svg" alt="Клиника Энигма">
+			</a>
+			<form class="header__search formWrap" action="#" role="search">
+				<input class="formInput formInput--search" type="text" name="s" placeholder="Поиск по сайту">
+				<svg class="icon icon--24 formInputIcon"><use href="img/icons/icons.svg#search"></use></svg>
+			</form>
+			<div class="header__contacts">
+				<a class="header__phone" href="tel:+73952438169">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#phone"></use></svg>
+					<span>+7 (3952) 43-81-69</span>
+				</a>
+				<button class="button button--white header__callback" type="button">
+					<svg class="icon icon--20 button__icon"><use href="img/icons/icons.svg#message"></use></svg>
+					<span>Написать нам</span>
+				</button>
+			</div>
+		</div>
+
+		<!-- Навигация -->
+		<nav class="header__nav" aria-label="Основная навигация">
+			<a class="button button--dropdown button--white header__nav-btn" href="#">
+				<span>Направления</span>
+				<i class="fa-solid fa-chevron-down button__icon"></i>
+			</a>
+			<a class="button button--white header__nav-btn" href="#">
+				<span>Цены</span>
+			</a>
+			<a class="button button--white header__nav-btn" href="#">
+				<span>Специалисты</span>
+			</a>
+			<a class="button button--dropdown button--white header__nav-btn" href="#">
+				<span>О клинике</span>
+				<i class="fa-solid fa-chevron-down button__icon"></i>
+			</a>
+			<a class="button button--white header__nav-btn" href="#">
+				<span>Отзывы</span>
+			</a>
+			<a class="button button--white header__nav-btn" href="#">
+				<span>Акции</span>
+			</a>
+			<a class="button button--primary header__nav-btn headerBtnOrder" href="#">
+				<svg class="icon icon--20 button__icon button__icon--white"><use href="img/icons/icons.svg#calendar"></use></svg>
+				<span>Записаться</span>
+			</a>
+		</nav>
+
+		<!-- Мобильная шапка -->
+		<div class="header__mobile">
+			<a class="header__logo" href="#">
+				<img src="img/header/logo.svg" alt="Клиника Энигма">
+			</a>
+			<div class="header__mobile-actions">
+				<button class="button button--round button--sm button--grey header__mobile-btn--search" type="button" aria-label="Поиск">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#search"></use></svg>
+				</button>
+				<button class="button button--round button--sm button--primary header__mobile-btn--burger" type="button" aria-label="Меню" aria-controls="mobileMenu" aria-expanded="false">
+					<i class="fa-solid fa-bars"></i>
+				</button>
+			</div>
+		</div>
+		<form class="header__mobile-search formWrap" action="#" role="search">
+			<input class="formInput formInput--search" type="text" name="s" placeholder="Поиск по сайту">
+			<svg class="icon icon--24 formInputIcon"><use href="img/icons/icons.svg#search"></use></svg>
+		</form>
+
+	</div>
+
+	<!-- Мобильное меню -->
+<div class="mobileMenu" id="mobileMenu">
+	<div class="mobileMenu__in">
+
+		<div class="mobileMenu__head">
+			<a class="button button--ghost mobileMenu__a11y" href="#">
+				<span class="header__icon">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#eye"></use></svg>
+				</span>
+				<span>Версия для слабовидящих</span>
+			</a>
+			<a class="button button--round button--sm button--flat mobileMenu__close" href="#mobileMenu" aria-label="Закрыть меню">
+				<i class="fa-solid fa-xmark"></i>
+			</a>
+		</div>
+
+		<nav class="mobileMenu__nav" aria-label="Мобильная навигация">
+			<div class="mobileMenu__item">
+				<a class="button button--white mobileMenu__btn mobileMenu__btn--toggle" href="#mobileMenu" aria-expanded="false" data-menu-toggle>
+					<span>Направления</span>
+					<i class="fa-solid fa-chevron-right button__icon"></i>
+				</a>
+				<div class="mobileMenu__sub">
+					<div class="mobileMenu__sub-in">
+						<div class="mobileMenu__sub-panel">
+							<a class="mobileMenu__link" href="#">Аппаратная косметология</a>
+							<a class="mobileMenu__link" href="#">Инъекционная косметология</a>
+							<a class="mobileMenu__link" href="#">Трихология (Лечение волос)</a>
+							<a class="mobileMenu__link" href="#">Эстетическая косметология</a>
+							<a class="mobileMenu__link" href="#">Коррекция фигуры и массаж</a>
+							<a class="mobileMenu__link" href="#">Лазерная эпиляция и депиляция</a>
+							<a class="mobileMenu__link" href="#">Консультации и диагностика</a>
+							<a class="mobileMenu__link" href="#">Дополнительные услуги</a>
+						</div>
+					</div>
+				</div>
+			</div>
+			<a class="button button--white mobileMenu__btn" href="#">Цены</a>
+			<a class="button button--white mobileMenu__btn" href="#">Специалисты</a>
+			<div class="mobileMenu__item">
+				<a class="button button--white mobileMenu__btn mobileMenu__btn--toggle" href="#mobileMenu" aria-expanded="false" data-menu-toggle>
+					<span>О клинике</span>
+					<i class="fa-solid fa-chevron-right button__icon"></i>
+				</a>
+				<div class="mobileMenu__sub">
+					<div class="mobileMenu__sub-in">
+						<div class="mobileMenu__sub-panel">
+							<a class="mobileMenu__link" href="#">О клинике</a>
+						</div>
+					</div>
+				</div>
+			</div>
+			<a class="button button--white mobileMenu__btn" href="#">Отзывы</a>
+			<a class="button button--white mobileMenu__btn" href="#">Акции</a>
+		</nav>
+
+		<div class="mobileMenu__contacts">
+			<a class="mobileMenu__contact mobileMenu__contact--phone" href="tel:+73952438169">
+				<span class="header__icon">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#phone"></use></svg>
+				</span>
+				<span>+7 (3952) 43-81-69</span>
+			</a>
+			<a class="mobileMenu__contact" href="#">
+				<span class="header__icon">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#place"></use></svg>
+				</span>
+				<span>г. Иркутск, ул. Александра Невского, 15/2</span>
+			</a>
+			<div class="mobileMenu__contact">
+				<span class="header__icon">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#time"></use></svg>
+				</span>
+				<span>Режим работы: ежедневно, с 8:00 до 20:00</span>
+			</div>
+			<div class="mobileMenu__contact">
+				<span class="header__icon">
+					<svg class="icon icon--15"><use href="img/icons/icons.svg#star"></use></svg>
+				</span>
+				<a class="mobileMenu__license" href="#">Лицензия № ЛО-38-01-003792</a>
+			</div>
+			<div class="mobileMenu__socials">
+				<a class="button button--round button--sm button--grey" href="#" aria-label="ВКонтакте">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#vk"></use></svg>
+				</a>
+				<a class="button button--round button--sm button--grey" href="#" aria-label="MAX">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#max"></use></svg>
+				</a>
+				<a class="button button--round button--sm button--grey" href="#" aria-label="Telegram">
+					<svg class="icon icon--20"><use href="img/icons/icons.svg#tg"></use></svg>
+				</a>
+			</div>
+		</div>
+
+		<a class="button button--primary mobileMenu__order" href="#">
+			<svg class="icon icon--20 button__icon button__icon--white"><use href="img/icons/icons.svg#calendar"></use></svg>
+			<span>Записаться</span>
+		</a>
+
+	</div>
+</div>
+
+</header>
+
+		<main class="main">
+			<div class="breadcrumbs">
+  <div class="container">
+    <ul class="d-flex gap-2 align-center flex-wrap">
+      <li>
+        <a href="#">
+          Главная
+        </a>
+      </li>
+      <li>
+        <span class="sep">
+          /
+        </span>
+      </li>
+      <li>
+        <a href="#">
+          Направления услуг
+        </a>
+      </li>
+      <li>
+        <span class="sep">
+          /
+        </span>
+      </li>
+      <li>
+        <a href="#">
+          Аппаратная косметология
+        </a>
+      </li>
+      <li>
+        <span class="sep">
+          /
+        </span>
+      </li>
+      <li>
+        <span>
+         ФДТ (фотодинамическая терапия)
+        </span>
+      </li>
+    </ul>
+  </div>
+</div>
+			<section class="sect pt-40 pt-lg-30">
+  <div class="container">
+    <div class="mb-3 mb-lg-4 pb-3">
+      <h1>
+        Нормативно-правовые документы
+      </h1>
+    </div>
+
+    <div class="row g-3">
+      <div class="col-6 col-lg-4 col-xl-3">
+        <a href="img/admin/doc/image-1.jpg" class="docImage" data-fancybox="documents">
+          <img src="img/admin/doc/image-1.jpg" alt="image">
+        </a>
+      </div>
+      <div class="col-6 col-lg-4 col-xl-3">
+        <a href="img/admin/doc/image-2.jpg" class="docImage" data-fancybox="documents">
+          <img src="img/admin/doc/image-2.jpg" alt="image">
+        </a>
+      </div>
+      <div class="col-6 col-lg-4 col-xl-3">
+        <a href="img/admin/doc/image-1.jpg" class="docImage" data-fancybox="documents">
+          <img src="img/admin/doc/image-1.jpg" alt="image">
+        </a>
+      </div>
+      <div class="col-6 col-lg-4 col-xl-3">
+        <a href="img/admin/doc/image-2.jpg" class="docImage" data-fancybox="documents">
+          <img src="img/admin/doc/image-2.jpg" alt="image">
+        </a>
+      </div>
+      <div class="col-6 col-lg-4 col-xl-3">
+        <a href="img/admin/doc/image-1.jpg" class="docImage" data-fancybox="documents">
+          <img src="img/admin/doc/image-1.jpg" alt="image">
+        </a>
+      </div>
+      <div class="col-6 col-lg-4 col-xl-3">
+        <a href="img/admin/doc/image-2.jpg" class="docImage" data-fancybox="documents">
+          <img src="img/admin/doc/image-2.jpg" alt="image">
+        </a>
+      </div>
+      <div class="col-6 col-lg-4 col-xl-3">
+        <a href="img/admin/doc/image-1.jpg" class="docImage" data-fancybox="documents">
+          <img src="img/admin/doc/image-1.jpg" alt="image">
+        </a>
+      </div>
+      <div class="col-6 col-lg-4 col-xl-3">
+        <a href="img/admin/doc/image-2.jpg" class="docImage" data-fancybox="documents">
+          <img src="img/admin/doc/image-2.jpg" alt="image">
+        </a>
+      </div>
+    </div>
+
+    <button class="button button--white w-sm-100 min-w-240 mt-40 mt-lg-20 mx-auto d-block" type="button">
+      <span class="button__label">Загрузить ещё</span>
+    </button>
+
+  </div>
+</section>	
+			<section class="seo pt-0">
+  <div class="container">
+    <div class="sectHead">
+      <h2>CEO-заголовок</h2>
+    </div>
+    <div class="actionTextWrap">
+      <div class="actionText">
+        <div class="content fz-lg-14">
+          <p>"Энигма" - это косметологическая клиника, в которой представлены различные аппаратные и инъекционные
+            процедуры для здоровья и молодости кожи. Специалисты клиники, учитывая Ваши пожелания и индивидуальные
+            особенности организма, помогут подобрать эффективную методику для устранения недостатков кожи и тела.
+            Команда из врачей, медицинских сестер и массажистов вернут здоровье Вашей коже и помогут стать ещё
+            привлекательней!</p>
+          <p>"Энигма" - это косметологическая клиника, в которой представлены различные аппаратные и инъекционные
+            процедуры для здоровья и молодости кожи. Специалисты клиники, учитывая Ваши пожелания и индивидуальные
+            особенности организма, помогут подобрать эффективную методику для устранения недостатков кожи и тела.
+            Команда из врачей, медицинских сестер и массажистов вернут здоровье Вашей коже и помогут стать ещё
+            привлекательней!</p>
+          <p>"Энигма" - это косметологическая клиника, в которой представлены различные аппаратные и инъекционные
+            процедуры для здоровья и молодости кожи. Специалисты клиники, учитывая Ваши пожелания и индивидуальные
+            особенности организма, помогут подобрать эффективную методику для устранения недостатков кожи и тела.
+            Команда из врачей, медицинских сестер и массажистов вернут здоровье Вашей коже и помогут стать ещё
+            привлекательней!</p>
+          <p>"Энигма" - это косметологическая клиника, в которой представлены различные аппаратные и инъекционные
+            процедуры для здоровья и молодости кожи. Специалисты клиники, учитывая Ваши пожелания и индивидуальные
+            особенности организма, помогут подобрать эффективную методику для устранения недостатков кожи и тела.
+            Команда из врачей, медицинских сестер и массажистов вернут здоровье Вашей коже и помогут стать ещё
+            привлекательней!</p>
+          <p>"Энигма" - это косметологическая клиника, в которой представлены различные аппаратные и инъекционные
+            процедуры для здоровья и молодости кожи. Специалисты клиники, учитывая Ваши пожелания и индивидуальные
+            особенности организма, помогут подобрать эффективную методику для устранения недостатков кожи и тела.
+            Команда из врачей, медицинских сестер и массажистов вернут здоровье Вашей коже и помогут стать ещё
+            привлекательней!</p>
+        </div>
+      </div>
+      <button type="button" class="button button--link loadMoreText" aria-expanded="false">
+        <span class="button__label">Читать полностью</span>
+        <span class="button__round button__round--white">
+          <svg class="icon icon--20">
+            <use xlink:href="img/icons/icons.svg#more-icon"></use>
+          </svg>
+        </span>
+      </button>
+    </div>
+  </div>
+</section>
+		</main>
+		<!-- Footer -->
+<footer class="footer" id="footer">
+  <div class="container">
+
+    <!-- Верхняя часть -->
+    <div class="footer__top">
+      <div class="row">
+
+        <!-- Меню -->
+        <div class="col-12 col-lg-3 mb-5 mb-lg-0">
+          <nav class="footer__nav" aria-label="Навигация в подвале">
+            <a class="footer__nav-link" href="#">Направления</a>
+            <a class="footer__nav-link" href="#">Цены</a>
+            <a class="footer__nav-link" href="#">Специалисты</a>
+            <a class="footer__nav-link" href="#">О клинике</a>
+            <a class="footer__nav-link" href="#">Отзывы</a>
+            <a class="footer__nav-link" href="#">Акции</a>
+            <a class="footer__nav-link" href="#">Новости и публикации</a>
+          </nav>
+        </div>
+
+        <!-- Контакты -->
+        <div class="col-12 col-lg-4">
+          <div class="footer__contacts">
+            <div class="footer__title">Свяжитесь с нами:</div>
+            <div class="footer__contacts-list">
+              <a class="footer__contact footer__contact--phone" href="tel:+73952438169">
+                <span class="footer__contact-icon">
+                  <svg class="icon icon--15">
+                    <use href="img/icons/icons.svg#phone"></use>
+                  </svg>
+                </span>
+                <span>+7 (3952) 43-81-69</span>
+              </a>
+              <a class="footer__contact footer__contact--link" href="mailto:info@enigmaclinic.ru">
+                <span class="footer__contact-icon">
+                  <i class="fa-solid fa-envelope"></i>
+                </span>
+                <span>info@enigmaclinic.ru</span>
+              </a>
+              <div class="footer__contact">
+                <span class="footer__contact-icon">
+                  <svg class="icon icon--20">
+                    <use href="img/icons/icons.svg#place"></use>
+                  </svg>
+                </span>
+                <span>г. Иркутск, ул. Александра Невского, 15/2</span>
+              </div>
+              <div class="footer__contact">
+                <span class="footer__contact-icon">
+                  <svg class="icon icon--20">
+                    <use href="img/icons/icons.svg#time"></use>
+                  </svg>
+                </span>
+                <span>Режим работы: ежедневно, с 8:00 до 20:00</span>
+              </div>
+            </div>
+            <div class="footer__actions">
+              <button class="button button--primary footer__callback" type="button">
+                <svg class="icon icon--20 button__icon">
+                  <use href="img/icons/icons.svg#message"></use>
+                </svg>
+                <span>Написать нам</span>
+              </button>
+              <!-- Соцсети (мобильная версия) -->
+              <div class="footer__socials footer__socials--mobile d-flex d-lg-none gap-2">
+                <a class="button button--round button--sm button--grey" href="#" aria-label="ВКонтакте">
+                  <svg class="icon icon--20">
+                    <use href="img/icons/icons.svg#vk"></use>
+                  </svg>
+                </a>
+                <a class="button button--round button--sm button--grey" href="#" aria-label="MAX">
+                  <svg class="icon icon--20">
+                    <use href="img/icons/icons.svg#max"></use>
+                  </svg>
+                </a>
+                <a class="button button--round button--sm button--grey" href="#" aria-label="Telegram">
+                  <svg class="icon icon--20">
+                    <use href="img/icons/icons.svg#tg"></use>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Соцсети и юридическая информация -->
+        <div class="col-12 col-lg-5">
+          <div class="footer__info">
+            <div class="footer__socials gap-2 footer__socials--desktop d-none d-lg-flex">
+              <a class="button button--round button--sm button--grey" href="#" aria-label="ВКонтакте">
+                <svg class="icon icon--20">
+                  <use href="img/icons/icons.svg#vk"></use>
+                </svg>
+              </a>
+              <a class="button button--round button--sm button--grey" href="#" aria-label="MAX">
+                <svg class="icon icon--20">
+                  <use href="img/icons/icons.svg#max"></use>
+                </svg>
+              </a>
+              <a class="button button--round button--sm button--grey" href="#" aria-label="Telegram">
+                <svg class="icon icon--20">
+                  <use href="img/icons/icons.svg#tg"></use>
+                </svg>
+              </a>
+            </div>
+            <p class="footer__legal">
+              Вся информация на сайте enigmaclinic.ru носит справочный характер и не является публичной офертой.
+              Уточняйте подробности по каждой конкретной косметологической услуге у сотрудников клиники. ООО "Энигма"
+              ИНН:3811463090 / ОГРН:1193850018339
+            </p>
+            <a class="footer__license" href="#">Лицензия № ЛО-38-01-003792</a>
+            <p class="footer__note">
+              *Корпорация Meta (владеющая Facebook, Instagram и WhatsApp) признана в России экстремистской организацией.
+              Её деятельность официально запрещена на территории страны.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Нижняя строка -->
+    <div class="footer__bottom">
+      <div class="footer__copyright">© ООО "Энигма", 2026 г.</div>
+      <div class="footer__docs">
+        <a class="footer__doc" href="#">Соглашение на обработку персональных данных</a>
+        <a class="footer__doc" href="#">Политика обработки персональных данных</a>
+      </div>
+      <div class="footer__dev">
+        <i class="fa-solid fa-gears footer__dev-icon"></i>
+        <span>Разработка сайта - <a href="#">Вангер.рф</a></span>
+      </div>
+    </div>
+
+  </div>
+</footer>
+		<!-- modal -->
+<!-- order -->
+<div class="modal" id="modalOrder">
+
+  <div class="modalHead">
+    <h2 class="h2">Оставьте заявку</h2>
+    <button data-fancybox-close class="f-button is-close-btn" title="Close"><svg xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24" tabindex="-1">
+        <path d="M20 20L4 4m16 0L4 20"></path>
+      </svg>
+    </button>
+  </div>
+
+  <div class="modalContent">
+    <p class="modalDescr">
+      Оставьте заявку на бесплатную консультацию и наши специалисты ответят на все Ваши вопросы
+    </p>
+    <div class="modalForm">
+      <div class="inputW">
+        <input type="text" class="formInput" placeholder="Как вас зовут?">
+      </div>
+      <div class="inputW">
+        <input type="tel" class="formInput" placeholder="+7 (___) ___-__-__" inputmode="text">
+      </div>
+      <button class="button button--blue formBtn">
+        Отправить заявку
+      </button>
+      <div class="agreement">
+        <p>
+          Нажимая кнопку выше, вы даёте согласие на обработку своих персональных данных.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- modalEq_1 -->
+<div class="modal modalEq" id="modalEq_1">
+
+  <div class="modalContent">
+    <div class="d-flex gap-2 justify-content-between mb-4 pb-0 pb-lg-3 modalEqHead">
+      <div class="d-flex flex-column gap-2">
+        <div class="text-aqua fw-medium">
+          Vivace (Виваче)
+        </div>
+        <h3>
+          Микроигольчатый RF-лифтинг
+        </h3>
+      </div>
+      <button data-fancybox-close class="f-button is-close-btn" title="Close"><svg xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24" tabindex="-1">
+          <path d="M20 20L4 4m16 0L4 20"></path>
+        </svg>
+      </button>
+    </div>
+
+    <div class="equipModalGrid">
+      <img src="img/admin/equip/image-1.jpg" alt="image" class="equipModalImg">
+      <div class="d-flex flex-column gap-3 gap-lg-4 fz-lg-14">
+        <div class="d-flex flex-column">
+          <div class="text-aqua mb-1">
+            Технология:
+          </div>
+          <div class="text-grey">
+            Аппарат сочетает микронидлинг и радиочастотное (RF) воздействие. Изолированные иглы с позолоченным покрытием
+            прокалывают кожу на заданную глубину и отдают RF-энергию только кончиком — в целевой слой дермы, не
+            перегревая поверхность. Роботизированный мотор обеспечивает быстрое и равномерное введение игл. Двойной
+            стимул (микротравма + прогрев) запускает выработку нового коллагена и эластина.
+          </div>
+        </div>
+        <div class="d-flex flex-column">
+          <div class="text-aqua mb-1">
+            Показания:
+          </div>
+          <div class="text-grey">
+            Снижение тонуса и упругости кожи, нечёткий овал лица, мелкие и средние морщины, расширенные поры, неровный
+            рельеф, постакне и рубцы, растяжки, дряблость кожи шеи, декольте и тела.
+          </div>
+        </div>
+        <div class="d-flex flex-column">
+          <div class="text-aqua mb-1">
+            Зоны:
+          </div>
+          <div class="text-grey">
+            Лицо, шея, декольте, тело (живот, руки, бёдра и др.).
+          </div>
+        </div>
+        <div class="d-flex flex-column">
+          <div class="text-aqua mb-1">
+            Ощущения и восстановление:
+          </div>
+          <div class="text-grey">
+            Процедура проводится с аппликационной анестезией. После — покраснение и небольшая отёчность 1–3 дня,
+            возможны точечные следы от игл.
+          </div>
+        </div>
+        <div class="d-flex flex-column">
+          <div class="text-aqua mb-1">
+            Курс и результат:
+          </div>
+          <div class="text-grey">
+            Обычно 3 процедуры с интервалом около 4 недель; первые изменения заметны сразу, итоговый результат
+            формируется в течение 2–3 месяцев.
+          </div>
+        </div>
+        <div class="d-flex flex-column">
+          <div class="text-aqua mb-1">
+            Основные противопоказания:
+          </div>
+          <div class="text-grey">
+            Беременность и лактация, онкологические заболевания, кардиостимулятор и металлические импланты в зоне
+            воздействия, воспаления и инфекции кожи в зоне процедуры, нарушения свёртываемости крови, склонность к
+            келоидным рубцам, декомпенсированный сахарный диабет.
+          </div>
+        </div>
+        <div class="d-flex flex-column">
+          <div class="text-aqua mb-1">
+            Производитель:
+          </div>
+          <div class="text-grey">
+            США.
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+  </div>
+</div>
+
+<!-- modalEq_2 -->
+<div class="modal modalEq" id="modalEq_2">
+
+  <div class="modalContent">
+    <div class="d-flex gap-2 justify-content-between mb-4 pb-0 pb-lg-3 modalEqHead">
+      <div class="d-flex flex-column gap-2">
+        <div class="text-aqua fw-medium">
+         Oligio (Олиджио)
+        </div>
+        <h3>
+          Монополярный RF-термолифтинг
+        </h3>
+      </div>
+      <button data-fancybox-close class="f-button is-close-btn" title="Close"><svg xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24" tabindex="-1">
+          <path d="M20 20L4 4m16 0L4 20"></path>
+        </svg>
+      </button>
+    </div>
+
+    <div class="equipModalGrid">
+      <img src="img/admin/obor/image-2.jpg" alt="image" class="equipModalImg">
+      <div class="d-flex flex-column gap-3 gap-lg-4 fz-lg-14">
+        <div class="d-flex flex-column">
+          <div class="text-aqua mb-1">
+            Технология:
+          </div>
+          <div class="text-grey">
+            Аппарат сочетает микронидлинг и радиочастотное (RF) воздействие. Изолированные иглы с позолоченным покрытием
+            прокалывают кожу на заданную глубину и отдают RF-энергию только кончиком — в целевой слой дермы, не
+            перегревая поверхность. Роботизированный мотор обеспечивает быстрое и равномерное введение игл. Двойной
+            стимул (микротравма + прогрев) запускает выработку нового коллагена и эластина.
+          </div>
+        </div>
+        <div class="d-flex flex-column">
+          <div class="text-aqua mb-1">
+            Показания:
+          </div>
+          <div class="text-grey">
+            Снижение тонуса и упругости кожи, нечёткий овал лица, мелкие и средние морщины, расширенные поры, неровный
+            рельеф, постакне и рубцы, растяжки, дряблость кожи шеи, декольте и тела.
+          </div>
+        </div>
+        <div class="d-flex flex-column">
+          <div class="text-aqua mb-1">
+            Зоны:
+          </div>
+          <div class="text-grey">
+            Лицо, шея, декольте, тело (живот, руки, бёдра и др.).
+          </div>
+        </div>
+        <div class="d-flex flex-column">
+          <div class="text-aqua mb-1">
+            Ощущения и восстановление:
+          </div>
+          <div class="text-grey">
+            Процедура проводится с аппликационной анестезией. После — покраснение и небольшая отёчность 1–3 дня,
+            возможны точечные следы от игл.
+          </div>
+        </div>
+        <div class="d-flex flex-column">
+          <div class="text-aqua mb-1">
+            Курс и результат:
+          </div>
+          <div class="text-grey">
+            Обычно 3 процедуры с интервалом около 4 недель; первые изменения заметны сразу, итоговый результат
+            формируется в течение 2–3 месяцев.
+          </div>
+        </div>
+        <div class="d-flex flex-column">
+          <div class="text-aqua mb-1">
+            Основные противопоказания:
+          </div>
+          <div class="text-grey">
+            Беременность и лактация, онкологические заболевания, кардиостимулятор и металлические импланты в зоне
+            воздействия, воспаления и инфекции кожи в зоне процедуры, нарушения свёртываемости крови, склонность к
+            келоидным рубцам, декомпенсированный сахарный диабет.
+          </div>
+        </div>
+        <div class="d-flex flex-column">
+          <div class="text-aqua mb-1">
+            Производитель:
+          </div>
+          <div class="text-grey">
+            США.
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+	</div>
+
+	<script src="js/app.min.js"></script>
+
+
+
+</body>
+
+</html>
