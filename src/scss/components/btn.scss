@@ -356,11 +356,16 @@
     }
   }
 
+  &.min-w-200 {
+    min-width: 200px;
+  }
+
   &.min-w-240 {
     min-width: 240px;
   }
+
   &.fz-lg-14 {
-    @media(max-width: 991px){
+    @media(max-width: 991px) {
       font-size: 14px;
       line-height: normal;
     }
@@ -406,6 +411,7 @@
   column-gap: 16px;
   font-weight: 400;
 }
+
 .pricesInfoBtn {
   display: flex;
   width: 36px;
@@ -415,6 +421,7 @@
   background-color: #fff;
   flex-shrink: 0;
   border-radius: 50%;
+
   img {
     width: 20px;
   }

@@ -1,0 +1,58 @@
+<!-- News -->
+<section class="news sect pt-0">
+  <div class="container">
+    <div class="newsInner">
+      <h2>
+       Другие статьи
+      </h2>
+      <a class="button button--primary newsMore" href="#">
+        <span class="button__icon">
+          <svg class="icon icon--20">
+            <use xlink:href="img/icons/icons.svg#news"></use>
+          </svg>
+        </span>
+        <span class="button__label">Все статьи</span>
+      </a>
+
+      <div class="newsSliderWrap swiperW">
+        <div class="newsSlider swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              @@include('../news/card-1.html',{})
+            </div>
+            <div class="swiper-slide">
+              @@include('../news/card-2.html',{})
+            </div>
+            <div class="swiper-slide">
+              @@include('../news/card-1.html',{})
+            </div>
+            <div class="swiper-slide">
+              @@include('../news/card-2.html',{})
+            </div>
+            <div class="swiper-slide sliderAllSlide">
+              <a href="#" class="sliderAllCard">
+                <span class="sliderAllLabel">Все новости</span>
+                <span class="sliderAllRound">
+                  <svg class="icon icon--15" style="stroke-width: 1.5px;">
+                    <use href="@img/icons/icons.svg#btn-round-arrow"></use>
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <button class="button button--round slideNav slideNavPrev" type="button" aria-label="Предыдущее">
+          <svg class="icon icon--15 stroke-green" style="stroke-width: 1.5px; transform: rotate(180deg);">
+            <use href="@img/icons/icons.svg#btn-round-arrow"></use>
+          </svg>
+        </button>
+        </button>
+        <button class="button button--round slideNav slideNavNext" type="button" aria-label="Следующее">
+          <svg class="icon icon--15 stroke-green" style="stroke-width: 1.5px;">
+            <use href="@img/icons/icons.svg#btn-round-arrow"></use>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>

@@ -14617,6 +14617,22 @@ h6,
   padding-top: 30px;
   padding-bottom: 0;
 }
+@media (max-width: 575px) {
+  .breadcrumbs {
+    overflow-x: scroll;
+  }
+}
+@media (max-width: 575px) {
+  .breadcrumbs ul li:last-child {
+    padding-right: 10px;
+  }
+}
+.breadcrumbs ul li a {
+  white-space: nowrap;
+}
+.breadcrumbs ul li span {
+  white-space: nowrap;
+}
 .breadcrumbs ul li span:not(.sep) {
   color: var(--grey);
 }
@@ -14926,6 +14942,10 @@ h6,
   line-height: 180%;
 }
 
+.mb-20 {
+  margin-bottom: 20px;
+}
+
 .mb-40 {
   margin-bottom: 40px;
 }
@@ -14933,6 +14953,38 @@ h6,
 @media (max-width: 991px) {
   .mb-lg-30 {
     margin-bottom: 30px;
+  }
+}
+
+.justify-self-start {
+  justify-self: start !important;
+}
+
+.error-page-logo {
+  width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+@media (max-width: 575px) {
+  .error-page-logo {
+    width: 300px;
+  }
+}
+
+@media (max-width: 991px) {
+  .error-page {
+    padding-top: 32px;
+  }
+}
+
+.errorForm {
+  width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+@media (max-width: 575px) {
+  .errorForm {
+    width: 100%;
   }
 }
 
@@ -15186,6 +15238,9 @@ h6,
   .button.w-sm-100 {
     width: 100%;
   }
+}
+.button.min-w-200 {
+  min-width: 200px;
 }
 .button.min-w-240 {
   min-width: 240px;
@@ -17555,6 +17610,24 @@ body.mobile-menu-open {
   overflow: visible;
 }
 
+.newsInroIcon {
+  width: 20px;
+}
+@media (max-width: 991px) {
+  .newsInroIcon {
+    width: 16px;
+  }
+}
+
+.newsIntroAvatar {
+  border-radius: 24px;
+  width: 64px;
+  height: 64px;
+  background: var(--white);
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
 .equip {
   overflow: hidden;
 }
@@ -18763,12 +18836,13 @@ a.stockImage .play-icon img {
   padding: 7px 8px;
   border-radius: 4px;
   background-color: var(--white);
+  min-width: 180px;
 }
 @media (max-width: 1199px) {
   .reviews .reviewsRating {
     flex: 1 1 0;
     width: auto;
-    min-width: 0;
+    min-width: unset;
   }
 }
 @media (max-width: 991px) {
@@ -18993,6 +19067,44 @@ a.stockImage .play-icon img {
   display: block;
   overflow: visible;
   -webkit-line-clamp: unset;
+}
+
+.reviewsCardVideo > img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 40px;
+}
+@media (max-width: 1199px) {
+  .reviewsCardVideo > img {
+    height: 200px;
+  }
+}
+@media (max-width: 767px) {
+  .reviewsCardVideo > img {
+    height: 300px;
+  }
+}
+@media (max-width: 575px) {
+  .reviewsCardVideo > img {
+    height: 250px;
+  }
+}
+.reviewsCardVideo .play-icon {
+  width: 64px;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 0;
+  right: 0;
+  margin: auto;
+}
+
+@media (max-width: 575px) {
+  .reviews--page .reviewsCard {
+    margin-left: -15px;
+    margin-right: -15px;
+  }
 }
 
 .priceTable {
