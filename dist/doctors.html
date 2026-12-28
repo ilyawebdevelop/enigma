@@ -1703,7 +1703,7 @@
   <div class="modalContent">
 
     <div class="modalForm">
-      <div class="inputW mb-20">
+      <div class="inputW mb-40">
         <span class="d-block mb-2 text-sm">Ваше имя</span>
         <input type="text" class="formInput" placeholder="Как к вам обращаться">
       </div>
@@ -1755,11 +1755,11 @@
   </div>
 </div>
 
-<!-- zapis -->
-<div class="modal modal--800" id="modalZapis">
+<!-- review -->
+<div class="modal modalReview modal--800" id="modalReview">
 
-  <div class="modalHead">
-    <h2 class="h2"><span>Запись</span> на прием</h2>
+  <div class="modalHead mb-40">
+    <h3 class="text-center mb-lg-12 mb-20">Расскажите, понравилось ли вам обслуживание?</h3>
     <button data-fancybox-close class="f-button is-close-btn" title="Close"><svg xmlns="http://www.w3.org/2000/svg"
         viewBox="0 0 24 24" tabindex="-1">
         <path d="M20 20L4 4m16 0L4 20"></path>
@@ -1767,6 +1767,607 @@
     </button>
   </div>
 
+  <div class="modalContent">
+    <div class="d-flex justify-content-center flex-column flex-sm-row gap-3">
+      <button class="button button--primary w-sm-100 min-w-200" data-fancybox data-src="#modalRevThanks">
+        Да, все отлично
+      </button>
+      <button class="button button--black w-sm-100" data-fancybox data-src="#modalRevNegative">
+        Нет, есть претензии
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- modalRevThanks -->
+<div class="modal modalReview modal--800" id="modalRevThanks">
+
+  <div class="modalHead mb-40">
+    <h3 class="text-center mb-lg-12 mb-20">Спасибо! Оставьте о нас отзыв:</h3>
+    <button data-fancybox-close class="f-button is-close-btn" title="Close"><svg xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24" tabindex="-1">
+        <path d="M20 20L4 4m16 0L4 20"></path>
+      </svg>
+    </button>
+  </div>
+
+  <div class="modalContent reviews py-0">
+    <div class="reviewsRatings">
+      <div class="reviewsRating">
+        <div class="reviewsRatingHead">
+          <span class="reviewsRatingLabel">Яндекс</span>
+          <a class="reviewsRatingLink" href="#">Оставить отзыв</a>
+        </div>
+        <div class="reviewsRatingBody">
+          <img class="reviewsRatingIcon" src="img/admin/reviews/yandex.svg" width="16" height="16" alt="">
+          <span class="reviewsRatingScore">5,0</span>
+          <span class="reviewsRatingStars" style="--rating: 5" role="img" aria-label="Оценка 5,0 из 5">★★★★★</span>
+        </div>
+      </div>
+
+      <div class="reviewsRating">
+        <div class="reviewsRatingHead">
+          <span class="reviewsRatingLabel">2ГИС</span>
+          <a class="reviewsRatingLink" href="#">Оставить отзыв</a>
+        </div>
+        <div class="reviewsRatingBody">
+          <img class="reviewsRatingIcon" src="img/admin/reviews/2gis.svg" width="16" height="16" alt="">
+          <span class="reviewsRatingScore">4,5</span>
+          <span class="reviewsRatingStars" style="--rating: 4.5" role="img" aria-label="Оценка 4,5 из 5">★★★★★</span>
+        </div>
+      </div>
+
+      <div class="reviewsRating">
+        <div class="reviewsRatingHead">
+          <span class="reviewsRatingLabel">Продокторов</span>
+          <a class="reviewsRatingLink" href="#">Оставить отзыв</a>
+        </div>
+        <div class="reviewsRatingBody">
+          <img class="reviewsRatingIcon" src="img/admin/reviews/prodoctor.svg" width="16" height="16" alt="">
+          <span class="reviewsRatingScore">3,2</span>
+          <span class="reviewsRatingStars" style="--rating: 3.2" role="img" aria-label="Оценка 3,2 из 5">★★★★★</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- review -->
+<div class="modal modalOrder modal--800" id="modalRevNegative">
+
+  <div class="modalHead mb-40 mb-lg-20">
+    <h3 class="text-center mb-lg-12 mb-20">Что испортило впечатление?</h3>
+    <button data-fancybox-close class="f-button is-close-btn" title="Close"><svg xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24" tabindex="-1">
+        <path d="M20 20L4 4m16 0L4 20"></path>
+      </svg>
+    </button>
+  </div>
+
+
+  <div class="modalContent">
+
+    <div class="modalForm">
+      <div class="inputW mb-40">
+        <span class="d-block mb-2 text-sm">Ваше имя</span>
+        <input type="text" class="formInput" placeholder="Как к вам обращаться">
+      </div>
+      <div class="row g-3 mb-20">
+        <div class="col-lg-6">
+          <span class="d-block mb-2 text-sm">Телефон</span>
+          <input type="tel" class="formInput" placeholder="+7 (___) ___-__-__">
+        </div>
+        <div class="col-lg-6">
+          <span class="d-block mb-2 text-sm">Электронная почта</span>
+          <input type="email" class="formInput" placeholder="">
+        </div>
+      </div>
+
+      <div class="inputW mb-40">
+        <span class="d-block mb-2 text-sm">Комментарий</span>
+        <textarea name="commentNegative" id="commentNegative" class="formText" placeholder="Placeholder"></textarea>
+      </div>
+
+      <div class="d-flex justify-content-between gap-3 align-items-center flex-column flex-sm-row">
+        <div class="agreement">
+          <input type="checkbox" id="modalNegativeAgree">
+          <label for="modalNegativeAgree">
+            <div class="rect"></div>
+            <div class="agreementText">
+              Я согласен(на) на обработку <a href="#">персональных данных</a>
+            </div>
+          </label>
+        </div>
+        <button class="button button--primary formBtn min-w-200 w-sm-100 mt-3 mt-sm-0" data-fancybox
+          data-src="#modalSended">
+          Отправить
+        </button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- review sended -->
+<div class="modal modalReview modal--800" id="modalSended">
+
+  <div class="modalHead mb-40">
+    <h3 class="text-center mb-lg-12 mb-20">Ваш отзыв отправлен!</h3>
+    <button data-fancybox-close class="f-button is-close-btn" title="Close"><svg xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24" tabindex="-1">
+        <path d="M20 20L4 4m16 0L4 20"></path>
+      </svg>
+    </button>
+    <div class="modalDescr text-center mx-auto fz-lg-14">
+      Спасибо, что помогаете нам становиться лучше.
+    </div>
+  </div>
+
+  <div class="modalContent">
+    <button class="button button--primary min-w-240 mx-auto d-block" data-fancybox-close>
+      Закрыть
+    </button>
+  </div>
+</div>
+
+<!-- zapis -->
+<div class="modal modalZapis modal--800" id="modalZapis">
+
+  <div class="modalHead mb-20">
+    <h2 class="h2 h2--lg-h3 text-start text-md-center mb-40 fw-lg-400"><span>Запись</span> на прием</h2>
+    <button data-fancybox-close class="f-button is-close-btn" title="Close"><svg xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24" tabindex="-1">
+        <path d="M20 20L4 4m16 0L4 20"></path>
+      </svg>
+    </button>
+  </div>
+
+  <div class="modalZapisSteps mb-40 mb-lg-30" data-selectable>
+    <div class="modalZapisStep modalZapisStep--active">
+      <span class="modalZapisStepNum">1</span>
+      <span class="modalZapisStepTitle">Выбрать врача</span>
+    </div>
+    <div class="modalZapisStep">
+      <span class="modalZapisStepNum">2</span>
+      <span class="modalZapisStepTitle">Выбрать дату и время</span>
+    </div>
+    <div class="modalZapisStep">
+      <span class="modalZapisStepNum">3</span>
+      <span class="modalZapisStepTitle">Подтвердить</span>
+    </div>
+  </div>
+
+  <!-- шаг 1 -->
+  <div class="modalContent modalZapisPanel modalZapisPanel--active">
+
+    <div class="mb-40 mb-lg-30">
+      <div class="inputW mb-2">
+        <span class="text-sm mb-2 d-block">Направление услуги</span>
+        <div class="dropdown modalZapisSelect">
+          <button class="formInput modalZapisSelectBtn" type="button" data-bs-toggle="dropdown" data-bs-display="static"
+            aria-expanded="false">
+            <span class="modalZapisSelectLabel">Выберите направление</span>
+            <svg class="icon icon--20" aria-hidden="true">
+              <use href="img/icons/icons.svg#more-icon"></use>
+            </svg>
+          </button>
+          <ul class="dropdown-menu modalZapisSelectMenu">
+            <li>
+              <button class="dropdown-item modalZapisSelectItem" type="button" data-value="1">
+                Аппаратная косметология
+              </button>
+            </li>
+            <li>
+              <button class="dropdown-item modalZapisSelectItem" type="button" data-value="2">
+                Инъекционная косметология
+              </button>
+            </li>
+            <li>
+              <button class="dropdown-item modalZapisSelectItem" type="button" data-value="3">
+                Трихология (Лечение волос)
+              </button>
+            </li>
+            <li>
+              <button class="dropdown-item modalZapisSelectItem" type="button" data-value="4">
+                Лазерная эпиляция и депиляция
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="modalZapisChips d-flex flex-wrap gap-2 mb-20 d-none" data-zapis-chips>
+        <button class="modalZapisChipReset" type="button" data-zapis-reset>
+          <span>Отменить выбор</span>
+          <svg class="modalZapisChipIcon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 20L4 4m16 0L4 20"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+
+    <div class="formWrap mb-40 mb-lg-30">
+      <input type="search" class="formInput formInput--search" placeholder="Поиск по имени специалиста..."
+        aria-label="Поиск по имени специалиста">
+      <svg class="icon icon--24 formInputIcon" aria-hidden="true">
+        <use href="img/icons/icons.svg#search"></use>
+      </svg>
+    </div>
+
+    <div class="modalZapisNote d-flex align-items-start gap-2 mb-40 mb-lg-30 fw-medium">
+      <svg class="icon icon--20" aria-hidden="true">
+        <use href="img/icons/icons.svg#info"></use>
+      </svg>
+      <span>Для отображения врачей выберите специализацию</span>
+    </div>
+
+    <div class="modalZapisDoctors">
+      <div class="modalZapisDoctor">
+        <div class="modalZapisDoctorMedia">
+          <img src="img/admin/doctors/image-4.jpg" alt="Жарик Елизавета Вячеславовна">
+        </div>
+        <div class="modalZapisDoctorContent">
+          <span class="doctorsCardBadge text-sm">Ведущая</span>
+          <div class="modalZapisDoctorName">Елизавета Вячеславовна Жарик</div>
+          <div class="modalZapisDoctorText text-grey fz-lg-13">Врач – дерматовенеролог, косметолог</div>
+          <div class="d-flex justify-content-between w-100">
+            <a class="modalZapisDoctorMore" href="#">
+              <span>Подробнее</span>
+              <span class="button__round">
+                <svg class="icon icon--20 stroke-green" style="stroke-width: 1.5px;" aria-hidden="true">
+                  <use href="img/icons/icons.svg#btn-round-arrow"></use>
+                </svg>
+              </span>
+            </a>
+            <label class="modalZapisDoctorCheck" aria-label="Выбрать врача">
+              <input type="radio" name="modalZapisDoctor" checked>
+              <span class="modalZapisDoctorCheckRect">
+                <svg viewBox="0 0 20 20" aria-hidden="true">
+                  <path
+                    d="M16.7071 5.29289C17.0976 5.68342 17.0976 6.31658 16.7071 6.70711L8.70711 14.7071C8.31658 15.0976 7.68342 15.0976 7.29289 14.7071L3.29289 10.7071C2.90237 10.3166 2.90237 9.68342 3.29289 9.29289C3.68342 8.90237 4.31658 8.90237 4.70711 9.29289L8 12.5858L15.2929 5.29289C15.6834 4.90237 16.3166 4.90237 16.7071 5.29289Z"
+                    fill-rule="evenodd" clip-rule="evenodd"></path>
+                </svg>
+              </span>
+            </label>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="modalZapisDoctor">
+        <div class="modalZapisDoctorMedia">
+          <img src="img/admin/doctors/image-1.jpg" alt="Бриль Елена Валерьевна">
+        </div>
+        <div class="modalZapisDoctorContent">
+          <span class="doctorsCardBadge text-sm">Главный врач</span>
+          <div class="modalZapisDoctorName">Елена Валерьевна Бриль</div>
+          <div class="modalZapisDoctorText text-grey fz-lg-13">Врач – дерматолог-косметолог, трихолог</div>
+          <div class="d-flex justify-content-between w-100">
+            <a class="modalZapisDoctorMore" href="#">
+              <span>Подробнее</span>
+              <span class="button__round">
+                <svg class="icon icon--20 stroke-green" style="stroke-width: 1.5px;" aria-hidden="true">
+                  <use href="img/icons/icons.svg#btn-round-arrow"></use>
+                </svg>
+              </span>
+            </a>
+            <label class="modalZapisDoctorCheck" aria-label="Выбрать врача">
+              <input type="radio" name="modalZapisDoctor">
+              <span class="modalZapisDoctorCheckRect">
+                <svg viewBox="0 0 20 20" aria-hidden="true">
+                  <path
+                    d="M16.7071 5.29289C17.0976 5.68342 17.0976 6.31658 16.7071 6.70711L8.70711 14.7071C8.31658 15.0976 7.68342 15.0976 7.29289 14.7071L3.29289 10.7071C2.90237 10.3166 2.90237 9.68342 3.29289 9.29289C3.68342 8.90237 4.31658 8.90237 4.70711 9.29289L8 12.5858L15.2929 5.29289C15.6834 4.90237 16.3166 4.90237 16.7071 5.29289Z"
+                    fill-rule="evenodd" clip-rule="evenodd"></path>
+                </svg>
+              </span>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="modalZapisDoctor">
+        <div class="modalZapisDoctorMedia">
+          <img src="img/admin/doctors/image-2.jpg" alt="Жарик Елизавета Вячеславовна">
+        </div>
+        <div class="modalZapisDoctorContent">
+          <span class="doctorsCardBadge text-sm">Врач</span>
+          <div class="modalZapisDoctorName">Елизавета Вячеславовна Жарик</div>
+          <div class="modalZapisDoctorText text-grey fz-lg-13">Врач – дерматолог-косметолог, трихолог</div>
+          <div class="d-flex justify-content-between w-100">
+            <a class="modalZapisDoctorMore" href="#">
+              <span>Подробнее</span>
+              <span class="button__round">
+                <svg class="icon icon--20 stroke-green" style="stroke-width: 1.5px;" aria-hidden="true">
+                  <use href="img/icons/icons.svg#btn-round-arrow"></use>
+                </svg>
+              </span>
+            </a>
+            <label class="modalZapisDoctorCheck" aria-label="Выбрать врача">
+              <input type="radio" name="modalZapisDoctor">
+              <span class="modalZapisDoctorCheckRect">
+                <svg viewBox="0 0 20 20" aria-hidden="true">
+                  <path
+                    d="M16.7071 5.29289C17.0976 5.68342 17.0976 6.31658 16.7071 6.70711L8.70711 14.7071C8.31658 15.0976 7.68342 15.0976 7.29289 14.7071L3.29289 10.7071C2.90237 10.3166 2.90237 9.68342 3.29289 9.29289C3.68342 8.90237 4.31658 8.90237 4.70711 9.29289L8 12.5858L15.2929 5.29289C15.6834 4.90237 16.3166 4.90237 16.7071 5.29289Z"
+                    fill-rule="evenodd" clip-rule="evenodd"></path>
+                </svg>
+              </span>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="modalZapisDoctor">
+        <div class="modalZapisDoctorMedia">
+          <img src="img/admin/doctors/image-3.jpg" alt="Жарик Елизавета Вячеславовна">
+        </div>
+        <div class="modalZapisDoctorContent">
+          <span class="doctorsCardBadge text-sm">Врач</span>
+          <div class="modalZapisDoctorName">Елизавета Вячеславовна Жарик</div>
+          <div class="modalZapisDoctorText text-grey fz-lg-13">Врач – дерматолог-косметолог, трихолог</div>
+          <div class="d-flex justify-content-between w-100">
+            <a class="modalZapisDoctorMore" href="#">
+              <span>Подробнее</span>
+              <span class="button__round">
+                <svg class="icon icon--20 stroke-green" style="stroke-width: 1.5px;" aria-hidden="true">
+                  <use href="img/icons/icons.svg#btn-round-arrow"></use>
+                </svg>
+              </span>
+            </a>
+            <label class="modalZapisDoctorCheck" aria-label="Выбрать врача">
+              <input type="radio" name="modalZapisDoctor">
+              <span class="modalZapisDoctorCheckRect">
+                <svg viewBox="0 0 20 20" aria-hidden="true">
+                  <path
+                    d="M16.7071 5.29289C17.0976 5.68342 17.0976 6.31658 16.7071 6.70711L8.70711 14.7071C8.31658 15.0976 7.68342 15.0976 7.29289 14.7071L3.29289 10.7071C2.90237 10.3166 2.90237 9.68342 3.29289 9.29289C3.68342 8.90237 4.31658 8.90237 4.70711 9.29289L8 12.5858L15.2929 5.29289C15.6834 4.90237 16.3166 4.90237 16.7071 5.29289Z"
+                    fill-rule="evenodd" clip-rule="evenodd"></path>
+                </svg>
+              </span>
+            </label>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <button class="button button--secondary d-flex mx-auto mb-40 min-w-240" type="button">
+      <span class="button__label">Загрузить ещё</span>
+    </button>
+
+    <div class="d-flex justify-content-between gap-2 gap-sm-3 align-items-center">
+      <button class="button button--secondary w-sm-100 min-w-160" type="button" data-fancybox-close>
+        <span class="button__label">Отменить</span>
+      </button>
+      <button class="button button--primary w-sm-100" type="button" data-zapis-next>
+        <span class="button__label">Продолжить</span>
+        <svg class="icon icon--24" style="fill: #fff;" aria-hidden="true">
+          <use href="img/icons/icons.svg#btn-arrow-right"></use>
+        </svg>
+      </button>
+    </div>
+
+  </div>
+
+  <!-- шаг 2 -->
+  <div class="modalContent modalZapisPanel">
+
+    <div class="modalZapisDoctor modalZapisDoctor--selected mb-40 mb-lg-30">
+      <div class="modalZapisDoctorMedia">
+        <img src="img/admin/doctors/image-4.jpg" alt="Жарик Елизавета Вячеславовна">
+      </div>
+      <div class="modalZapisDoctorContent">
+        <span class="doctorsCardBadge text-sm">Врач</span>
+        <div class="modalZapisDoctorName">Елизавета Вячеславовна Жарик</div>
+        <div class="modalZapisDoctorText text-grey fz-lg-13">Врач – дерматолог-косметолог, трихолог</div>
+      </div>
+    </div>
+
+    <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-30">
+      <div class="d-flex gap-2 align-items-center">
+
+        <svg class="icon icon--24" style="fill: var(--grey);">
+          <use xlink:href="img/icons/icons.svg#time"></use>
+        </svg>
+
+        <span class="fz-lg-14 fw-medium">Часовой пояс: UTC+8</span>
+      </div>
+
+      <div class="d-flex align-items-center gap-3 modalZapisDateW">
+        <button class="button button--round button--sm button__round--white" type="button"
+          aria-label="Предыдущая неделя">
+          <svg class="icon icon--20 fill-transparent" style="transform: rotate(180deg); stroke-width: 1.5px;"
+            aria-hidden="true">
+            <use href="img/icons/icons.svg#btn-round-arrow"></use>
+          </svg>
+        </button>
+        <span class="fw-medium">22 июня — 28 июня</span>
+        <button class="button button--round button--sm button__round--white" type="button"
+          aria-label="Следующая неделя">
+          <svg class="icon icon--20 fill-transparent" style="stroke-width: 1.5px;" aria-hidden="true">
+            <use href="img/icons/icons.svg#btn-round-arrow"></use>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="fw-medium mb-20 text-lg">Доступное время на выбранные даты:</div>
+
+    <div class="modalZapisDays">
+      <div class="modalZapisDay">
+        <div class="modalZapisDayTitle">22 июн — Понедельник</div>
+        <div class="d-flex flex-wrap gap-2">
+          <button class="modalZapisTime" type="button">09:00</button>
+          <button class="modalZapisTime modalZapisTime--active" type="button">09:30</button>
+          <button class="modalZapisTime" type="button">10:00</button>
+          <button class="modalZapisTime" type="button">10:30</button>
+          <button class="modalZapisTime" type="button">11:00</button>
+          <button class="modalZapisTime" type="button">11:30</button>
+          <button class="modalZapisTime" type="button">12:00</button>
+          <button class="modalZapisTime" type="button">12:30</button>
+        </div>
+      </div>
+
+      <div class="modalZapisDay">
+        <div class="modalZapisDayTitle">24 июн — Среда</div>
+        <div class="d-flex flex-wrap gap-2">
+          <button class="modalZapisTime" type="button">09:00</button>
+          <button class="modalZapisTime" type="button">09:30</button>
+          <button class="modalZapisTime" type="button">10:00</button>
+          <button class="modalZapisTime" type="button">10:30</button>
+          <button class="modalZapisTime" type="button">11:00</button>
+          <button class="modalZapisTime" type="button">11:30</button>
+        </div>
+      </div>
+
+      <div class="modalZapisDay">
+        <div class="modalZapisDayTitle">26 июн — Пятница</div>
+        <div class="d-flex flex-wrap gap-2">
+          <button class="modalZapisTime" type="button">10:00</button>
+          <button class="modalZapisTime" type="button">10:30</button>
+          <button class="modalZapisTime" type="button">11:00</button>
+          <button class="modalZapisTime" type="button">12:00</button>
+          <button class="modalZapisTime" type="button">12:30</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="d-flex justify-content-between gap-2 gap-sm-3 align-items-center">
+      <button class="button button--secondary w-sm-100 modalZapisPrevBtn" type="button" data-zapis-prev>
+        <svg class="icon icon--24" style="transform: rotate(180deg);" aria-hidden="true">
+          <use href="img/icons/icons.svg#btn-arrow-right"></use>
+        </svg>
+        <span class="button__label">Назад</span>
+      </button>
+      <button class="button button--primary w-sm-100" type="button" data-zapis-next>
+        <span class="button__label">Продолжить</span>
+        <svg class="icon icon--24" style="fill: #fff;" aria-hidden="true">
+          <use href="img/icons/icons.svg#btn-arrow-right"></use>
+        </svg>
+      </button>
+    </div>
+
+  </div>
+
+  <!-- шаг 3 -->
+  <div class="modalContent modalZapisPanel">
+
+
+    <div class="modalZapisDoctorAccepted mb-40 mb-lg-30">
+      <div class="modalZapisDoctor modalZapisDoctor--selected">
+        <div class="modalZapisDoctorMedia">
+          <img src="img/admin/doctors/image-4.jpg" alt="Жарик Елизавета Вячеславовна">
+        </div>
+        <div class="modalZapisDoctorContent">
+          <span class="doctorsCardBadge text-sm">Врач</span>
+          <div class="modalZapisDoctorName">Елизавета Вячеславовна Жарик</div>
+          <div class="modalZapisDoctorText text-grey fz-lg-13">Врач – дерматолог-косметолог, трихолог</div>
+        </div>
+      </div>
+
+      <div class="modalZapisDoctorAcceptedInner">
+        <div class="fw-medium mb-3">Дата и время приёма:</div>
+        <div class="modalZapisVisit d-flex flex-wrap align-items-center gap-2 gap-sm-5">
+          <span class="modalZapisVisitItem d-flex align-items-center gap-2">
+            <svg class="icon icon--20" aria-hidden="true">
+              <use href="img/icons/icons.svg#calendar"></use>
+            </svg>
+            <span>22 июня – Понедельник</span>
+          </span>
+          <span class="modalZapisVisitItem d-flex align-items-center gap-2">
+            <svg class="icon icon--20" aria-hidden="true">
+              <use href="img/icons/icons.svg#time"></use>
+            </svg>
+            <span>09:30</span>
+          </span>
+          <span class="text-grey text-sm ms-sm-auto">Часовой пояс: UTC+8</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="modalForm">
+      <div class="fw-medium mb-20 text-lg">Ваши данные</div>
+
+      <div class="row g-0 g-sm-2 mb-20">
+        <div class="col-sm-6 mb-20 mb-sm-0">
+          <label class="text-sm mb-2 d-block" for="modalZapisFio">ФИО</label>
+          <input type="text" class="formInput" id="modalZapisFio" placeholder="Иванова Анна Ивановна"
+            autocomplete="name">
+        </div>
+        <div class="col-sm-6">
+          <label class="text-sm mb-2 d-block" for="modalZapisEmail">Электронная почта</label>
+          <input type="email" class="formInput" id="modalZapisEmail" placeholder="mail@mail.ru" autocomplete="email">
+        </div>
+      </div>
+
+
+
+      <div class="row g-2 align-items-end mb-20">
+        <div class="col-sm-6">
+          <label class="text-sm mb-2 d-block" for="modalZapisPhone">Телефон</label>
+          <input type="tel" class="formInput" id="modalZapisPhone" placeholder="+7 (___) ___-__-__" autocomplete="tel">
+        </div>
+        <div class="col-sm-6">
+          <button class="button modalZapisSendBtn d-none" type="button">
+            Выслать код подтверждения
+          </button>
+          <button class="button modalZapisSendBtn modalZapisSendBtn--active" type="button">
+            Выслать код подтверждения
+          </button>
+        </div>
+      </div>
+
+      <div class="modalZapisCode mb-20">
+        <span class="text-sm mb-2 d-block">Введите код из SMS</span>
+
+        <div class="d-flex gap-2 gap-sm-3">
+          <div class="d-flex gap-2">
+            <div class="inputW">
+              <input type="text" class="formInput text-center" maxlength="1" inputmode="numeric" placeholder="1" autocomplete="one-time-code">
+            </div>
+            <div class="inputW">
+              <input type="text" class="formInput text-center" maxlength="1" inputmode="numeric" placeholder="2" autocomplete="one-time-code">
+            </div>
+            <div class="inputW">
+              <input type="text" class="formInput text-center" maxlength="1" inputmode="numeric" placeholder="3" autocomplete="one-time-code">
+            </div>
+            <div class="inputW">
+              <input type="text" class="formInput text-center" maxlength="1" inputmode="numeric" placeholder="4" autocomplete="one-time-code">
+            </div>
+          </div>
+          <button class="button button--primary modalZapisCodeBtn min-w-200" type="button">
+            <span class="button__label">Подтвердить</span>
+            <svg class="d-block d-sm-none icon icon--24">
+              <use xlink:href="img/icons/icons.svg#checked"></use>
+            </svg>
+          </button>
+        </div>
+
+      </div>
+
+      <div class="agreement mb-40">
+        <input type="checkbox" id="modalZapisAgree">
+        <label for="modalZapisAgree">
+          <div class="rect"></div>
+          <div class="agreementText">
+            Я согласен(на) на обработку <a href="#">персональных данных</a>
+          </div>
+        </label>
+      </div>
+
+      <div class="d-flex justify-content-between gap-2 gap-sm-3 align-items-center">
+        <button class="button button--secondary w-sm-100 modalZapisPrevBtn" type="button" data-zapis-prev>
+          <svg class="icon icon--24" style="transform: rotate(180deg);" aria-hidden="true">
+            <use href="img/icons/icons.svg#btn-arrow-right"></use>
+          </svg>
+          <span class="button__label">Назад</span>
+        </button>
+        <button class="button button--primary w-sm-100" type="button">
+          <span class="button__label">Отправить заявку</span>
+        </button>
+      </div>
+    </div>
+  </div>
 </div>
 
 <!-- modalEq_1 -->

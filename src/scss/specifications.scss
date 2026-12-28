@@ -372,6 +372,12 @@ h6,
     line-height: 20px;
   }
 }
+.fz-lg-13 {
+  @media(max-width: 991px){
+    font-size: 13px;
+    line-height: normal;
+  }
+}
 
 .text-grey {
   color: var(--grey);
@@ -774,7 +780,9 @@ h6,
 .mb-20 {
   margin-bottom: 20px;
 }
-
+.mb-30 {
+  margin-bottom: 30px;
+}
 .mb-40 {
   margin-bottom: 40px;
 }

@@ -662,3 +662,128 @@ if (pricesFilters) {
 		});
 	}
 }
+
+// Форма записи на прием (пошаговая модалка #modalZapis)
+const zapisModal = document.querySelector('#modalZapis');
+
+if (zapisModal) {
+	const panels = Array.from(zapisModal.querySelectorAll('.modalZapisPanel'));
+	const steps = Array.from(zapisModal.querySelectorAll('.modalZapisStep'));
+	const chipsW = zapisModal.querySelector('[data-zapis-chips]');
+	const resetBtn = zapisModal.querySelector('[data-zapis-reset]');
+	const selectMenu = zapisModal.querySelector('.modalZapisSelectMenu');
+	const selectItems = Array.from(zapisModal.querySelectorAll('.modalZapisSelectItem'));
+
+	// Переключение шагов
+	const goToStep = (index) => {
+		panels.forEach((panel, i) => panel.classList.toggle('modalZapisPanel--active', i === index));
+		steps.forEach((step, i) => step.classList.toggle('modalZapisStep--active', i === index));
+	};
+
+	const getActiveStep = () => panels.findIndex((panel) => panel.classList.contains('modalZapisPanel--active'));
+
+	zapisModal.querySelectorAll('[data-zapis-next]').forEach((btn) => {
+		btn.addEventListener('click', () => {
+			const index = getActiveStep();
+
+			if (index < panels.length - 1) goToStep(index + 1);
+		});
+	});
+
+	zapisModal.querySelectorAll('[data-zapis-prev]').forEach((btn) => {
+		btn.addEventListener('click', () => {
+			const index = getActiveStep();
+
+			if (index > 0) goToStep(index - 1);
+		});
+	});
+
+	// Выбранные направления -> чипы
+	const getSelected = () => selectItems.filter((item) => item.classList.contains('active'));
+
+	const renderChips = () => {
+		if (!chipsW) return;
+
+		chipsW.querySelectorAll('[data-chip-value]').forEach((chip) => chip.remove());
+
+		const selected = getSelected();
+
+		selected.forEach((item) => {
+			const chip = document.createElement('button');
+
+			chip.type = 'button';
+			chip.className = 'modalZapisChip';
+			chip.dataset.chipValue = item.dataset.value;
+			chip.innerHTML = `<span>${item.textContent.trim()}</span>
+        <svg class="modalZapisChipIcon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20 20L4 4m16 0L4 20"></path>
+        </svg>`;
+
+			chipsW.insertBefore(chip, resetBtn || null);
+		});
+
+		chipsW.classList.toggle('d-none', !selected.length);
+	};
+
+	// Мультивыбор направлений в дропдауне
+	if (selectMenu) {
+		selectMenu.addEventListener('click', (e) => {
+			const item = e.target.closest('.modalZapisSelectItem');
+
+			if (!item) return;
+
+			e.stopPropagation();
+
+			item.classList.toggle('active');
+
+			renderChips();
+		});
+	}
+
+	// Удаление чипа и сброс всего выбора
+	if (chipsW) {
+		chipsW.addEventListener('click', (e) => {
+			const chip = e.target.closest('[data-chip-value]');
+
+			if (chip) {
+				const value = chip.dataset.chipValue;
+
+				selectItems.forEach((item) => {
+					if (item.dataset.value === value) item.classList.remove('active');
+				});
+
+				renderChips();
+				return;
+			}
+
+			if (e.target.closest('[data-zapis-reset]')) {
+				selectItems.forEach((item) => item.classList.remove('active'));
+
+				renderChips();
+			}
+		});
+	}
+
+	// Выбор врача по клику на карточку
+	zapisModal.querySelectorAll('.modalZapisDoctors .modalZapisDoctor').forEach((card) => {
+		const input = card.querySelector('input[type="radio"]');
+
+		if (!input) return;
+
+		card.addEventListener('click', (e) => {
+			if (e.target.closest('.modalZapisDoctorMore')) return;
+
+			input.checked = true;
+		});
+	});
+
+	// Выбор времени приема
+	const times = Array.from(zapisModal.querySelectorAll('.modalZapisTime'));
+
+	times.forEach((time) => {
+		time.addEventListener('click', () => {
+			times.forEach((item) => item.classList.remove('modalZapisTime--active'));
+			time.classList.add('modalZapisTime--active');
+		});
+	});
+}

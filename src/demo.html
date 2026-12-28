@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ru">
 @@include('html/head.html',{
-	"title":"Демо компонентов"
+"title":"Демо компонентов"
 })
 
 <body>
@@ -10,9 +10,23 @@
 		@@include('html/header.html',{})
 		<main class="main">
 
+
+
+
 			<!-- Компоненты: Текст -->
 			<section class="pb-0">
 				<div class="container">
+
+					<h2 class="h2 mb-4">Модалки</h2>
+					<div class="d-flex gap-3 flex-wrap mb-5">
+						<button class="button button--primary" data-fancybox data-src="#modalReview">
+							Отзыв
+						</button>
+						<button class="button button--primary" data-fancybox data-src="#modalZapis">
+							Запись на прием
+						</button>
+					</div>
+
 					<h2 class="h2 mb-4">Текст</h2>
 					<div class="row g-4">
 						<div class="col-lg-6">
@@ -93,7 +107,8 @@
 					</div>
 
 					<!-- White -->
-					<div class="d-flex flex-wrap align-items-center gap-3 mb-4 p-3 rounded-4" style="background-color: var(--light10); width: fit-content;">
+					<div class="d-flex flex-wrap align-items-center gap-3 mb-4 p-3 rounded-4"
+						style="background-color: var(--light10); width: fit-content;">
 						<button type="button" class="button button--white">
 							<span>Загрузить ещё</span>
 						</button>
@@ -145,10 +160,12 @@
 						<button type="button" class="button button--round button--light button--sm" aria-label="Добавить">
 							<i class="fa-solid fa-plus"></i>
 						</button>
-						<button type="button" class="button button--round button--light button--sm button--hover" aria-label="Добавить">
+						<button type="button" class="button button--round button--light button--sm button--hover"
+							aria-label="Добавить">
 							<i class="fa-solid fa-plus"></i>
 						</button>
-						<button type="button" class="button button--round button--light button--sm button--pressed" aria-label="Добавить">
+						<button type="button" class="button button--round button--light button--sm button--pressed"
+							aria-label="Добавить">
 							<i class="fa-solid fa-plus"></i>
 						</button>
 						<button type="button" class="button button--round button--light button--sm" aria-label="Убрать">
@@ -160,7 +177,8 @@
 					</div>
 
 					<!-- Dropdown (Menu Item) -->
-					<div class="d-flex flex-wrap align-items-center gap-3 mb-4 p-3 rounded-4" style="background-color: var(--light10); width: fit-content;">
+					<div class="d-flex flex-wrap align-items-center gap-3 mb-4 p-3 rounded-4"
+						style="background-color: var(--light10); width: fit-content;">
 						<button type="button" class="button button--dropdown">
 							<span>Menu Item</span>
 							<i class="fa-solid fa-chevron-down button__icon"></i>
@@ -176,7 +194,8 @@
 					</div>
 
 					<!-- Читать полностью / Свернуть -->
-					<div class="d-flex flex-wrap align-items-center gap-4 p-3 rounded-4" style="background-color: var(--light5); width: fit-content;">
+					<div class="d-flex flex-wrap align-items-center gap-4 p-3 rounded-4"
+						style="background-color: var(--light5); width: fit-content;">
 						<button type="button" class="button button--link">
 							<span class="button__label">Читать полностью</span>
 							<span class="button__round">

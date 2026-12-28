@@ -31,6 +31,9 @@
   font-size: 16px;
   line-height: 24px;
   transition: background-color .2s linear, border-color .2s linear;
+  &.show {
+    background-color: #fff;
+  }
 
   &::placeholder {
     color: var(--grey);
@@ -121,4 +124,44 @@
   appearance: none;
   -webkit-appearance: none;
   -moz-appearance: none;
+}
+
+.formText {
+  width: 100%;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding-left: 20px;
+  padding-right: 20px;
+  background: var(--light10);
+  border-radius: 32px;
+  height: 115px;
+  border: 1px solid var(--light10);
+
+  &::placeholder {
+    color: var(--grey);
+  }
+
+  &:hover,
+  &.formInput--hover {
+    border-color: var(--border);
+  }
+
+  &:focus {
+    border-width: 2px;
+    border-color: var(--aquamarine);
+     padding: 19px 19px;
+     background-color: #fff;
+  }
+
+}
+#modalRevNegative {
+  padding-top: 75px;
+  @media(max-width: 991px){
+    padding-top: 65px;
+  }
+}
+#modalSended .modalDescr {
+  @media(max-width: 991px){
+    max-width: 200px;
+  }
 }

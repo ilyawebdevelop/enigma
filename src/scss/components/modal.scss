@@ -7,6 +7,7 @@
   padding: 40px 80px;
   height: fit-content;
 
+
   .is-close-btn {
     width: 36px;
     height: 36px;
@@ -15,7 +16,8 @@
     margin-right: 30px;
     margin-top: 30px;
     color: var(--aquamarine);
-    @media(max-width: 991px){
+
+    @media(max-width: 991px) {
       margin-top: 20px;
       margin-right: 20px;
     }
@@ -118,7 +120,8 @@
   .modalHead {
     padding-right: 80px;
     padding-left: 80px;
-    @media(max-width: 767px){
+
+    @media(max-width: 767px) {
       padding-bottom: 20px;
       border-bottom: 1px solid var(--border);
       padding-left: 20px;
@@ -140,5 +143,649 @@
       padding-right: 20px;
       padding-bottom: 20px;
     }
+  }
+}
+
+.modalReview {
+  @media(max-width: 767px) {
+    border-radius: 32px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 80px;
+  }
+
+}
+
+.modalReview {
+  .reviews .reviewsRatingLink {
+    font-size: 11px;
+    display: block;
+  }
+
+  .reviews .reviewsRatingLabel {
+    font-size: 11px;
+    text-overflow: unset;
+    overflow: visible;
+  }
+
+  .reviews .reviewsRatings {
+    justify-self: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 16px;
+    row-gap: 16px;
+
+    @media(max-width: 575px) {
+      flex-direction: column;
+    }
+  }
+}
+
+// modalZapis — пошаговая форма записи на прием
+.modalZapis {
+  border-radius: 0;
+
+  @media(max-width: 991px) {
+    background-color: var(--light5);
+  }
+
+  @media(max-width: 767px) {
+    padding: 24px 20px 20px;
+  }
+
+  .is-close-btn {
+    @media(max-width: 991px) {
+      background-color: #fff;
+    }
+  }
+
+  .modalHead {
+    @media(max-width: 767px) {
+      padding-left: 0;
+      padding-right: 44px;
+      text-align: start;
+    }
+  }
+
+  .button--secondary {
+    @media(max-width: 991px) {
+      background-color: var(--white);
+    }
+  }
+
+  .button.min-w-160 {
+    @media(max-width: 575px) {
+      min-width: unset;
+    }
+  }
+}
+
+.modalZapisSteps {
+  display: flex;
+  align-items: center;
+  column-gap: 4px;
+
+  @media(max-width: 991px) {
+    justify-content: flex-start;
+    width: calc(100% + 40px);
+    overflow-x: auto;
+    scrollbar-width: none;
+    margin-right: -20px;
+    margin-left: -20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    -webkit-overflow-scrolling: touch;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+}
+
+.modalZapisStep {
+  display: flex;
+  align-items: center;
+  column-gap: 12px;
+  flex-shrink: 0;
+  padding: 8px 24px 8px 8px;
+  border-radius: 32px;
+  color: var(--black);
+  white-space: nowrap;
+  transition: background-color .2s linear, color .2s linear;
+  font-weight: 500;
+
+  @media(max-width: 991px) {
+    background: #fff;
+    padding: 4px 20px 4px 4px;
+  }
+
+  &--active {
+    background-color: var(--aquamarine);
+    color: var(--white);
+
+    .modalZapisStepNum {
+      background-color: var(--white);
+      color: var(--aquamarine);
+    }
+  }
+}
+
+.modalZapisStepNum {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: var(--light10);
+  color: var(--grey);
+  font-size: 20px;
+  line-height: 180%;
+  text-align: center;
+  font-weight: $regular;
+  transition: background-color .2s linear, color .2s linear;
+}
+
+.modalZapisPanel {
+  display: none;
+
+  &--active {
+    display: block;
+  }
+}
+
+.modalZapisChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.modalZapisChip {
+  display: inline-flex;
+  align-items: center;
+  column-gap: 8px;
+  height: 40px;
+  padding: 0 24px 0 24px;
+  border-radius: 32px;
+  background-color: var(--aquamarine);
+  color: var(--white);
+  font-family: var(--font-family);
+  font-size: 14px;
+  line-height: 20px;
+  transition: background-color .2s linear;
+
+  @media(max-width: 991px) {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  &:hover {
+    background-color: var(--aquamarine-dark);
+  }
+}
+
+.modalZapisChipReset {
+  display: inline-flex;
+  align-items: center;
+  column-gap: 8px;
+  height: 40px;
+  padding: 0 14px 0 16px;
+  border-radius: 32px;
+  background-color: var(--light10);
+  color: var(--black);
+  font-family: var(--font-family);
+  font-size: 14px;
+  line-height: 20px;
+  transition: background-color .2s linear;
+
+  .modalZapisChipIcon {
+    color: var(--grey);
+  }
+
+  &:hover {
+    background-color: var(--border);
+  }
+}
+
+.modalZapisChipIcon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2px;
+}
+
+.modalZapisSelect {
+  width: 100%;
+
+  &Btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 16px;
+    cursor: pointer;
+
+    .icon {
+      color: var(--grey);
+      transition: transform .2s linear;
+    }
+
+    &:focus {
+      padding: 0 22px;
+      border-width: 2px;
+      border-color: var(--aquamarine);
+    }
+
+    &.show .icon {
+      transform: rotate(180deg);
+    }
+  }
+
+  &Label {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    color: var(--grey);
+  }
+
+  &Menu {
+    --bs-dropdown-bg: var(--white);
+    --bs-dropdown-border-width: 0;
+    --bs-dropdown-border-radius: 24px;
+    --bs-dropdown-min-width: 100%;
+    --bs-dropdown-padding-x: 8px;
+    --bs-dropdown-padding-y: 8px;
+    --bs-dropdown-spacer: 8px;
+    --bs-dropdown-font-size: 14px;
+    --bs-dropdown-color: var(--black);
+    --bs-dropdown-link-color: var(--black);
+    --bs-dropdown-link-hover-color: var(--aquamarine);
+    --bs-dropdown-link-hover-bg: var(--light5);
+    --bs-dropdown-link-active-color: var(--aquamarine);
+    --bs-dropdown-link-active-bg: transparent;
+    --bs-dropdown-item-padding-x: 16px;
+    --bs-dropdown-item-padding-y: 10px;
+    --bs-dropdown-item-border-radius: 16px;
+    --bs-dropdown-box-shadow: 0 4px 24px rgba(51, 51, 51, .08);
+  }
+
+  &Item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 16px;
+
+    &::after {
+      content: '';
+      width: 14px;
+      height: 14px;
+      flex-shrink: 0;
+      background-color: currentColor;
+      -webkit-mask: url('@img/icons/checked.svg') center / contain no-repeat;
+      mask: url('@img/icons/checked.svg') center / contain no-repeat;
+      opacity: 0;
+      transition: opacity .2s linear;
+    }
+
+    &.active {
+      color: var(--aquamarine);
+
+      &::after {
+        opacity: 1;
+      }
+    }
+  }
+}
+
+.modalZapisNote {
+
+  svg {
+    color: var(--grey);
+  }
+}
+
+// .icon.modalZapisArrow {
+//   fill: #fff;
+//   stroke: transparent;
+//   stroke-width: 1.5px;
+// }
+
+.modalZapisDoctors {
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+  // max-height: 420px;
+  margin-bottom: 20px;
+  padding-right: 8px;
+
+  @media(max-width: 991px) {
+    padding-right: 0;
+    row-gap: 12px;
+    margin-bottom: 12px;
+  }
+
+  .modalZapisDoctor {
+    cursor: pointer;
+  }
+}
+
+.modalZapisDoctor {
+  display: flex;
+  align-items: flex-start;
+  column-gap: 40px;
+  padding: 24px;
+  border-radius: 40px;
+  background-color: var(--light5);
+
+  @media(max-width: 991px) {
+    background-color: #fff;
+
+  }
+
+  @media(max-width: 767px) {
+    column-gap: 16px;
+  }
+
+  @media(max-width: 575px) {
+    margin-left: -20px;
+    margin-right: -20px;
+  }
+
+  &--selected {
+    column-gap: 20px;
+    @media(max-width: 575px){
+      column-gap: 16px;
+    }
+
+    .modalZapisDoctorMedia {
+      width: 100px;
+      height: 120px;
+    }
+
+    .modalZapisDoctorContent {
+      min-height: unset;
+    }
+  }
+}
+
+.modalZapisDoctorMedia {
+  border: 1px solid var(--light10);
+  position: relative;
+  flex-shrink: 0;
+  width: 140px;
+  height: 168px;
+  border-radius: 24px;
+  overflow: hidden;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .doctorsCardBadge {
+    top: 6px;
+    left: 6px;
+    padding: 2px 8px;
+    font-size: 11px;
+    line-height: 16px;
+  }
+
+  @media(max-width: 575px) {
+    width: 100px;
+    height: 120px;
+  }
+}
+
+.modalZapisDoctorContent {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  row-gap: 12px;
+  padding-top: 10px;
+  min-height: 168px;
+
+  @media(max-width: 991px) {
+    row-gap: 8px;
+    min-height: unset;
+  }
+
+  .doctorsCardBadge {
+    position: static;
+    padding: 4px 12px;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 133%;
+    letter-spacing: 0.02em;
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+.modalZapisDoctorName {
+  font-weight: $medium;
+  font-size: 20px;
+  line-height: 140%;
+
+  @media(max-width: 991px) {
+    font-size: 16px;
+    line-height: 22px;
+  }
+}
+
+.modalZapisDoctorMore {
+  display: inline-flex;
+  align-items: center;
+  column-gap: 16px;
+  width: fit-content;
+  margin-top: auto;
+  color: var(--aquamarine);
+
+  @media(max-width: 991px) {
+    font-size: 14px;
+  }
+
+  .button__round {
+    background-color: var(--white);
+
+    @media(max-width: 991px) {
+      background-color: var(--light5);
+    }
+  }
+
+  &:hover {
+    color: var(--aquamarine-dark);
+
+    .button__round {
+      background-color: var(--aquamarine);
+      color: var(--white);
+
+      .icon {
+        stroke: #fff;
+      }
+    }
+  }
+}
+
+.modalZapisDoctorCheck {
+  flex-shrink: 0;
+  margin-left: auto;
+  margin-top: auto;
+  cursor: pointer;
+
+  input {
+    display: none;
+
+    &:checked+.modalZapisDoctorCheckRect {
+      background-color: var(--aquamarine);
+
+      svg {
+        fill: var(--celadon);
+      }
+    }
+  }
+}
+
+.modalZapisDoctorCheckRect {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: var(--light10);
+  transition: background-color .2s linear;
+
+  svg {
+    width: 20px;
+    height: 20px;
+    fill: var(--grey);
+    transition: fill .2s linear;
+  }
+
+}
+
+.modalZapisDays {
+  display: flex;
+  flex-direction: column;
+  row-gap: 24px;
+  // max-height: 360px;
+  margin-bottom: 40px;
+  // overflow-y: auto;
+  // scrollbar-width: thin;
+  // scrollbar-color: var(--aquamarine) transparent;
+
+  // &::-webkit-scrollbar {
+  //   width: 4px;
+  // }
+
+  // &::-webkit-scrollbar-track {
+  //   background: transparent;
+  // }
+
+  // &::-webkit-scrollbar-thumb {
+  //   border-radius: 999px;
+  //   background-color: var(--aquamarine);
+  // }
+
+  // @media(max-width: 767px) {
+  //   max-height: 300px;
+  // }
+}
+
+.modalZapisDay {
+  display: flex;
+  flex-direction: column;
+  row-gap: 12px;
+}
+
+.modalZapisDayTitle {
+  font-weight: $medium;
+}
+
+.modalZapisDateW {
+  @media(max-width: 575px) {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+.modalZapisTime {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 68px;
+  height: 45px;
+  padding: 0 12px;
+  border-radius: 100px;
+  background-color: var(--light10);
+  transition: background-color .2s linear, color .2s linear;
+
+  &:hover {
+    background-color: var(--celadon);
+  }
+
+  &--active,
+  &--active:hover {
+    background-color: var(--aquamarine);
+    color: var(--white);
+  }
+}
+
+.modalZapisVisitItem {
+  font-size: 14px;
+  line-height: 20px;
+
+  svg {
+    color: #A5ADAD;
+  }
+}
+
+.modalZapisSendBtn {
+  margin-top: auto;
+  display: block;
+  position: relative;
+  bottom: 0px;
+  color: var(--grey);
+
+  &:hover {
+    color: var(--aquamarine);
+  }
+
+  &--active {
+    color: var(--aquamarine);
+
+    &:hover {
+      color: var(--black);
+    }
+  }
+}
+
+.modalZapisDoctorAccepted {
+  border: 1px solid var(--border);
+  border-radius: 40px;
+  background: var(--light5);
+
+  @media(max-width: 575px) {
+    margin-left: -20px;
+    margin-right: -20px;
+    border-radius: 0;
+    border-top: none;
+  }
+
+  .modalZapisDoctor {
+    background-color: #fff;
+    border: 1px solid var(--border);
+
+    @media(max-width: 575px) {
+      border: none;
+      margin-left: 0;
+      margin-right: 0;
+    }
+
+  }
+}
+
+.modalZapisDoctorAcceptedInner {
+  padding-left: 24px;
+  padding-right: 24px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+
+  @media(max-width: 991px) {
+    padding-bottom: 30px;
+  }
+}
+
+.modalZapisCode {
+  .formInput {
+    padding-left: 10px;
+    padding-right: 10px;
   }
 }
