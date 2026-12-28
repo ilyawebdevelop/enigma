@@ -72,7 +72,7 @@
 					<svg class="icon icon--20"><use href="img/icons/icons.svg#phone"></use></svg>
 					<span>+7 (3952) 43-81-69</span>
 				</a>
-				<button class="button button--white header__callback" type="button">
+				<button class="button button--white header__callback" type="button" data-fancybox data-src="#modalOrder">
 					<svg class="icon icon--20 button__icon"><use href="img/icons/icons.svg#message"></use></svg>
 					<span>Написать нам</span>
 				</button>
@@ -101,7 +101,7 @@
 			<a class="button button--white header__nav-btn" href="#">
 				<span>Акции</span>
 			</a>
-			<a class="button button--primary header__nav-btn headerBtnOrder" href="#">
+			<a class="button button--primary header__nav-btn headerBtnOrder" href="#" data-fancybox data-src="#modalZapis">
 				<svg class="icon icon--20 button__icon button__icon--white"><use href="img/icons/icons.svg#calendar"></use></svg>
 				<span>Записаться</span>
 			</a>
@@ -1432,10 +1432,80 @@
 </footer>
 		<!-- modal -->
 <!-- order -->
-<div class="modal" id="modalOrder">
+<div class="modal modalOrder modal--800" id="modalOrder">
+
+  <div class="modalHead mb-40 mb-md-20">
+    <h2 class="h2 h2--lg-h3 text-center mb-lg-12 mb-20">Обратная связь</h2>
+    <button data-fancybox-close class="f-button is-close-btn" title="Close"><svg xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24" tabindex="-1">
+        <path d="M20 20L4 4m16 0L4 20"></path>
+      </svg>
+    </button>
+    <p class="text-center mx-auto fz-lg-14" style="max-width: 480px;">
+      Оставьте контактные данные. Администратор свяжется с вами и поможет выбрать удобное время приема.
+    </p>
+  </div>
+
+  <div class="modalContent">
+
+    <div class="modalForm">
+      <div class="inputW mb-20">
+        <span class="d-block mb-2 text-sm">Ваше имя</span>
+        <input type="text" class="formInput" placeholder="Как к вам обращаться">
+      </div>
+      <div class="row g-3 mb-40 mb-lg-20">
+        <div class="col-lg-6">
+          <span class="d-block mb-2 text-sm">Телефон</span>
+          <input type="tel" class="formInput" placeholder="+7 (___) ___-__-__">
+        </div>
+        <div class="col-lg-6">
+          <span class="d-block mb-2 text-sm">Электронная почта</span>
+          <input type="email" class="formInput" placeholder="">
+        </div>
+      </div>
+
+
+      <div class="d-flex justify-content-between gap-3 align-items-center flex-column flex-sm-row">
+        <div class="agreement">
+          <input type="checkbox" id="modalOrderAgree">
+          <label for="modalOrderAgree">
+            <div class="rect"></div>
+            <div class="agreementText">
+              Я согласен(на) на обработку <a href="#">персональных данных</a>
+            </div>
+          </label>
+        </div>
+        <button class="button button--primary formBtn min-w-200 w-sm-100 mt-3 mt-sm-0">
+          Отправить
+        </button>
+      </div>
+
+
+    </div>
+  </div>
+  <div class="modalFooter">
+    <div class="d-flex flex-column align-items-center gap-2">
+      <span>Или позвоните нам</span>
+      <a class="footer__contact footer__contact--phone" href="tel:+73952438169">
+        <span class="footer__contact-icon">
+          <svg class="icon icon--15">
+            <use href="img/icons/icons.svg#phone"></use>
+          </svg>
+        </span>
+        <span>+7 (3952) 43-81-69</span>
+      </a>
+      <div class="text-sm text-grey">
+        Ежедневно, с 8:00 до 20:00
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- zapis -->
+<div class="modal modal--800" id="modalZapis">
 
   <div class="modalHead">
-    <h2 class="h2">Оставьте заявку</h2>
+    <h2 class="h2"><span>Запись</span> на прием</h2>
     <button data-fancybox-close class="f-button is-close-btn" title="Close"><svg xmlns="http://www.w3.org/2000/svg"
         viewBox="0 0 24 24" tabindex="-1">
         <path d="M20 20L4 4m16 0L4 20"></path>
@@ -1443,27 +1513,6 @@
     </button>
   </div>
 
-  <div class="modalContent">
-    <p class="modalDescr">
-      Оставьте заявку на бесплатную консультацию и наши специалисты ответят на все Ваши вопросы
-    </p>
-    <div class="modalForm">
-      <div class="inputW">
-        <input type="text" class="formInput" placeholder="Как вас зовут?">
-      </div>
-      <div class="inputW">
-        <input type="tel" class="formInput" placeholder="+7 (___) ___-__-__" inputmode="text">
-      </div>
-      <button class="button button--blue formBtn">
-        Отправить заявку
-      </button>
-      <div class="agreement">
-        <p>
-          Нажимая кнопку выше, вы даёте согласие на обработку своих персональных данных.
-        </p>
-      </div>
-    </div>
-  </div>
 </div>
 
 <!-- modalEq_1 -->
@@ -1568,7 +1617,7 @@
     <div class="d-flex gap-2 justify-content-between mb-4 pb-0 pb-lg-3 modalEqHead">
       <div class="d-flex flex-column gap-2">
         <div class="text-aqua fw-medium">
-         Oligio (Олиджио)
+          Oligio (Олиджио)
         </div>
         <h3>
           Монополярный RF-термолифтинг

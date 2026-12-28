@@ -12,7 +12,7 @@
 
 	<link rel="stylesheet" href="css/style.min.css">
 
-	<title>Спасибо!</title>
+	<title>Поиск</title>
 </head>
 
 <body>
@@ -72,7 +72,7 @@
 					<svg class="icon icon--20"><use href="img/icons/icons.svg#phone"></use></svg>
 					<span>+7 (3952) 43-81-69</span>
 				</a>
-				<button class="button button--white header__callback" type="button">
+				<button class="button button--white header__callback" type="button" data-fancybox data-src="#modalOrder">
 					<svg class="icon icon--20 button__icon"><use href="img/icons/icons.svg#message"></use></svg>
 					<span>Написать нам</span>
 				</button>
@@ -101,7 +101,7 @@
 			<a class="button button--white header__nav-btn" href="#">
 				<span>Акции</span>
 			</a>
-			<a class="button button--primary header__nav-btn headerBtnOrder" href="#">
+			<a class="button button--primary header__nav-btn headerBtnOrder" href="#" data-fancybox data-src="#modalZapis">
 				<svg class="icon icon--20 button__icon button__icon--white"><use href="img/icons/icons.svg#calendar"></use></svg>
 				<span>Записаться</span>
 			</a>
@@ -274,20 +274,210 @@
     </ul>
   </div>
 </div>
-			<section class="thanks sect pt-40 pt-lg-30">
+			<section class="sect pt-40 pt-lg-30">
   <div class="container">
-    <h1 class=" mb-4 mb-lg-2">Спасибо!</h1>
-    <div class="text-lg mb-40 mb-lg-30 fz-lg-16">
-      Спасибо! Наши менеджеры свяжутся с вами в ближайшее время
+
+    <div class="mb-3 mb-lg-4 pb-3">
+      <h1>
+        Поиск
+      </h1>
     </div>
-    <a class="button button--primary w-sm-100" href="#" data-fancybox data-src="#modalReview">
-      <span class="button__icon">
-        <svg class="icon icon--20" aria-hidden="true">
-          <use href="img/icons/icons.svg#home"></use>
-        </svg>
-      </span>
-      <span class="button__label">На главную</span>
-    </a>
+
+
+    <form class="w-100 position-relative mb-40 mb-lg-30 mb-40 mb-lg-30" action="#" role="search">
+      <input class="formInput formInput--search formInput--focus" type="text" name="s" placeholder="Поиск по сайту"
+        value="Текст для поиска">
+      <svg class="icon icon--24 formInputIcon">
+        <use href="img/icons/icons.svg#search"></use>
+      </svg>
+    </form>
+
+    <nav class="nav mb-3 mb-lg-4 pb-3">
+      <ul class="d-flex">
+        <li class="active">
+          <a href="#">Все</a>
+        </li>
+        <li>
+          <a href="#">Новости месяца</a>
+        </li>
+        <li>
+          <a href="#">Имплантация</a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="mb-80 mb-lg-60">
+      <h2 class="mb-40 mb-lg-30">
+        Направления и услуги
+      </h2>
+      <div class="d-flex flex-column">
+        <div class="d-flex flex-column gap-2 gap-sm-3 mb-40 mb-lg-30">
+          <a href="#" class="h4 fw-normal h4-sm-16 fw-sm-500">
+            ФДТ в Иркутске (фотодинамическая терапия). Аппарат Revixan (Ревиксиан)
+          </a>
+          <div class="searchCardDescr">
+            Фотодинамическая терапия — это инновационный метод в дерматологии и косметологии, который сочетает
+            применение
+            светочувствительных веществ (фотосенсибилизаторов) и воздействие светом определенной длины волны. В нашей
+            клинике мы используем аппарат Revixan (Ревиксан) — современную российскую систему применяемую для лечения
+            акне, купероза, пигментации и возрастных изменений кожи.
+          </div>
+        </div>
+        <div class="d-flex flex-column gap-2 gap-sm-3 mb-40 mb-lg-30">
+          <a href="#" class="h4 fw-normal h4-sm-16 fw-sm-500">
+            ФДТ в Иркутске (фотодинамическая терапия). Аппарат Revixan (Ревиксиан) ФДТ в Иркутске (фотодинамическая
+            терапия). Аппарат Revixan (Ревиксиан)
+          </a>
+          <div class="searchCardDescr">
+            Фотодинамическая терапия — это инновационный метод в дерматологии и косметологии, который сочетает
+            применение
+            светочувствительных веществ (фотосенсибилизаторов) и воздействие светом определенной длины волны. В нашей
+            клинике мы используем аппарат Revixan (Ревиксан) — современную российскую систему применяемую для лечения
+            акне, купероза, пигментации и возрастных изменений кожи.
+          </div>
+        </div>
+        <div class="d-flex flex-column gap-2 gap-sm-3 mb-40 mb-lg-30">
+          <a href="#" class="h4 fw-normal h4-sm-16 fw-sm-500">
+            ФДТ в Иркутске (фотодинамическая терапия).
+          </a>
+          <div class="searchCardDescr">
+            Фотодинамическая терапия — это инновационный метод в дерматологии и косметологии, который сочетает
+            применение
+          </div>
+        </div>
+      </div>
+      <button class="button button--white w-sm-100 min-w-240 mx-auto d-block" type="button">
+        <span class="button__label">Загрузить ещё</span>
+      </button>
+    </div>
+
+    <div class="mb-80 mb-lg-60">
+      <h2 class="mb-40 mb-lg-30">
+        Специалисты
+      </h2>
+      <div class="d-flex flex-column">
+        <div class="d-flex flex-column gap-3 mb-40 mb-lg-30">
+          <span>Информация о методах диагностики и лечения будет добавлена после уточнения данных.</span>
+          <div class="d-flex gap-1 gap-sm-2 flex-wrap">
+            <a href="#" class="h6 fw-medium">Алла Петровна Бриль</a>
+            <div class="text-grey fz-lg-14">
+              Врач – дерматолог-косметолог,
+              главный врач
+            </div>
+          </div>
+        </div>
+        <div class="d-flex flex-column gap-3 mb-40 mb-lg-30">
+          <span>Информация о методах диагностики и лечения</span>
+          <div class="d-flex gap-1 gap-sm-2 flex-wrap">
+            <a href="#" class="h6 fw-medium">Алла Петровна Бриль</a>
+            <div class="text-grey fz-lg-14">
+              Врач – дерматолог-косметолог
+            </div>
+          </div>
+        </div>
+        <div class="d-flex flex-column gap-3 mb-40 mb-lg-30">
+          <span>Информация о методах диагностики и лечения будет добавлена после уточнения данных.</span>
+          <div class="d-flex gap-1 gap-sm-2 flex-wrap">
+            <a href="#" class="h6 fw-medium">Алла Петровна Бриль</a>
+            <div class="text-grey fz-lg-14">
+              Врач – дерматолог-косметолог,
+              главный врач
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="button button--white w-sm-100 min-w-240 mx-auto d-block" type="button">
+        <span class="button__label">Загрузить ещё</span>
+      </button>
+    </div>
+
+    <div class="mb-80 mb-lg-60">
+      <h2 class="mb-40 mb-lg-30">
+        Акции
+      </h2>
+      <div class="d-flex flex-column">
+        <div class="d-flex flex-column gap-2 gap-sm-3 mb-40 mb-lg-30">
+          <a href="#" class="h4 fw-normal h4-sm-16 fw-sm-500">
+            Абонемент на массаж тела со скидкой до 20%
+          </a>
+          <div class="searchCardDescr">
+            Фотодинамическая терапия — это инновационный метод в дерматологии и косметологии, который сочетает
+            применение светочувствительных веществ (фотосенсибилизаторов) и воздействие светом определенной длины волны.
+            В нашей клинике мы используем аппарат Revixan (Ревиксан) — современную российскую систему применяемую для
+            лечения акне, купероза, пигментации и возрастных изменений кожи.
+          </div>
+        </div>
+        <div class="d-flex flex-column gap-2 gap-sm-3 mb-40 mb-lg-30">
+          <a href="#" class="h4 fw-normal h4-sm-16 fw-sm-500">
+            ФДТ в Иркутске (фотодинамическая терапия). Аппарат Revixan (Ревиксиан) ФДТ в Иркутске (фотодинамическая
+            терапия). Аппарат Revixan (Ревиксиан)
+          </a>
+          <div class="searchCardDescr">
+            Фотодинамическая терапия — это инновационный метод в дерматологии и косметологии, который сочетает
+            применение
+            светочувствительных веществ (фотосенсибилизаторов) и воздействие светом определенной длины волны. В нашей
+            клинике мы используем аппарат Revixan (Ревиксан) — современную российскую систему применяемую для лечения
+            акне, купероза, пигментации и возрастных изменений кожи.
+          </div>
+        </div>
+        <div class="d-flex flex-column gap-2 gap-sm-3 mb-40 mb-lg-30">
+          <a href="#" class="h4 fw-normal h4-sm-16 fw-sm-500">
+            ФДТ в Иркутске (фотодинамическая терапия).
+          </a>
+          <div class="searchCardDescr">
+            Фотодинамическая терапия — это инновационный метод в дерматологии и косметологии, который сочетает
+            применение
+          </div>
+        </div>
+      </div>
+      <button class="button button--white w-sm-100 min-w-240 mx-auto d-block" type="button">
+        <span class="button__label">Загрузить ещё</span>
+      </button>
+    </div>
+
+    <div>
+      <h2 class="mb-40 mb-lg-30">
+        Новости и публикации
+      </h2>
+      <div class="d-flex flex-column">
+        <div class="d-flex flex-column gap-2 mb-40 mb-lg-30">
+          <div class="d-flex flex-column gap-1">
+            <a href="#" class="h4 fw-normal h4-sm-16 fw-sm-500">
+              Инъекционная косметология: подробно о процедурах, мифах и аппаратных альтернативах
+            </a>
+            <div class="text-grey fz-lg-14">
+              20.11.2026
+            </div>
+          </div>
+          <div class="searchCardDescr">
+            Фотодинамическая терапия — это инновационный метод в дерматологии и косметологии, который сочетает
+            применение светочувствительных веществ (фотосенсибилизаторов) и воздействие светом определенной длины волны.
+            В нашей клинике мы используем аппарат Revixan (Ревиксан) — современную российскую систему применяемую для
+            лечения акне, купероза, пигментации и возрастных изменений кожи.
+          </div>
+        </div>
+        <div class="d-flex flex-column gap-2 mb-40 mb-lg-30">
+          <div class="d-flex flex-column gap-1">
+            <a href="#" class="h4 fw-normal h4-sm-16 fw-sm-500">
+              Инъекционная косметология: подробно о процедурах, мифах и аппаратных альтернативах Инъекционная косметология: подробно о процедурах, мифах и аппаратных альтернативах
+            </a>
+            <div class="text-grey fz-lg-14">
+              20.11.2026
+            </div>
+          </div>
+          <div class="searchCardDescr">
+            Фотодинамическая терапия — это инновационный метод в дерматологии и косметологии, который сочетает
+            применение светочувствительных веществ (фотосенсибилизаторов) и воздействие светом определенной длины волны.
+            В нашей клинике мы используем аппарат Revixan (Ревиксан) — современную российскую систему применяемую для
+            лечения акне, купероза, пигментации и возрастных изменений кожи.
+          </div>
+        </div>
+      </div>
+      <button class="button button--white w-sm-100 min-w-240 mx-auto d-block" type="button">
+        <span class="button__label">Загрузить ещё</span>
+      </button>
+    </div>
+
   </div>
 </section>			
 		</main>
@@ -430,10 +620,80 @@
 </footer>
 		<!-- modal -->
 <!-- order -->
-<div class="modal" id="modalOrder">
+<div class="modal modalOrder modal--800" id="modalOrder">
+
+  <div class="modalHead mb-40 mb-md-20">
+    <h2 class="h2 h2--lg-h3 text-center mb-lg-12 mb-20">Обратная связь</h2>
+    <button data-fancybox-close class="f-button is-close-btn" title="Close"><svg xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24" tabindex="-1">
+        <path d="M20 20L4 4m16 0L4 20"></path>
+      </svg>
+    </button>
+    <p class="text-center mx-auto fz-lg-14" style="max-width: 480px;">
+      Оставьте контактные данные. Администратор свяжется с вами и поможет выбрать удобное время приема.
+    </p>
+  </div>
+
+  <div class="modalContent">
+
+    <div class="modalForm">
+      <div class="inputW mb-20">
+        <span class="d-block mb-2 text-sm">Ваше имя</span>
+        <input type="text" class="formInput" placeholder="Как к вам обращаться">
+      </div>
+      <div class="row g-3 mb-40 mb-lg-20">
+        <div class="col-lg-6">
+          <span class="d-block mb-2 text-sm">Телефон</span>
+          <input type="tel" class="formInput" placeholder="+7 (___) ___-__-__">
+        </div>
+        <div class="col-lg-6">
+          <span class="d-block mb-2 text-sm">Электронная почта</span>
+          <input type="email" class="formInput" placeholder="">
+        </div>
+      </div>
+
+
+      <div class="d-flex justify-content-between gap-3 align-items-center flex-column flex-sm-row">
+        <div class="agreement">
+          <input type="checkbox" id="modalOrderAgree">
+          <label for="modalOrderAgree">
+            <div class="rect"></div>
+            <div class="agreementText">
+              Я согласен(на) на обработку <a href="#">персональных данных</a>
+            </div>
+          </label>
+        </div>
+        <button class="button button--primary formBtn min-w-200 w-sm-100 mt-3 mt-sm-0">
+          Отправить
+        </button>
+      </div>
+
+
+    </div>
+  </div>
+  <div class="modalFooter">
+    <div class="d-flex flex-column align-items-center gap-2">
+      <span>Или позвоните нам</span>
+      <a class="footer__contact footer__contact--phone" href="tel:+73952438169">
+        <span class="footer__contact-icon">
+          <svg class="icon icon--15">
+            <use href="img/icons/icons.svg#phone"></use>
+          </svg>
+        </span>
+        <span>+7 (3952) 43-81-69</span>
+      </a>
+      <div class="text-sm text-grey">
+        Ежедневно, с 8:00 до 20:00
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- zapis -->
+<div class="modal modal--800" id="modalZapis">
 
   <div class="modalHead">
-    <h2 class="h2">Оставьте заявку</h2>
+    <h2 class="h2"><span>Запись</span> на прием</h2>
     <button data-fancybox-close class="f-button is-close-btn" title="Close"><svg xmlns="http://www.w3.org/2000/svg"
         viewBox="0 0 24 24" tabindex="-1">
         <path d="M20 20L4 4m16 0L4 20"></path>
@@ -441,27 +701,6 @@
     </button>
   </div>
 
-  <div class="modalContent">
-    <p class="modalDescr">
-      Оставьте заявку на бесплатную консультацию и наши специалисты ответят на все Ваши вопросы
-    </p>
-    <div class="modalForm">
-      <div class="inputW">
-        <input type="text" class="formInput" placeholder="Как вас зовут?">
-      </div>
-      <div class="inputW">
-        <input type="tel" class="formInput" placeholder="+7 (___) ___-__-__" inputmode="text">
-      </div>
-      <button class="button button--blue formBtn">
-        Отправить заявку
-      </button>
-      <div class="agreement">
-        <p>
-          Нажимая кнопку выше, вы даёте согласие на обработку своих персональных данных.
-        </p>
-      </div>
-    </div>
-  </div>
 </div>
 
 <!-- modalEq_1 -->
@@ -566,7 +805,7 @@
     <div class="d-flex gap-2 justify-content-between mb-4 pb-0 pb-lg-3 modalEqHead">
       <div class="d-flex flex-column gap-2">
         <div class="text-aqua fw-medium">
-         Oligio (Олиджио)
+          Oligio (Олиджио)
         </div>
         <h3>
           Монополярный RF-термолифтинг
