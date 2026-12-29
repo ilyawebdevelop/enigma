@@ -669,6 +669,7 @@ const zapisModal = document.querySelector('#modalZapis');
 if (zapisModal) {
 	const panels = Array.from(zapisModal.querySelectorAll('.modalZapisPanel'));
 	const steps = Array.from(zapisModal.querySelectorAll('.modalZapisStep'));
+	const stepsW = zapisModal.querySelector('.modalZapisSteps');
 	const chipsW = zapisModal.querySelector('[data-zapis-chips]');
 	const resetBtn = zapisModal.querySelector('[data-zapis-reset]');
 	const selectMenu = zapisModal.querySelector('.modalZapisSelectMenu');
@@ -678,6 +679,27 @@ if (zapisModal) {
 	const goToStep = (index) => {
 		panels.forEach((panel, i) => panel.classList.toggle('modalZapisPanel--active', i === index));
 		steps.forEach((step, i) => step.classList.toggle('modalZapisStep--active', i === index));
+
+		// Скролл окна и прокручиваемых родителей модалки к началу
+		window.scrollTo({ top: 0, behavior: 'smooth' });
+
+		let parent = zapisModal;
+
+		while (parent && parent !== document.body) {
+			if (parent.scrollHeight > parent.clientHeight) parent.scrollTo({ top: 0, behavior: 'smooth' });
+
+			parent = parent.parentElement;
+		}
+
+		// Активный шаг — к левому краю (на мобильных, где шаги скроллятся)
+		const activeStep = steps[index];
+
+		if (stepsW && activeStep && stepsW.scrollWidth > stepsW.clientWidth) {
+			const paddingLeft = parseFloat(getComputedStyle(stepsW).paddingLeft) || 0;
+			const offset = activeStep.getBoundingClientRect().left - stepsW.getBoundingClientRect().left + stepsW.scrollLeft - paddingLeft;
+
+			stepsW.scrollTo({ left: Math.max(offset, 0), behavior: 'smooth' });
+		}
 	};
 
 	const getActiveStep = () => panels.findIndex((panel) => panel.classList.contains('modalZapisPanel--active'));

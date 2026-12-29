@@ -12,6 +12,9 @@
 		menu.classList.toggle('is-open', open);
 		document.body.classList.toggle('mobile-menu-open', open);
 
+		// Меню вложено в шапку: transform у скрытой шапки ломает fixed-позиционирование
+		if (open) header.classList.remove('header--hidden');
+
 		if (burger) {
 			burger.setAttribute('aria-expanded', open ? 'true' : 'false');
 		}
@@ -59,8 +62,119 @@
 			searchBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
 
 			if (isOpen && searchInput) {
-				searchInput.focus();
+				searchInput.focus({ preventScroll: true });
 			}
 		});
 	}
+})();
+
+/* Фиксация шапки при скролле */
+(function () {
+	const header = document.querySelector('.header');
+	if (!header) return;
+
+	const wrapper = header.closest('.wrapper');
+	const mq = window.matchMedia('(min-width: 992px)');
+
+	const CLASS_FIXED = 'header--fixed';
+	const CLASS_EXPANDED = 'header--expanded';
+	const CLASS_HIDDEN = 'header--hidden';
+	const MIN_DELTA = 4; // игнорируем мелкий джиттер при скролле
+
+	let headerHeight = 0;
+	let lastY = window.pageYOffset;
+	let direction = 'up';
+	let ticking = false;
+
+	// Отступ под фиксированную шапку — контент не «прыгает»
+	const setSpacer = (on) => {
+		if (!wrapper) return;
+
+		wrapper.style.paddingTop = on ? `${headerHeight}px` : '';
+	};
+
+	// Возврат к обычной (не фиксированной) шапке
+	const resetDesktop = () => {
+		header.classList.remove(CLASS_FIXED, CLASS_EXPANDED);
+		setSpacer(false);
+	};
+
+	// Полная высота шапки, пока она в потоке
+	const measure = () => {
+		header.classList.remove(CLASS_FIXED, CLASS_EXPANDED);
+
+		if (wrapper) wrapper.style.paddingTop = '';
+
+		headerHeight = header.offsetHeight;
+	};
+
+	const apply = (y) => {
+		// Мобилка: скрываем при скролле вниз, показываем при скролле вверх
+		if (!mq.matches) {
+			resetDesktop();
+
+			// Пока открыт поиск, шапку не скрываем: она меняет высоту,
+			// браузер корректирует скролл и это ложно трактуется как скролл вниз
+			const isSearchOpen = header.classList.contains('is-search-open');
+
+			header.classList.toggle(CLASS_HIDDEN, !isSearchOpen && direction === 'down' && y > 0);
+
+			return;
+		}
+
+		header.classList.remove(CLASS_HIDDEN);
+
+		// Верх страницы — шапка в обычном потоке
+		if (y <= headerHeight) {
+			resetDesktop();
+
+			return;
+		}
+
+		if (!header.classList.contains(CLASS_FIXED)) {
+			header.classList.add(CLASS_FIXED);
+			setSpacer(true);
+		}
+
+		// Скролл вверх — показываем верхнюю навигационную строку
+		header.classList.toggle(CLASS_EXPANDED, direction === 'up');
+	};
+
+	const onScroll = () => {
+		if (ticking) return;
+
+		ticking = true;
+
+		window.requestAnimationFrame(() => {
+			const y = window.pageYOffset;
+
+			if (Math.abs(y - lastY) >= MIN_DELTA) {
+				direction = y > lastY ? 'down' : 'up';
+				lastY = y;
+			}
+
+			apply(y);
+
+			ticking = false;
+		});
+	};
+
+	// Пересчёт высоты при ресайзе и смене брейкпоинта
+	let resizeTimer = null;
+
+	const onResize = () => {
+		clearTimeout(resizeTimer);
+
+		resizeTimer = setTimeout(() => {
+			measure();
+			apply(window.pageYOffset);
+		}, 150);
+	};
+
+	window.addEventListener('scroll', onScroll, { passive: true });
+	window.addEventListener('resize', onResize);
+	mq.addEventListener('change', onResize);
+
+	measure();
+	apply(window.pageYOffset);
 })();

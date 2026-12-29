@@ -214,7 +214,11 @@
   }
 
   @media (max-width: 991px) {
+    position: sticky;
+    top: 0;
+    z-index: 90;
     padding: 0;
+    transition: transform .3s ease;
 
     .container {
       padding: 0 20px;
@@ -229,6 +233,11 @@
     &__mobile {
       display: flex;
     }
+
+    // Скрытие шапки при скролле вниз
+    &--hidden {
+      transform: translateY(-100%);
+    }
   }
 
   @media (max-width: 575px) {
@@ -241,6 +250,30 @@
     &__phone {
       font-size: 18px;
       line-height: 24px;
+    }
+  }
+
+  // Фиксация шапки при скролле
+  @media (min-width: 992px) {
+    // Упрощенный вид: основное меню (main + nav)
+    &--fixed {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 90;
+      box-shadow: 0 10px 30px rgba(51, 51, 51, .07);
+
+      .header__top {
+        display: none;
+      }
+
+      // Скролл вверх: возвращаем верхнюю навигационную строку
+      &.header--expanded {
+        .header__top {
+          display: flex;
+        }
+      }
     }
   }
 }
