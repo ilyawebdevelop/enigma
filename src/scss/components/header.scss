@@ -255,6 +255,14 @@
 
   // Фиксация шапки при скролле
   @media (min-width: 992px) {
+    // Плавное схлопывание верхней навигационной строки
+    &__top {
+      max-height: var(--headerTopH, 60px);
+      overflow: hidden;
+      opacity: 1;
+      transition: max-height .3s ease, opacity .25s ease;
+    }
+
     // Упрощенный вид: основное меню (main + nav)
     &--fixed {
       position: fixed;
@@ -263,18 +271,33 @@
       right: 0;
       z-index: 90;
       box-shadow: 0 10px 30px rgba(51, 51, 51, .07);
+      transition: box-shadow .3s ease;
+      animation: headerFixedIn .3s ease-out;
 
       .header__top {
-        display: none;
+        max-height: 0;
+        opacity: 0;
       }
 
       // Скролл вверх: возвращаем верхнюю навигационную строку
       &.header--expanded {
         .header__top {
-          display: flex;
+          max-height: var(--headerTopH, 60px);
+          opacity: 1;
         }
       }
     }
+  }
+}
+
+// Выезд фиксированной шапки сверху
+@keyframes headerFixedIn {
+  from {
+    transform: translateY(-100%);
+  }
+
+  to {
+    transform: translateY(0);
   }
 }
 

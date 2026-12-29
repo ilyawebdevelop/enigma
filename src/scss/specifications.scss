@@ -109,6 +109,9 @@ section {
   min-height: 100%;
   position: relative;
   background: var(--light5);
+  @media(max-width: 991px){
+    padding-bottom: 80px;
+  }
 }
 
 .main {

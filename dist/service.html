@@ -2237,6 +2237,100 @@
 
   </div>
 </footer>
+
+
+<!-- navBar -->
+<div class="navBar">
+  <ul>
+    <li>
+      <a href="#">
+        <svg class="icon icon--20 text-grey">
+          <use xlink:href="img/icons/icons.svg#gal"></use>
+        </svg>
+        <span>Направления</span>
+      </a>
+    </li>
+    <li>
+      <a href="#">
+        <svg class="icon icon--20 text-grey">
+          <use xlink:href="img/icons/icons.svg#user-group"></use>
+        </svg>
+        <span>Специалисты</span>
+      </a>
+    </li>
+    <li>
+      <a class="navbarModalMessBtn" href="#" aria-controls="dropMessage" aria-expanded="false">
+        <div class="navbarModalMessBtnIcon">
+          <svg class="icon icon--24">
+            <use xlink:href="img/icons/icons.svg#message"></use>
+          </svg>
+        </div>
+        <span>Написать нам</span>
+      </a>
+    </li>
+    <li>
+      <a href="#">
+        <svg class="icon icon--20 text-grey">
+          <use xlink:href="img/icons/icons.svg#calendar"></use>
+        </svg>
+        <span>Специалисты</span>
+      </a>
+    </li>
+    <li>
+      <a href="tel:+73952438169">
+        <svg class="icon text-grey" style="width: 17px; height: 17px;">
+          <use xlink:href="img/icons/icons.svg#phone"></use>
+        </svg>
+        <span>Позвонить</span>
+      </a>
+    </li>
+  </ul>
+</div>
+
+<!-- Message dropdown -->
+<div class="drop-message" id="dropMessage">
+  <div class="drop-message-header">
+    <div class="d-flex align-items-center justify-content-between gap-2">
+      <div class="text-lg fw-medium">
+        Написать нам
+      </div>
+      <button class="drop-message-close" type="button" title="Close">
+        <svg>
+          <use xlink:href="img/icons/icons.svg#close"></use>
+        </svg>
+      </button>
+    </div>
+  </div>
+  <div class="drop-message-content">
+    <div class="d-flex flex-column gap-2">
+
+      <a href="#" class="drop-mess-social d-flex align-items-center justify-content-between gap-2" target="_blank" rel="nofollow">
+        <span>Написать в Телеграм</span>
+        <svg>
+          <use xlink:href="img/icons/icons.svg#tg"></use>
+        </svg>
+      </a>
+      <a href="#" class="drop-mess-social d-flex align-items-center justify-content-between gap-2" target="_blank" rel="nofollow">
+        <span>Написать в Макс</span>
+        <svg>
+          <use xlink:href="img/icons/icons.svg#max"></use>
+        </svg>
+      </a>
+      <a href="#" class="drop-mess-social d-flex align-items-center justify-content-between gap-2" target="_blank" rel="nofollow">
+        <span>Написать в ВК</span>
+        <svg>
+          <use xlink:href="img/icons/icons.svg#vk"></use>
+        </svg>
+      </a>
+      <button class="button button--primary w-100" data-fancybox data-src="#modalOrder">
+        <svg class="icon icon--20">
+          <use xlink:href="img/icons/icons.svg#message"></use>
+        </svg>
+        Обратная связь
+      </button>
+    </div>
+  </div>
+</div>
 		<!-- modal -->
 <!-- order -->
 <div class="modal modalOrder modal--800" id="modalOrder">

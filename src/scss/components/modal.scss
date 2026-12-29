@@ -6,7 +6,21 @@
   border-radius: 80px;
   padding: 40px 80px;
   height: fit-content;
+  scrollbar-width: thin;
+  scrollbar-color: var(--aquamarine) transparent;
 
+  &::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    border-radius: 999px;
+    background-color: var(--aquamarine);
+  }
 
   .is-close-btn {
     width: 36px;
@@ -495,7 +509,8 @@
 
   &--selected {
     column-gap: 20px;
-    @media(max-width: 575px){
+
+    @media(max-width: 575px) {
       column-gap: 16px;
     }
 

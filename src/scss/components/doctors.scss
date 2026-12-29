@@ -339,9 +339,14 @@
     font-weight: 500;
     font-size: 20px;
     line-height: 140%;
+    position: relative;
+    bottom: 5px;
 
     @media(max-width: 1199px) {
       font-size: 16px;
+    }
+    @media(max-width: 991px){
+      bottom: 0;
     }
   }
 }

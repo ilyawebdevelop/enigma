@@ -74,6 +74,7 @@
 	if (!header) return;
 
 	const wrapper = header.closest('.wrapper');
+	const headerTop = header.querySelector('.header__top');
 	const mq = window.matchMedia('(min-width: 992px)');
 
 	const CLASS_FIXED = 'header--fixed';
@@ -106,6 +107,11 @@
 		if (wrapper) wrapper.style.paddingTop = '';
 
 		headerHeight = header.offsetHeight;
+
+		// Высота верхней строки — для плавного схлопывания (на мобилке она скрыта, там 0)
+		const topHeight = headerTop ? headerTop.scrollHeight : 0;
+
+		if (topHeight) header.style.setProperty('--headerTopH', `${topHeight}px`);
 	};
 
 	const apply = (y) => {
@@ -124,20 +130,26 @@
 
 		header.classList.remove(CLASS_HIDDEN);
 
-		// Верх страницы — шапка в обычном потоке
-		if (y <= headerHeight) {
+		const isFixed = header.classList.contains(CLASS_FIXED);
+
+		// Выходим из фиксации только в самом верху страницы:
+		// там раскрытая фиксированная шапка визуально совпадает со статичной
+		if (isFixed && y < 1) {
 			resetDesktop();
 
 			return;
 		}
 
-		if (!header.classList.contains(CLASS_FIXED)) {
+		// Шапка ещё в потоке и не прокручена за экран — ничего не меняем
+		if (!isFixed && y <= headerHeight) return;
+
+		if (!isFixed) {
 			header.classList.add(CLASS_FIXED);
 			setSpacer(true);
 		}
 
-		// Скролл вверх — показываем верхнюю навигационную строку
-		header.classList.toggle(CLASS_EXPANDED, direction === 'up');
+		// Верхняя строка видна при скролле вверх и пока не ушли дальше высоты шапки
+		header.classList.toggle(CLASS_EXPANDED, direction === 'up' || y <= headerHeight);
 	};
 
 	const onScroll = () => {

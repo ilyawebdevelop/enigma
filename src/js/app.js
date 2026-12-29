@@ -1,5 +1,6 @@
 import * as flsFunctions from "./modules/functions.js";
 import "./modules/header.js";
+import "./modules/navbar.js";
 import "./modules/jquery-3.7.1.min.js";
 import { Fancybox } from "./modules/fancybox.esm.js";
 import "./modules/inputmask.min.js";
