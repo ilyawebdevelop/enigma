@@ -16669,6 +16669,9 @@ h6,
     opacity: 1;
     transition: max-height 0.3s ease, opacity 0.25s ease;
   }
+  .header__main {
+    transition: margin-top 0.3s ease;
+  }
   .header--fixed {
     position: fixed;
     top: 0;
@@ -16686,6 +16689,9 @@ h6,
   .header--fixed.header--expanded .header__top {
     max-height: var(--headerTopH, 60px);
     opacity: 1;
+  }
+  .header--fixed:not(.header--expanded) .header__main {
+    margin-top: 0;
   }
 }
 

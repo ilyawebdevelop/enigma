@@ -263,6 +263,11 @@
       transition: max-height .3s ease, opacity .25s ease;
     }
 
+    // Отступ основного меню схлопывается вместе со строкой (тот же тайминг)
+    &__main {
+      transition: margin-top .3s ease;
+    }
+
     // Упрощенный вид: основное меню (main + nav)
     &--fixed {
       position: fixed;
@@ -284,6 +289,11 @@
         .header__top {
           max-height: var(--headerTopH, 60px);
           opacity: 1;
+        }
+      }
+      &:not(.header--expanded) {
+        .header__main {
+          margin-top: 0;
         }
       }
     }
